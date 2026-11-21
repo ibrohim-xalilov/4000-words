@@ -2,20 +2,31 @@ package uz.alien.dictup.navigation
 
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.net.toUri
+import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.toRoute
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.feature.home.HomeScreen
+import uz.alien.dictup.feature.welcome.WelcomeScreen
 import kotlin.math.PI
 import kotlin.math.cos
 
@@ -29,11 +40,27 @@ private val AccelerateDecelerate = Easing { t -> (cos((t + 1) * PI) / 2.0 + 0.5)
 fun AppNavHost(
     navController: NavHostController,
     deepLinks: Flow<DeepLink>,
+    showWelcome: Boolean,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val notificationPermission = rememberNotificationPermissionRequest()
+
+    // Welcome bir marta ochiladi: burilish yoki jarayon tiklanganda qayta emas
+    var welcomeLaunched by rememberSaveable { mutableStateOf(false) }
+    if (showWelcome && !welcomeLaunched) {
+        // Splash ostidan to'g'ridan-to'g'ri (fon bir xil): ochilish animatsiyasisiz
+        LaunchedEffect(Unit) {
+            welcomeLaunched = true
+            navController.navigate(WelcomeRoute)
+        }
+    }
+
     LaunchedEffect(navController, deepLinks) {
         deepLinks.collect { link ->
+            // Welcome ochiq bo'lsa, havola u yopilgandan keyin bajariladi
+            navController.currentBackStackEntryFlow.first { !it.destination.hasRoute<WelcomeRoute>() }
             when (link) {
                 is DeepLink.Lesson -> navController.navigate(
                     PickRoute(link.collection, link.part, unit = link.unit, storyNumber = link.storyNumber),
@@ -59,6 +86,22 @@ fun AppNavHost(
         popEnterTransition = { fadeIn(fade) },
         popExitTransition = { fadeOut(fade) },
     ) {
+        composable<WelcomeRoute>(
+            enterTransition = { EnterTransition.None },
+        ) {
+            WelcomeScreen(
+                onFinished = {
+                    if (navController.currentDestination?.hasRoute<WelcomeRoute>() == true) {
+                        navController.popBackStack()
+                        // Eskisidagidek: Welcome yopilgach, o'tish tugagach ruxsat so'raladi
+                        scope.launch {
+                            delay(SCREEN_TRANSITION_MS.toLong())
+                            notificationPermission()
+                        }
+                    }
+                },
+            )
+        }
         composable<HomeRoute> {
             HomeScreen(
                 onOpenNews = { navController.navigate(NewsRoute) },

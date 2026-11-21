@@ -6,8 +6,10 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
-import androidx.navigation.compose.rememberNavController
+import androidx.compose.runtime.getValue
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.compose.rememberNavController
 import dagger.hilt.android.AndroidEntryPoint
 import uz.alien.dictup.core.designsystem.theme.AppTheme
 import uz.alien.dictup.navigation.AppNavHost
@@ -18,7 +20,7 @@ class MainActivity : ComponentActivity() {
     private val viewModel: MainViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        installSplashScreen().setKeepOnScreenCondition { !viewModel.isContentReady.value }
+        installSplashScreen().setKeepOnScreenCondition { viewModel.launchState.value is LaunchState.Loading }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         // Qayta yaratilganda (burilish) havola qayta ochilmasin
@@ -26,7 +28,13 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             AppTheme {
-                AppNavHost(navController = rememberNavController(), deepLinks = viewModel.deepLinks)
+                val launch by viewModel.launchState.collectAsStateWithLifecycle()
+                val ready = launch as? LaunchState.Ready ?: return@AppTheme
+                AppNavHost(
+                    navController = rememberNavController(),
+                    deepLinks = viewModel.deepLinks,
+                    showWelcome = ready.showWelcome,
+                )
             }
         }
     }

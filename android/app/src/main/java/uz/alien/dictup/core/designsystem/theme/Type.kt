@@ -4,7 +4,10 @@ import androidx.compose.material3.Typography
 import androidx.compose.ui.text.PlatformTextStyle
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.sp
 import uz.alien.dictup.R
@@ -28,6 +31,27 @@ internal val BaseTextStyle = TextStyle(
     letterSpacing = TextUnit.Unspecified,
     lineHeight = TextUnit.Unspecified,
     platformStyle = PlatformTextStyle(includeFontPadding = true),
+)
+
+/**
+ * Ilovadagi matn uslublari shu orqali yaratiladi: [BaseTextStyle] (TextView o'lchovlari) ustiga.
+ * `TextStyle(...)` to'g'ridan-to'g'ri ishlatilmaydi: u `includeFontPadding` ni o'chirib qo'yadi va
+ * matn balandligi eski ilovadagidan farq qiladi.
+ */
+fun AppTextStyle(
+    fontSize: TextUnit,
+    color: Color = Color.Unspecified,
+    fontFamily: FontFamily? = null,
+    fontWeight: FontWeight? = null,
+    textAlign: TextAlign = TextAlign.Unspecified,
+    letterSpacing: TextUnit = TextUnit.Unspecified,
+): TextStyle = BaseTextStyle.copy(
+    fontSize = fontSize,
+    color = color,
+    fontFamily = fontFamily,
+    fontWeight = fontWeight,
+    textAlign = textAlign,
+    letterSpacing = letterSpacing,
 )
 
 /** Material komponentlari uchun: hamma uslub [BaseTextStyle] asosida, faqat o'lchami Material'niki. */

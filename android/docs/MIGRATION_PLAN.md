@@ -260,10 +260,17 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
   chizgani aniqlandi (glif o'rinlari o'lchandi). Compose ham shunday chizadi.
 - Hali ko'chirilmagan ekranlar o'rnida vaqtinchalik `PendingScreen` turadi.
 
-### Bosqich 4: Welcome
-- Animatsiya to'liq qayta yaratiladi (2.5-bo'limdagi vaqtlar bilan). Har versiyada 1 marta ko'rsatiladi.
-  Footer bosilsa Telegram ochiladi. Tugagach bildirishnoma ruxsati so'raladi.
-- **Tayyor:** eskisi bilan video yonma-yon solishtiriladi.
+### Bosqich 4: Welcome ✅ (2026-11-21)
+- `WelcomeScreen`: eski vaqtlar va easing aynan (kub qirralari 400ms / 70ms oraliq, ko'tarilish 450ms,
+  harflar 600ms va 900ms, "matrix decode" 14×45ms, yakuniy pauza 2700ms). Fon splash rangida, Welcome
+  ochilish animatsiyasisiz (splash'dan sezilmay o'tadi), yopilishi 274ms fade.
+- Har versiyada bir marta (`WELCOME_SEEN_VERSION`, belgi darhol qo'yiladi). Splash Welcome qarori
+  chiqquncha turadi. Burilishda Welcome qayta ochilmaydi.
+- Welcome yopilgach (oxirigacha yoki orqaga bilan), 274ms o'tib bildirishnoma ruxsati so'raladi (Android 13+).
+- Welcome ochiq paytda kelgan deep link u yopilgach bajariladi.
+- Eski ilova bilan bir xil vaqt nuqtalarida skrinshot olindi: kub va matnlar joylashuvi aynan mos.
+- Topilgan umumiy xato tuzatildi: `TextStyle(...)` temadagi `includeFontPadding` ni o'chirib qo'yardi.
+  Endi barcha matn uslublari `AppTextStyle(...)` orqali yaratiladi.
 
 ### Bosqich 5: Home
 - Beginner (4 ustun) va Essential (3 ustun) kitob gridlari, progress.

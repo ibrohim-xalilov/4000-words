@@ -6,10 +6,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.core.designsystem.theme.AppPalette
 import uz.alien.dictup.core.designsystem.theme.AppShapes
 
@@ -23,7 +23,7 @@ fun TranslationBubble(text: String, modifier: Modifier = Modifier) {
         modifier = modifier
             .background(AppPalette.TooltipBackground, AppShapes.Corner20)
             .padding(horizontal = horizontal, vertical = 8.dp),
-        style = TextStyle(fontSize = 14.sp, color = AppPalette.White),
+        style = AppTextStyle(fontSize = 14.sp, color = AppPalette.White),
         maxLines = 2,
         overflow = TextOverflow.Ellipsis,
     )

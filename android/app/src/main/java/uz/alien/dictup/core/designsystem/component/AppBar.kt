@@ -33,10 +33,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.R
 import uz.alien.dictup.core.designsystem.theme.AppFonts
 import uz.alien.dictup.core.designsystem.theme.AppTheme
@@ -89,7 +89,7 @@ fun AppBar(
                         Modifier
                     }
                 ),
-            style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 18.sp, color = colors.secondaryText),
+            style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 18.sp, color = colors.secondaryText),
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
         )
@@ -172,7 +172,7 @@ fun AppBarTextAction(
             .padding(start = 12.dp, end = if (icon != null) 4.dp else 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(text = text, style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = color))
+        Text(text = text, style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = color))
         if (icon != null) {
             Icon(painter = painterResource(icon), contentDescription = null, tint = color)
         }

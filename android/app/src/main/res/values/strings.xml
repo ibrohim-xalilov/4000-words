@@ -19,6 +19,11 @@
     <string name="drawer_about">Biz haqimizda</string>
     <string name="drawer_version">Versiya %1$s</string>
 
+    <!-- Welcome -->
+    <string name="welcome_brand" translatable="false">4000 Words</string>
+    <string name="welcome_tagline">Hikoyalar orqali so\'z yodlang</string>
+    <string name="welcome_footer" translatable="false">by Ibrohim Xalilov</string>
+
     <!-- O'qish tezligi -->
     <string name="cd_speech_slower">Sekinroq</string>
     <string name="cd_speech_faster">Tezroq</string>

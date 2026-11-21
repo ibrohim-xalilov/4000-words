@@ -21,11 +21,11 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.R
 import uz.alien.dictup.core.designsystem.theme.AppFonts
 import uz.alien.dictup.core.designsystem.theme.AppPalette
@@ -85,7 +85,7 @@ fun SpeechRateControl(
             Text(
                 text = SpeechRate.format(rate, short = false),
                 modifier = Modifier.weight(1f),
-                style = TextStyle(
+                style = AppTextStyle(
                     fontFamily = AppFonts.Golos,
                     fontSize = 30.sp,
                     fontWeight = FontWeight.Bold,
@@ -126,7 +126,7 @@ fun SpeechRateControl(
                 ) {
                     Text(
                         text = label,
-                        style = TextStyle(
+                        style = AppTextStyle(
                             fontFamily = AppFonts.Golos,
                             fontSize = 15.sp,
                             color = if (selected) AppPalette.White else colors.secondaryText,
@@ -152,7 +152,7 @@ private fun StepButton(symbol: String, description: String, enabled: Boolean, on
     ) {
         Text(
             text = symbol,
-            style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 28.sp, color = AppPalette.White),
+            style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 28.sp, color = AppPalette.White),
         )
     }
 }

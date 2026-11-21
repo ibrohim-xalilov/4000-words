@@ -10,6 +10,10 @@ import kotlinx.serialization.Serializable
 @Serializable
 data object HomeRoute
 
+/** Har versiyada bir marta, Home ustida. */
+@Serializable
+data object WelcomeRoute
+
 /**
  * @param unit berilsa, shu unit darhol ochiladi (deep link)
  * @param storyNumber [unit] bilan birga: ochiladigan hikoya

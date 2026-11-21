@@ -22,11 +22,11 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.R
 import uz.alien.dictup.core.designsystem.component.AppBar
 import uz.alien.dictup.core.designsystem.component.AppBarIconAction
@@ -84,7 +84,7 @@ fun DesignSystemCatalog(modifier: Modifier = Modifier) {
                     text = "qo'rqqan, cho'chigan, juda qo'rqib ketgan",
                     spoiled = spoiled,
                     modifier = Modifier.clickable { spoiled = !spoiled },
-                    style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = colors.secondaryText),
+                    style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = colors.secondaryText),
                 )
 
                 Label("animatedPercent: $percent% (bosing)")
@@ -116,7 +116,7 @@ fun DesignSystemCatalog(modifier: Modifier = Modifier) {
     if (showDialog) {
         AppDialog(onDismissRequest = { showDialog = false }) {
             Column(Modifier.background(colors.background, AppShapes.Corner16).padding(24.dp)) {
-                Text("O'qish tezligi", style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 18.sp, fontWeight = FontWeight.Bold))
+                Text("O'qish tezligi", style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 18.sp, fontWeight = FontWeight.Bold))
                 Spacer(Modifier.height(16.dp))
                 SpeechRateControl(rate = rate, onRateChange = { rate = it })
             }
@@ -129,7 +129,7 @@ private fun Label(text: String) {
     Text(
         text = text,
         modifier = Modifier.padding(top = 20.dp, bottom = 8.dp),
-        style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 13.sp, fontWeight = FontWeight.Bold, color = AppTheme.colors.textNoBackground),
+        style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 13.sp, fontWeight = FontWeight.Bold, color = AppTheme.colors.textNoBackground),
     )
 }
 
@@ -141,7 +141,7 @@ private fun CatalogButton(text: String, onClick: () -> Unit) {
             .clickable(onClick = onClick)
             .padding(horizontal = 20.dp, vertical = 10.dp),
     ) {
-        Text(text, style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = AppTheme.colors.background))
+        Text(text, style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = AppTheme.colors.background))
     }
 }
 

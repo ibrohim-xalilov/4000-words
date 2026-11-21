@@ -42,13 +42,13 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.toBitmap
+import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.BuildConfig
 import uz.alien.dictup.R
 import uz.alien.dictup.core.designsystem.component.PROGRESS_ANIMATION_MS
@@ -106,7 +106,7 @@ fun AppDrawerContent(
                 )
                 .padding(8.dp)
                 .padding(WindowInsets.navigationBars.asPaddingValues()),
-            style = TextStyle(
+            style = AppTextStyle(
                 fontFamily = AppFonts.Golos,
                 fontSize = 12.sp,
                 color = AppTheme.colors.textNoBackground,
@@ -146,14 +146,14 @@ private fun DrawerHeader(progress: DrawerProgress, progressVisible: Boolean) {
                 Column(Modifier.padding(start = 14.dp)) {
                     Text(
                         text = stringResource(R.string.app_name),
-                        style = TextStyle(
+                        style = AppTextStyle(
                             fontFamily = AppFonts.Golos, fontSize = 20.sp,
                             fontWeight = FontWeight.Bold, color = AppPalette.White,
                         ),
                     )
                     Text(
                         text = stringResource(R.string.drawer_subtitle),
-                        style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 13.sp, color = Color(0xCCFFFFFF)),
+                        style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 13.sp, color = Color(0xCCFFFFFF)),
                     )
                 }
             }
@@ -189,11 +189,11 @@ private fun MasteryBar(label: String, percent: Int, visible: Boolean, modifier: 
             Text(
                 text = label,
                 modifier = Modifier.weight(1f),
-                style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 14.sp, color = Color(0xE6FFFFFF)),
+                style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 14.sp, color = Color(0xE6FFFFFF)),
             )
             Text(
                 text = "$value%",
-                style = TextStyle(
+                style = AppTextStyle(
                     fontFamily = AppFonts.Golos, fontSize = 14.sp,
                     fontWeight = FontWeight.Bold, color = AppPalette.White,
                 ),
@@ -244,7 +244,7 @@ private fun DrawerRow(
         Text(
             text = title,
             modifier = Modifier.weight(1f),
-            style = TextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = AppTheme.colors.primaryText),
+            style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 16.sp, color = AppTheme.colors.primaryText),
         )
         trailing()
     }
@@ -262,7 +262,7 @@ private fun NewsCountBadge(count: Int) {
     ) {
         Text(
             text = if (count > 99) "99+" else count.toString(),
-            style = TextStyle(
+            style = AppTextStyle(
                 fontFamily = AppFonts.Golos, fontSize = 12.sp,
                 fontWeight = FontWeight.Bold, color = AppPalette.White,
             ),
