@@ -44,7 +44,7 @@ import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.core.designsystem.theme.AppTheme
 
 private const val DEVELOPER_TELEGRAM = "ibrohim_xalilov"
-private const val CONTENT_SPECIALIST_TELEGRAM = "abc_2202"
+private const val CONTENT_SPECIALIST_TELEGRAM = "olimxolbekov"
 private const val CHANNEL_TELEGRAM = "dictup"
 
 /** Biz haqimizda (eski `AboutActivity`): ilova haqida, loyiha jamoasi va bog'lanish. */

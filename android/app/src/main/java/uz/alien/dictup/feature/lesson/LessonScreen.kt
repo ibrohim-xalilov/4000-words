@@ -40,6 +40,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
@@ -51,6 +52,7 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import uz.alien.dictup.R
+import uz.alien.dictup.core.designsystem.component.shimmer
 import uz.alien.dictup.core.designsystem.component.AppBar
 import uz.alien.dictup.core.designsystem.component.AppBarNavigation
 import uz.alien.dictup.core.designsystem.component.AppBarTextAction
@@ -62,6 +64,7 @@ import uz.alien.dictup.core.designsystem.theme.AppPalette
 import uz.alien.dictup.core.designsystem.theme.AppShapes
 import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.core.designsystem.theme.AppTheme
+import uz.alien.dictup.core.model.Course
 import uz.alien.dictup.core.model.Story
 import uz.alien.dictup.core.model.UnitRef
 import uz.alien.dictup.core.model.WordEntry
@@ -112,7 +115,7 @@ fun LessonScreen(
                 }
             }
             LessonBody(
-                words = words.orEmpty(),
+                words = words,
                 story = story,
                 onWordClick = { carouselPage = it },
                 onMemorize = { if (!words.isNullOrEmpty()) showMemorize = true },
@@ -143,7 +146,8 @@ fun LessonScreen(
 
 @Composable
 private fun LessonBody(
-    words: List<WordEntry>,
+    /** null: bazadan hali kelmagan (skelet ko'rsatiladi). */
+    words: List<WordEntry>?,
     story: LessonStory,
     onWordClick: (Int) -> Unit,
     onMemorize: () -> Unit,
@@ -186,7 +190,7 @@ private fun LessonBody(
             when (story) {
                 is LessonStory.Available -> StoryCard(
                     story = story.story,
-                    words = words,
+                    words = words.orEmpty(),
                     bottomPadding = navBottom,
                     onWordClick = onStoryWordClick,
                     // Karta ekranning qolgan qismini to'ldiradi (eskisida layout_constraintHeight_min="wrap")
@@ -214,9 +218,19 @@ private fun LessonBody(
 }
 
 @Composable
-private fun WordGrid(words: List<WordEntry>, onWordClick: (Int) -> Unit) {
+private fun WordGrid(words: List<WordEntry>?, onWordClick: (Int) -> Unit) {
     // Eskisida pastki margin tugmaga ta'sir qilmagan (ConstraintLayout'da faqat tepa bog'langan)
     Column(Modifier.padding(top = 12.dp).padding(8.8.dp)) {
+        if (words == null) {
+            // Har unitda 20 ta so'z: joy oldindan band qilinadi, "So'zlarni yodlash" tugmasi sakramaydi
+            repeat(Course.WORDS_PER_UNIT / 2) {
+                Row {
+                    WordChipSkeleton(Modifier.weight(1f))
+                    WordChipSkeleton(Modifier.weight(1f))
+                }
+            }
+            return@Column
+        }
         words.chunked(2).forEachIndexed { row, pair ->
             Row {
                 pair.forEachIndexed { column, word ->
@@ -252,6 +266,20 @@ private fun WordChip(word: WordEntry, onClick: () -> Unit, modifier: Modifier) {
             .clickable(onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 4.dp),
         style = AppTextStyle(fontSize = 16.sp, color = colors.secondaryText, textAlign = TextAlign.Center),
+    )
+}
+
+/** So'z chipi o'rnidagi skelet: balandligi aynan chipnikidek (ko'rinmas matn bilan o'lchanadi). */
+@Composable
+private fun WordChipSkeleton(modifier: Modifier) {
+    Text(
+        text = "",
+        modifier = modifier
+            .padding(1.6.dp)
+            .clip(AppShapes.Corner6)
+            .shimmer()
+            .padding(horizontal = 12.dp, vertical = 4.dp),
+        style = AppTextStyle(fontSize = 16.sp, color = Color.Transparent, textAlign = TextAlign.Center),
     )
 }
 

@@ -1,6 +1,7 @@
 package uz.alien.dictup
 
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -22,6 +23,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen().setKeepOnScreenCondition { viewModel.launchState.value is LaunchState.Loading }
         super.onCreate(savedInstanceState)
+        useFadeTransitions()
         enableEdgeToEdge()
         // Qayta yaratilganda (burilish) havola qayta ochilmasin
         if (savedInstanceState == null) viewModel.onIntent(intent)
@@ -43,5 +45,17 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         viewModel.onIntent(intent)
+    }
+
+    /**
+     * Ilovaga kirish va chiqish hamma qurilmada bir xil fade bo'lsin (eskisidagidek). Aks holda ba'zi
+     * qurilmalar (masalan, Pixel) o'zining zoom animatsiyasini ko'rsatadi. Tizimning "orqaga" oldindan
+     * ko'rish animatsiyasi esa manifestda o'chirilgan (`enableOnBackInvokedCallback`).
+     */
+    private fun useFadeTransitions() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            overrideActivityTransition(OVERRIDE_TRANSITION_OPEN, R.anim.fade_in, R.anim.fade_out)
+            overrideActivityTransition(OVERRIDE_TRANSITION_CLOSE, R.anim.fade_in, R.anim.fade_out)
+        }
     }
 }

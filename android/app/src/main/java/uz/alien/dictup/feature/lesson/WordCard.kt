@@ -39,6 +39,8 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.SubcomposeAsyncImage
+import androidx.compose.ui.graphics.lerp
+import uz.alien.dictup.core.designsystem.component.shimmer
 import uz.alien.dictup.R
 import uz.alien.dictup.core.designsystem.theme.AppFonts
 import uz.alien.dictup.core.designsystem.theme.AppPalette
@@ -171,7 +173,14 @@ private fun WordImage(word: WordEntry, onClick: () -> Unit) {
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize(),
-            loading = {},
+            // Rasm yuklanguncha skelet (kartaning yashil fonida och chiziq yuguradi)
+            loading = {
+                Box(
+                    Modifier
+                        .fillMaxSize()
+                        .shimmer(base = colors.ripple, highlight = lerp(colors.ripple, AppPalette.White, 0.45f)),
+                )
+            },
             // Rasm yo'q bo'lsa: rasm o'rnida so'zning o'zi
             error = {
                 Box(Modifier.fillMaxSize().padding(20.dp), contentAlignment = Alignment.Center) {

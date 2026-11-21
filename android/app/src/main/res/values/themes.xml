@@ -9,6 +9,23 @@
         <!-- Splash yopilgach tizim panellari shu qiymatlarga qaytadi -->
         <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
         <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/light_system_bars</item>
+        <!-- Qurilmaning o'z (zoom/slide) animatsiyalari o'rniga hamma joyda bir xil fade -->
+        <item name="android:windowAnimationStyle">@style/FadeWindowAnimation</item>
+    </style>
+
+    <style name="FadeWindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+        <item name="android:taskOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:taskOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:taskCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:taskCloseExitAnimation">@anim/fade_out</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/fade_in</item>
+        <item name="android:taskToFrontExitAnimation">@anim/fade_out</item>
+        <item name="android:taskToBackEnterAnimation">@anim/fade_in</item>
+        <item name="android:taskToBackExitAnimation">@anim/fade_out</item>
     </style>
 
     <!-- Ilova ochilishidagi splash (eskisi bilan bir xil). -->
@@ -16,5 +33,6 @@
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_words_splashscreen</item>
         <item name="windowSplashScreenBackground">@color/ic_words_splashscreen_background</item>
         <item name="postSplashScreenTheme">@style/Theme.Words</item>
+        <item name="android:windowAnimationStyle">@style/FadeWindowAnimation</item>
     </style>
 </resources>
