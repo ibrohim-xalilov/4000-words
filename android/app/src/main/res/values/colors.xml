@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Faqat XML resurslar (vektorlar, ikonka, splash, oyna foni) ishlatadigan ranglar.
+    Compose UI ranglari ui/theme/Color.kt da.
+-->
+<resources>
+    <color name="white">#FFFFFF</color>
+
+    <color name="main_background">#F3ECDF</color>
+    <color name="primary">#1E9E48</color>
+    <color name="ripple">#D3F4DD</color>
+    <color name="brand">#1E9E48</color>
+    <color name="secondary_text">#3B3226</color>
+    <color name="text_no_background">#7A6E5D</color>
+
+    <color name="logo">#E1FFE8</color>
+    <color name="logo_line">#E1FFE8</color>
+    <color name="logo_background">#03C03C</color>
+
+    <color name="ic_words_splashscreen">#E1FFE8</color>
+    <color name="ic_words_splashscreen_line">#00E1FFE8</color>
+    <color name="ic_words_splashscreen_background">#29C258</color>
+</resources>

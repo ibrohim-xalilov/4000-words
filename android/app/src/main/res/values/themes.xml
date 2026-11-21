@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Oyna temasi. Compose ekranlari ranglarni AppTheme'dan oladi; bu yerda faqat
+        birinchi kadrgacha ko'rinadigan oyna foni.
+    -->
+    <style name="Theme.Words" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/main_background</item>
+        <!-- Splash yopilgach tizim panellari shu qiymatlarga qaytadi -->
+        <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/light_system_bars</item>
+    </style>
+
+    <!-- Ilova ochilishidagi splash (eskisi bilan bir xil). -->
+    <style name="Theme.Words.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_words_splashscreen</item>
+        <item name="windowSplashScreenBackground">@color/ic_words_splashscreen_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.Words</item>
+    </style>
+</resources>

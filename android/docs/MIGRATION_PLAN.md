@@ -1,0 +1,284 @@
+# 4000 Words: XML → Jetpack Compose ko'chirish rejasi
+
+Eski loyiha: `android-old/` (v5.3.0, versionCode 31, XML + ViewBinding, 12 Activity).
+Yangi loyiha: `android/` (Compose, single-activity).
+
+**Asosiy qoida:** foydalanuvchi uchun hech narsa o'zgarmaydi. UI, animatsiyalar, splash, saqlangan progress
+va deep linklar avvalgidek ishlaydi. Ichki kod esa noldan, toza yoziladi. Eski koddan **faqat xatti-harakat**
+ko'chiriladi, kod copy-paste qilinmaydi.
+
+---
+
+## 1. Ish tartibi
+
+- Har bosqich alohida commit (yoki commitlar to'plami) bo'ladi. Keyingisiga faqat oldingisi tasdiqlangandan
+  keyin o'tiladi.
+- Har bir ekran tugagach, eski va yangi ilova bir qurilmada yonma-yon solishtiriladi: light va dark rejim,
+  kichik va katta ekran.
+- `android-old/` faqat o'qish uchun manba. Unga hech qanday o'zgartirish kiritilmaydi.
+- Har bir ekran uchun `@Preview` (light va dark) yoziladi. Logika (progress, quiz, sync, parser) uchun
+  unit test bo'ladi.
+- Har bosqich oxirida build va testlar o'tishi shart.
+
+---
+
+## 2. O'zgarmasligi SHART bo'lgan narsalar
+
+Bu bo'lim yangilanishda (eski 5.3.0 dan yangi versiyaga) foydalanuvchi ma'lumoti va ko'rinishini saqlash uchun.
+
+### 2.1 Ilova identifikatori va build
+| Narsa | Qiymat |
+|---|---|
+| applicationId | `uz.alien.dictup` (staging: `.staging` suffiksi, nomi "4000 Words Staging") |
+| versionCode | 31 dan katta (32 dan boshlanadi) |
+| Imzo (signing key) | eskisi bilan bir xil, aks holda Play Store yangilanishni qabul qilmaydi |
+| Build type'lar | `debug`, `release`, `staging` (release nusxasi) |
+| `allowBackup` | `false` (yangi shablonda `true`, tuzatiladi) |
+| Ikonkalar | `ic_words`, `ic_words_round`, `ic_words_notification` |
+
+### 2.2 Ma'lumotlar bazasi (eng muhimi)
+- **Room DB:** `app_database`, **version 1**. Jadval va ustunlar aynan shunday qolishi kerak:
+  - `words`: id (PK, autoGenerate), word, transcription, type, definition, sentence, collectionId, partId, unitId
+  - `native_words`: `words` ustunlari + nativeLanguage
+  - `stories`: id, title, content, collectionId, partId, unitId
+  - `native_stories`: `stories` ustunlari + nativeLanguage
+  - `scores`: id, collectionId, partId, unitId, nativeWordId, correctCount, incorrectCount (bu foydalanuvchi progressi)
+- Yangi Room entity'lari eski sxemani **aynan** hosil qilishi kerak. Room `identity_hash` ni tekshiradi,
+  shuning uchun mos kelmasa ilova crash bo'ladi. Shu sababli birinchi qadam: eski sxemani eksport qilib,
+  yangisi bilan solishtirish.
+- **Legacy DB:** `app_db` v3, `word_table`. Juda eski versiyadan kelganlar uchun bir martalik ko'chirish:
+  score id = legacy id + 1601; `level > 0` bo'lsa correctCount, `level < 0` bo'lsa incorrectCount.
+  Belgi: `is_legacy_db_migrated`.
+- **ID sxemasi:** word, native_word va score bir xil ID'ga ega. Beginner 1..1600, Essential 1601..5200.
+  Asset hikoyalari: Beginner 1.., Essential 241... Dist hikoyalari: 100000 + server id.
+
+### 2.3 Sozlamalar fayllari
+- **DataStore** `data_store`:
+  - `tts_pitch`, `tts_speed`
+  - `is_sfx_available`, `is_bg_music_available`
+  - `local_*_version_*` kalitlari
+  - `is_legacy_db_migrated`
+  - `dist_v1_part_hashes`
+- **SharedPreferences** `SHARED_PREFS`:
+  - `IS_FIRST_TIME`, `WELCOME_SEEN_VERSION`
+  - `LAST_COLLECTION`, `LAST_PART`, `LAST_COLLECTION_ID`
+  - `news_last_seen`, `news_last_full_sync`, `news_vote_{id}`
+  - `last_shown_ad_time`, `daily_shown_add_count`
+- Yangi ilovada bitta DataStore qoladi. SharedPreferences qiymatlari `SharedPreferencesMigration` orqali bir
+  marta, kalit nomlari o'zgarmagan holda ko'chiriladi.
+
+### 2.4 Tashqi kontraktlar
+- **Asset fayllari:** `b-words`, `b-u-words`, `e-words`, `e-u-words`, `b-stories`, `b-u-stories`, `e-stories`,
+  `e-u-stories` (`.json`). Formati o'zgarmaydi, `null_of_...` qiymati "yo'q" degani.
+- **Dist sync:** `https://pub-6e47b1773dc442dc969c5d51b2cfe125.r2.dev/dist/v1/` (`manifest.json`, `schema.json`,
+  `common.data.gz`, qismlar: sha256 → gzip → CSV). Rasmlar: `/pictures/{wordId}.jpg`.
+- **Firestore:** `news/{id}` va `news/{id}/votes/{uid}`, anonim auth. App Check: debug'da Debug provider,
+  release va staging'da Play Integrity.
+- **Remote Config kalitlari:** `ads_available`, `assets_version`, `developer`, `developer_contact`,
+  `frequency_of_ads`, `instagram`, `is_referral_available`, `telegram`, `website`.
+- **Deep linklar:**
+  - Sxemalar `app`, `http`, `https`, host `4000.uz` (http va https uchun `autoVerify`).
+  - Yo'llar: `/lesson?c&p&u&sn`, `/next`, `/test`, `/settings`, `/share`, `/rate`, `/statistics`,
+    `/more_apps`, `/donate`, `/about`.
+  - Parametrlarni tekshirish qoidalari eskisidagidek qoladi (collection 0..1; Beginner: part 0..3, unit 0..19;
+    Essential: part 0..5, unit 0..29; sn 0..2).
+- **AdMob:**
+  - App ID: `ca-app-pub-7031957988362944~6054415021`
+  - Interstitial: `/5271395557`
+  - Rewarded: `/4534925817`
+  - debug va staging'da test ID'lar ishlatiladi.
+- **FCM:** default notification icon. Topic'lar yo'q.
+- **WorkManager:** eski `internet_sync_work` ishi bekor qilinadi (bu qadam saqlanadi).
+
+### 2.5 Ko'rinish va animatsiyalar
+| Element | Eskisi | Yangisida |
+|---|---|---|
+| Splash | `core-splashscreen`, `Theme.App.SplashScreen`: animatsiyali vektor `ic_words_splashscreen`, fon `#29C258` | Xuddi shu tema va AVD, `installSplashScreen()` faqat `MainActivity` da |
+| Welcome | Har versiyada 1 marta (`WELCOME_SEEN_VERSION`). Kubning 3 qirrasi navbat bilan "moddiylashadi" (400ms, 70ms oraliq, rotation −20/12/20 → 0, scale 0.5 → 1), ko'tariladi (450ms, ekranning 1/6 qismi), harfma-harf "4000 Words" (600ms, linear) va tagline (900ms), pastda "matrix decode" (14 kadr × 45ms), yakuniy pauzadan keyin fade bilan yopiladi | Compose `Animatable` + coroutine bilan **aynan shu vaqt va easing** (FastOutSlowIn) bilan. Keyin bildirishnoma ruxsati so'raladi |
+| Ekran o'tishlari | Hammasi fade in/out, 274ms, accelerate_decelerate | Navigatsiyadagi `transitionSpec` da xuddi shunday |
+| Dialoglar | Kirish: alpha 200ms decelerate_quad. Chiqish: 150ms accelerate_quad | Umumiy `AppDialog` komponentida |
+| Drawer | Ochila boshlaganda progress barlari 0 dan foizgacha to'ladi, yopilganda 0 ga qaytadi. Chap chetda gesture exclusion 100px. Faqat bosh ekranda | `ModalNavigationDrawer` + `drawerState` kuzatuvi |
+| Boshqalar | Quiz: yulduzlar, ball sanog'i animatsiyasi, delta "+1" pop, cross-fade, fon musiqasi (6s fade-in, 1s fade-out), SFX. Confetti. SpoilerTextView (zarrachalar). TypeWriter matn. Word tooltip. Fon patternlari (Icon/Dot). News so'rovnoma bar animatsiyasi (600ms) | Har biri Compose komponenti sifatida qayta yoziladi |
+| Shriftlar / ranglar | `golos.ttf`, `shuttle_x.otf`, `colors.xml` (light va night) | `ui/theme` ga aynan ko'chiriladi |
+| Edge-to-edge | Shaffof status va navigation bar, inset'lar qo'lda hisoblanadi | `enableEdgeToEdge()` + `WindowInsets` / `Scaffold` |
+
+---
+
+## 3. Yangisiga o'tmasligi kerak bo'lgan xato uslublar
+
+Har bir punkt eski kodda topilgan. O'ng ustunda yangi loyihadagi qoida.
+
+### 3.1 Ma'lumotlar xavfsizligi (birinchi navbatda)
+| Eskisida | Yangisida |
+|---|---|
+| `fallbackToDestructiveMigration` va `exportSchema=false`: versiya oshsa butun progress o'chadi | `exportSchema=true`, sxema JSON'lari git'da. Destructive fallback **yo'q**. Har bir versiya uchun yozilgan migration va `MigrationTestHelper` testi |
+| Legacy ko'chirish `forEach` ichida: flag va `clear()` har so'zda chaqiriladi; jadval bo'sh bo'lsa flag hech qachon qo'yilmaydi; DB yopilmaydi | Bitta tranzaksiya, flag oxirida bir marta qo'yiladi, DB `close()` qilinadi, test bilan tekshiriladi |
+| Score yozish read-modify-write, tranzaksiyasiz | Atomik `UPDATE scores SET correctCount = correctCount + 1 ...` |
+| Sync har `onResume` da ishga tushadi, mutex yo'q; ikki sync aralashib ketadi | Bitta `SyncManager` (single-flight `Mutex`), ilova ochilganda va `STARTED` holatida, throttle bilan |
+| Dist yozuvlari tranzaksiyasiz; xato bo'lsa ham hash saqlanadi | `withTransaction { ... }`, hash faqat muvaffaqiyatdan keyin saqlanadi |
+| Ro'yxatlar indeks bo'yicha juftlanadi, `ORDER BY` yo'q, `chunked(20)` | Juftlash ID bo'yicha. Har bir so'rovda aniq `ORDER BY` |
+| `WordDto` mapper'larida `t`/`tp` ikki joyda teskari | Bitta mapper va unit test (avval eski xatti-harakat aniqlanadi, keyin qaror qilinadi) |
+
+### 3.2 Arxitektura
+| Eskisida | Yangisida |
+|---|---|
+| `BaseActivity` "god class": splash, drawer, inset, back, news badge, tooltip hammasi bitta joyda, meros orqali | Single-activity. Umumiy narsalar composable komponentlar va `AppState` orqali, meros yo'q |
+| `installSplashScreen()` har bir Activity'da chaqiriladi | Faqat `MainActivity` da, `setKeepOnScreenCondition` bilan |
+| Back callback har `onResume` da qaytadan qo'shiladi (callback'lar yig'ilib boradi) | `BackHandler` composable va navigatsiyaning o'zi |
+| ViewModel ichida `Intent` va `R.color`/`R.drawable` saqlanadi | ViewModel faqat `UiState` (immutable `data class`) va bir martalik event'lar beradi, Android resurslari UI qatlamida |
+| Katta Parcelable ro'yxatlar intent orqali uzatiladi, `SavedStateGuard` hack | Route'da faqat ID'lar (collection/part/unit), ma'lumot repository'dan olinadi |
+| Domain qatlami `Context`, Gson, HTTP va legacy DB'ga bog'liq; modellar `@Parcelize` | Domain sof Kotlin. Parsing, network va DB faqat `data` qatlamida |
+| Repository'lar DAO'ni shunchaki uzatadi, use case'lar ham bo'sh uzatuvchi | Repository haqiqiy manba (offline-first, Flow). Use case faqat bir nechta repo'ni birlashtiradigan joyda |
+| DI qo'lda (`@Provides` bilan hamma narsa), dublikat provider, har safar yangi `OkHttpClient` | `@Inject constructor` + `@Binds`. Bitta `OkHttpClient` singleton |
+| SharedPreferences va DataStore aralash; `edit{}` ichida `apply()` | Faqat DataStore, `SharedPreferencesMigration` orqali |
+| `postDelayed(DURATION)` bilan deep link ochish | Navigatsiya tayyor bo'lgach deep link route'ga o'giriladi, `delay` yo'q |
+| `onActivityResult` / `requestPermissions(code)` (deprecated) | `rememberLauncherForActivityResult` |
+| Update: `IMMEDIATE` tekshiriladi, `FLEXIBLE` boshlanadi | Bitta aniq oqim (FLEXIBLE) va `InstallStateUpdatedListener` |
+| Reklama obyektlari `Application` dagi global `var`, `WordTooltip` global singleton | `AdsManager` (Hilt singleton, StateFlow). Tooltip composable holatida |
+| `MediaPlayer` + `Handler` bilan qo'lda fade | `SoundPool` (SFX) va lifecycle'ga bog'langan `AudioController` |
+| TTS singleton'da bitta umumiy callback, default qiymat 0f | Har bir chaqiruvga alohida callback (`suspend fun speak()`), default 1.0f |
+
+### 3.3 Kod sifati
+| Eskisida | Yangisida |
+|---|---|
+| Xatolar yutiladi (`catch {}`), UI xatoni bilmaydi | `Result`/sealed xato turlari, UI'da xato holati |
+| `!!`, `delay(5)` bilan animatsiya sikli, `null` signal sifatida ishlatiladi | `!!` yo'q. Animatsiya faqat UI'da (Compose animation API) |
+| Magic sonlar (0..3, 0..5, 20, 5200, 7 variant) bir necha faylda takrorlanadi | `CourseStructure` konstantalari bitta joyda |
+| `GetScoreOfBeginner` va `GetScoreOfEssential` nusxa; matnni bo'lish funksiyasi 2 joyda | Bitta umumiy funksiya |
+| Matnlar kod ichida ("Versiya", Toast'lar va h.k.) | `strings.xml` |
+| Release'da logging yoqilgan, FCM token log qilinadi | Faqat debug'da log (Timber yoki `if (DEBUG)`), maxfiy ma'lumot log qilinmaydi |
+| Foydalanuvchiga mock hikoyalar ko'rsatiladi | Bo'sh holat (empty state) ko'rsatiladi |
+| Ishlatilmagan kod: Retrofit API'lar, cache yo'li, keraksiz kalitlar | Ko'chirilmaydi |
+| `SelectViewModel` kaliti `"${LAST_PART_ID}_$currentCollection"`: StateFlow obyektining `toString()` qo'yiladi, kalit buzuq | `.value` ishlatiladi (eski buzuq kalitni ko'chirish shart emas) |
+| `MutableStateFlow` va `var` lar public | Faqat `private val _state` va public `StateFlow` |
+
+---
+
+## 4. Yangi arxitektura
+
+- **UI:** Jetpack Compose + Material3 (eski ranglar bilan moslangan theme), single `MainActivity`.
+- **Navigatsiya:** type-safe route'lar (`@Serializable`). Fade transition global. Deep linklar route'larga
+  map qilinadi.
+- **Holat:** `ViewModel` → `StateFlow<UiState>` → `collectAsStateWithLifecycle()`. Composable'lar stateless,
+  `Screen(state, onAction)` ko'rinishida.
+- **DI:** Hilt (`hilt-navigation-compose`).
+- **Ma'lumot:** Room, DataStore, OkHttp, kotlinx.serialization (Gson o'rniga), Coroutines/Flow.
+- **Boshqa:** Coil 3 (Glide o'rniga), Firebase (Firestore, Auth, App Check, Remote Config, FCM, Analytics),
+  AdMob, Play In-App Update.
+- **Paketlar** (avval bitta `:app` moduli, qatlamlar paket bo'yicha qat'iy ajratiladi; build sekinlashsa
+  `core`/`feature` modullarga bo'linadi):
+  ```
+  uz.alien.dictup
+  ├─ core/
+  │  ├─ model/        # sof Kotlin modellar, CourseStructure
+  │  ├─ database/     # Room (eski sxema), DAO, migrations, legacy
+  │  ├─ datastore/    # Preferences + SharedPrefs migration
+  │  ├─ network/      # OkHttp, dist manifest/CSV parser
+  │  ├─ data/         # repository'lar, SyncManager
+  │  ├─ designsystem/ # theme, AppBar, AppDialog, pattern'lar, Confetti, Spoiler, TypeWriter...
+  │  ├─ ads/  audio/  tts/  analytics/
+  ├─ feature/
+  │  ├─ welcome/ home/ select/ pick/ lesson/ memorize/ story/ quiz/ result/
+  │  ├─ news/ settings/ about/
+  ├─ navigation/      # route'lar, NavHost, deep link
+  └─ MainActivity, App
+  ```
+- **Gradle:** version catalog, KSP, `buildConfig`, R8 (`isMinifyEnabled`, `isShrinkResources`).
+
+---
+
+## 5. Bosqichlar
+
+Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan keyingisiga o'tiladi.
+
+### Bosqich 0: Loyiha asosi ✅ (2026-11-21)
+- Gradle: version catalog yangilanadi; Hilt, KSP, Room, Serialization, Firebase va AdMob plaginlari qo'shiladi.
+- `debug`/`release`/`staging` build type'lari va `BuildConfig` maydonlari.
+- `applicationId` va versiya. `allowBackup=false`. `google-services.json`.
+- Resurslar ko'chiriladi: shriftlar, `raw/` ovozlar, ikonkalar, kerakli vektorlar, splash AVD, `colors.xml`,
+  `strings.xml`, `assets/*.json`.
+- **Tayyor:** bo'sh ilova ochiladi, `assembleDebug`/`assembleStaging` o'tadi.
+
+### Bosqich 1: Ma'lumot qatlami
+- Eski DB sxemasini eksport qilib solishtiriladi. Yangi entity'lar aynan shu sxemani beradi, `exportSchema=true`.
+- DataStore va SharedPrefs migration. Legacy `app_db` ko'chirish (tuzatilgan holda).
+- Asset seeding (versiya kalitlari bilan) va score'larni yaratish (5200 ta).
+- Dist sync (manifest, sha256, gzip, CSV) tranzaksiya bilan, `SyncManager` single-flight.
+- Repository'lar: Words, Stories, Scores/Progress, Settings, News (Firestore), RemoteConfig.
+- Unit testlar: progress formulasi (`clamp(correct − incorrect, 0..5) / 5`), quiz generatsiyasi, CSV parser,
+  mapper'lar, migration testlari.
+- **Tayyor:** testlar o'tadi. **Eski 5.3.0 o'rnatilgan qurilmaga** yangi build ustidan o'rnatilganda progress
+  saqlanib qoladi (vaqtinchalik debug ekranda tekshiriladi).
+
+### Bosqich 2: Dizayn tizimi
+- `AppTheme` (light va dark ranglar, Golos typography, shapes, dimens).
+- Komponentlar:
+  - `AppBar` (sarlavha, nav ikonka, badge, action'lar)
+  - `AppDialog` (200/150ms animatsiya)
+  - `AnimatedProgressBar`
+  - `IconPattern`/`DotPattern` fon modifier'lari
+  - `Confetti`, `SpoilerText`, `TypeWriterText`, `WordTooltip`, `SpeechRateControl`
+- Har biri uchun preview.
+- **Tayyor:** komponentlar preview'da eskisi bilan solishtiriladi.
+
+### Bosqich 3: Ilova qobig'i
+- `MainActivity`: splash (`setKeepOnScreenCondition`), edge-to-edge.
+- Navigatsiya va 274ms fade transition.
+- Drawer: menyu, news badge, progress animatsiyasi, versiya, Telegram havolalari, gesture exclusion.
+- Back handling. Deep link'larni route'larga o'girish.
+- **Tayyor:** splash eskisi bilan bir xil. Barcha deep linklar (adb bilan) to'g'ri ekranga olib boradi.
+
+### Bosqich 4: Welcome
+- Animatsiya to'liq qayta yaratiladi (2.5-bo'limdagi vaqtlar bilan). Har versiyada 1 marta ko'rsatiladi.
+  Footer bosilsa Telegram ochiladi. Tugagach bildirishnoma ruxsati so'raladi.
+- **Tayyor:** eskisi bilan video yonma-yon solishtiriladi.
+
+### Bosqich 5: Home
+- Beginner (4 ustun) va Essential (3 ustun) kitob gridlari, progress.
+- "Test" tugmasi, "next lesson" logikasi.
+- In-app update, news refresh.
+
+### Bosqich 6: Select va Pick
+- Select: to'plam va qism (ichma-ich `HorizontalPager`), unit tanlash, quiz soni.
+- Pick: qism pager, unit ro'yxati, `auto_open`.
+- Ichma-ich pager scroll muammosini Compose `nestedScroll` hal qiladi; eski `NestedScrollableHost` kerak bo'lmaydi.
+
+### Bosqich 7: Lesson va Memorize
+- Lesson: so'z kartochkalari pager, indikator nuqtalar, oxirgi sahifa, tarjima tooltip, TTS, rasm (Coil),
+  rewarded reklama bilan o'qish rejimi (kuniga 3 ta, `DailyAdQuota`).
+- Memorize dialog: spoiler bilan yashirish.
+
+### Bosqich 8: Story
+- Hikoya sahifalari, Markdown, so'z tooltip, TTS va tezlik dialogi, reklama dialogi.
+- Markdown uchun qaror kerak (6-bo'lim).
+
+### Bosqich 9: Quiz va Result
+- 7 variantli savollar, yo'nalish tasodifiy, progress animatsiyasi, "+1" delta.
+- SFX va fon musiqasi (sozlamalarga bog'liq, fade).
+- Natija: yulduzlar, ball sanog'i, matnlar, qayta boshlash.
+- Interstitial reklama. Score'lar atomik yoziladi.
+
+### Bosqich 10: News, Settings, About
+- News: Firestore kesh, keyin server; o'qilmaganlar; so'rovnoma (1 ovoz, natija ovozdan keyin); rasm,
+  Telegram havolasi, pattern fon.
+- Settings: TTS tezlik va balandlik, SFX, musiqa.
+- About.
+
+### Bosqich 11: Integratsiyalar va release
+- FCM servis, Analytics, Remote Config, App Check.
+- R8/ProGuard qoidalari, Baseline Profile (tez ochilish uchun).
+- **Yakuniy test:** eski 5.3.0 → yangi versiyaga yangilash (staging va release), barcha ekranlar, light va dark
+  rejim, eski va yangi Android versiyalari, ekran burilishi.
+- **Tayyor:** staging build ichki test trekida tekshiriladi.
+
+---
+
+## 6. Qabul qilingan qarorlar
+
+1. **Markdown (Story va News):** Compose markdown kutubxonasi ishlatiladi, Markwon olib tashlanadi.
+2. **Statistics va More:** ekranlar olib tashlanadi. `/statistics` va `/more_apps` deep linklari endi
+   noma'lum yo'l sifatida qaraladi (ilova bosh ekranda ochiladi).
+3. **`text/x-dsrc` intent-filter:** olib tashlanadi.
+4. **Modullar:** bitta `:app` moduli, qatlamlar paketlar orqali ajratiladi.
+5. **`t`/`tp` mapper farqi:** tuzatiladi. Mavjud foydalanuvchilarda noto'g'ri yozilgan `native_words`
+   ma'lumotlari qayta seed qilinadi (seed versiyasi oshiriladi). `scores` jadvaliga tegilmaydi.
