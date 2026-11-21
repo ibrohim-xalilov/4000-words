@@ -371,6 +371,8 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - **Natija:** 220 ms crossfade, yulduzlar overshoot animatsiyasi bilan (3-yulduzdan keyin salyut), ball
   sanog'i, baho matni, statistika kartalari, "Qayta boshlash" va "Chiqish".
 - Natijadan oldingi interstitial reklama 11-bosqichga qoldirildi.
+- Keyin qo'shildi: har yulduz chiqqanda kalimba ovozi (`res/raw/result_star_*.wav`, generatori
+  `android/tools/sounds/render-star-sounds.js`). Konfetti va natija ochilishi ovozsiz (tanlov bo'yicha).
 - **Emulyatorda tekshirildi:**
   - 5 savollik test oxirigacha ishladi; bazada `correctCount`/`incorrectCount` 5/15 ga o'zgardi;
   - qayta boshlash ishlaydi; orqaga tugmasi Select'ga qaytaradi.

@@ -171,6 +171,7 @@ fun QuizScreen(onExit: () -> Unit, viewModel: QuizViewModel = hiltViewModel()) {
         shownResult?.let {
             ResultContent(
                 score = it,
+                onStarShown = audio::playStar,
                 onCelebrate = { confetti.salute() },
                 onRetry = viewModel::restart,
                 onExit = onExit,
@@ -333,6 +334,8 @@ private fun QuizButton(text: String, enabled: Boolean, onClick: () -> Unit) {
 @Composable
 private fun ResultContent(
     score: QuizScore,
+    /** Yulduz chiqqanda (0..2): ovozi uchun. */
+    onStarShown: (Int) -> Unit,
     onCelebrate: () -> Unit,
     onRetry: () -> Unit,
     onExit: () -> Unit,
@@ -351,6 +354,7 @@ private fun ResultContent(
             launch {
                 delay(i * 280L)
                 litCount = i + 1
+                onStarShown(i)
                 stars[i].snapTo(0.3f)
                 stars[i].animateTo(1f, tween(380, easing = OvershootEasing))
                 if (i == 2) {

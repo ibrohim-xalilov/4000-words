@@ -12,17 +12,21 @@ import kotlinx.coroutines.delay
 import uz.alien.dictup.R
 
 /**
- * Test ovozlari (eskisidagidek): to'g'ri/xato effektlari va fonda takrorlanuvchi musiqa.
+ * Test ovozlari: to'g'ri/xato effektlari, natijadagi yulduz ovozlari va fonda takrorlanuvchi musiqa.
  * Musiqa sekin kuchayib (fade-in) boshlanadi va sekin pasayib to'xtaydi.
  */
 class QuizAudio(context: Context) {
 
     private val soundPool = SoundPool.Builder()
-        .setMaxStreams(2)
+        .setMaxStreams(3)
         .setAudioAttributes(attributes(AudioAttributes.CONTENT_TYPE_SONIFICATION))
         .build()
     private val correctSound = soundPool.load(context, R.raw.correct, 1)
     private val wrongSound = soundPool.load(context, R.raw.wrong, 1)
+
+    /** Natijada har yulduz chiqqanda (kalimba, har biri bir pog'ona balandroq; `tools/sounds`). */
+    private val starSounds = listOf(R.raw.result_star_1, R.raw.result_star_2, R.raw.result_star_3)
+        .map { soundPool.load(context, it, 1) }
 
     private val music: MediaPlayer? = MediaPlayer.create(
         context, R.raw.quiz_loop, attributes(AudioAttributes.CONTENT_TYPE_MUSIC), 0,
@@ -34,6 +38,12 @@ class QuizAudio(context: Context) {
 
     fun playAnswer(correct: Boolean) {
         soundPool.play(if (correct) correctSound else wrongSound, soundEffectsVolume, soundEffectsVolume, 1, 0, 1f)
+    }
+
+    /** @param index 0..2 */
+    fun playStar(index: Int) {
+        val sound = starSounds.getOrNull(index) ?: return
+        soundPool.play(sound, soundEffectsVolume, soundEffectsVolume, 1, 0, 1f)
     }
 
     /** Musiqa 0 dan [musicMaxVolume] gacha [durationMs] ichida kuchayadi. */
