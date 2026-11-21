@@ -199,16 +199,26 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
   `strings.xml`, `assets/*.json`.
 - **Tayyor:** bo'sh ilova ochiladi, `assembleDebug`/`assembleStaging` o'tadi.
 
-### Bosqich 1: Ma'lumot qatlami
-- Eski DB sxemasini eksport qilib solishtiriladi. Yangi entity'lar aynan shu sxemani beradi, `exportSchema=true`.
-- DataStore va SharedPrefs migration. Legacy `app_db` ko'chirish (tuzatilgan holda).
-- Asset seeding (versiya kalitlari bilan) va score'larni yaratish (5200 ta).
-- Dist sync (manifest, sha256, gzip, CSV) tranzaksiya bilan, `SyncManager` single-flight.
-- Repository'lar: Words, Stories, Scores/Progress, Settings, News (Firestore), RemoteConfig.
-- Unit testlar: progress formulasi (`clamp(correct − incorrect, 0..5) / 5`), quiz generatsiyasi, CSV parser,
-  mapper'lar, migration testlari.
-- **Tayyor:** testlar o'tadi. **Eski 5.3.0 o'rnatilgan qurilmaga** yangi build ustidan o'rnatilganda progress
-  saqlanib qoladi (vaqtinchalik debug ekranda tekshiriladi).
+### Bosqich 1: Ma'lumot qatlami ✅ (2026-11-21)
+- Room: eski sxema aynan qayta yaratildi, `exportSchema=true` (`app/schemas/`). Identity hash eski ilova
+  bilan bir xil: `87ff9022dfc86c1203d8112deb1fc752` (`AppDatabaseSchemaTest`).
+- DataStore: yagona `data_store`. `SHARED_PREFS` bir marta ko'chiriladi, ishlatilmaydigan kalitlar o'chiriladi.
+- Asset seed: har to'plam o'z versiyasi bilan, bitta tranzaksiyada. O'zbekcha so'zlar versiyasi `2.0`:
+  eski `t`/`tp` almashuvi mavjud foydalanuvchilarda ham tuzatiladi, `scores` ga tegilmaydi.
+- Faqat `null_of_...` belgilaridan iborat `b-stories`, `b-u-stories`, `e-u-stories` olib tashlandi.
+  `native_stories` jadvali faqat sxema uchun qoldi.
+- Legacy `app_db`: SQLite orqali o'qiladi, bitta tranzaksiyada ko'chiriladi, fayl o'chiriladi.
+  Fayl yo'q bo'lsa yaratilmaydi.
+- Dist sync: sof `DistChapterMapper` + `DistSynchronizer`. Har qism tranzaksiyada yoziladi,
+  hash faqat muvaffaqiyatdan keyin saqlanadi.
+- `ContentSyncManager`: yagona kirish nuqtasi, `Mutex`. Mahalliy tayyorlash har jarayonda bir marta,
+  server sinxroni 15 daqiqada bir martadan ko'p emas.
+- Repository'lar: `CourseRepository` (so'zlar ID bo'yicha JOIN, hikoyalar), `ProgressRepository`
+  (SQL agregatlar, Flow, atomik javob yozish). `QuizGenerator` sof funksiya.
+- News (Firestore) va Remote Config repository'lari o'z ekranlari bilan birga 10–11-bosqichlarda yoziladi.
+- Testlar: 26 ta JVM va 7 ta instrumented test.
+- **Haqiqiy yangilanish tekshirildi:** eski 5.3.0 (debug) ga progress qo'shilib, ustidan yangi build
+  o'rnatildi. Progress aynan saqlandi, `t`/`tp` tuzatildi, sozlamalar ko'chdi, ilova yiqilmadi.
 
 ### Bosqich 2: Dizayn tizimi
 - `AppTheme` (light va dark ranglar, Golos typography, shapes, dimens).
