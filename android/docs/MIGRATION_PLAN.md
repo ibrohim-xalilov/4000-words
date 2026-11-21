@@ -96,7 +96,7 @@ Bu bo'lim yangilanishda (eski 5.3.0 dan yangi versiyaga) foydalanuvchi ma'lumoti
 | Splash | `core-splashscreen`, `Theme.App.SplashScreen`: animatsiyali vektor `ic_words_splashscreen`, fon `#29C258` | Xuddi shu tema va AVD, `installSplashScreen()` faqat `MainActivity` da |
 | Welcome | Har versiyada 1 marta (`WELCOME_SEEN_VERSION`). Kubning 3 qirrasi navbat bilan "moddiylashadi" (400ms, 70ms oraliq, rotation −20/12/20 → 0, scale 0.5 → 1), ko'tariladi (450ms, ekranning 1/6 qismi), harfma-harf "4000 Words" (600ms, linear) va tagline (900ms), pastda "matrix decode" (14 kadr × 45ms), yakuniy pauzadan keyin fade bilan yopiladi | Compose `Animatable` + coroutine bilan **aynan shu vaqt va easing** (FastOutSlowIn) bilan. Keyin bildirishnoma ruxsati so'raladi |
 | Ekran o'tishlari | Hammasi fade in/out, 274ms, accelerate_decelerate | Navigatsiyadagi `transitionSpec` da xuddi shunday |
-| Dialoglar | Kirish: alpha 200ms decelerate_quad. Chiqish: 150ms accelerate_quad | Umumiy `AppDialog` komponentida |
+| Dialoglar | Standart `AlertDialog` oynasi, kenglik ekranning 85% (Memorize: 92%), oyna foni shaffof, fon va burchaklar kontentda. (`dialog_enter/exit` faqat hech qayerda chaqirilmaydigan `base_dialog` da edi.) | Umumiy `AppDialog` komponenti |
 | Drawer | Ochila boshlaganda progress barlari 0 dan foizgacha to'ladi, yopilganda 0 ga qaytadi. Chap chetda gesture exclusion 100px. Faqat bosh ekranda | `ModalNavigationDrawer` + `drawerState` kuzatuvi |
 | Boshqalar | Quiz: yulduzlar, ball sanog'i animatsiyasi, delta "+1" pop, cross-fade, fon musiqasi (6s fade-in, 1s fade-out), SFX. Confetti. SpoilerTextView (zarrachalar). TypeWriter matn. Word tooltip. Fon patternlari (Icon/Dot). News so'rovnoma bar animatsiyasi (600ms) | Har biri Compose komponenti sifatida qayta yoziladi |
 | Shriftlar / ranglar | `golos.ttf`, `shuttle_x.otf`, `colors.xml` (light va night) | `ui/theme` ga aynan ko'chiriladi |
@@ -220,16 +220,26 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - **Haqiqiy yangilanish tekshirildi:** eski 5.3.0 (debug) ga progress qo'shilib, ustidan yangi build
   o'rnatildi. Progress aynan saqlandi, `t`/`tp` tuzatildi, sozlamalar ko'chdi, ilova yiqilmadi.
 
-### Bosqich 2: Dizayn tizimi
-- `AppTheme` (light va dark ranglar, Golos typography, shapes, dimens).
+### Bosqich 2: Dizayn tizimi ✅ (2026-11-21)
+- `AppTheme`: eski `colors.xml` va `values-night` dagi ishlatiladigan ranglar (`AppColors`), Material3
+  sxemasi eski `Theme.Words` dagidek, ripple `background_ripple` rangida. Matn uslubi `TextView` ga
+  moslangan (`includeFontPadding`, qo'shimcha qator balandligi va harf oralig'i yo'q). Shrift berilmagan
+  joyda tizim shrifti ishlatiladi (eskisidagidek).
 - Komponentlar:
-  - `AppBar` (sarlavha, nav ikonka, badge, action'lar)
-  - `AppDialog` (200/150ms animatsiya)
-  - `AnimatedProgressBar`
-  - `IconPattern`/`DotPattern` fon modifier'lari
-  - `Confetti`, `SpoilerText`, `TypeWriterText`, `WordTooltip`, `SpeechRateControl`
-- Har biri uchun preview.
-- **Tayyor:** komponentlar preview'da eskisi bilan solishtiriladi.
+  - `AppBar` (+ `AppBarIconAction`, `AppBarTextAction`, news badge)
+  - `AppDialog`
+  - `animatedPercent` (900ms, `DecelerateInterpolator(1.5)`)
+  - `iconPatternBackground` (o'sha algoritm va seed)
+  - `ConfettiOverlay` (`salute`)
+  - `SpoilerText`
+  - `SpeechRateControl`
+  - `TranslationBubble`
+- Ko'chirilmadi, chunki eskisida ishlatilmagan: `TypeWriterTextView`, `DotPatternDrawable`,
+  `ConfettiView.celebrate`, `base_dialog` va undagi animatsiyalar, `shuttle_x` shrifti.
+- Tekshiruv: debug'dagi galereya (`adb shell am start -n uz.alien.dictup/.debug.DesignSystemCatalogActivity`).
+  AppBar eski ilova skrinshoti bilan bir xil koordinatalarda chiqdi.
+- **Solishtirish usuli (keyingi bosqichlar uchun):** `android-old` nusxasi scratchpad'da debug
+  `applicationIdSuffix = ".staging"` bilan build qilinadi va yangi ilova bilan yonma-yon o'rnatiladi.
 
 ### Bosqich 3: Ilova qobig'i
 - `MainActivity`: splash (`setKeepOnScreenCondition`), edge-to-edge.

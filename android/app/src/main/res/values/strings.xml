@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">4000 Words</string>
+
+    <!-- Umumiy: ekran o'quvchilari uchun -->
+    <string name="cd_open_menu">Menyuni ochish</string>
+    <string name="cd_back">Orqaga</string>
+
+    <!-- O'qish tezligi -->
+    <string name="cd_speech_slower">Sekinroq</string>
+    <string name="cd_speech_faster">Tezroq</string>
+    <string name="cd_speech_preset">Tezlik %1$s</string>
 </resources>

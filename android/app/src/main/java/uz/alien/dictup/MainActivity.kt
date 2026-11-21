@@ -8,9 +8,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.colorResource
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import dagger.hilt.android.AndroidEntryPoint
+import uz.alien.dictup.core.designsystem.theme.AppTheme
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
@@ -20,12 +20,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            // Bosqich 0: vaqtinchalik bo'sh ekran. Theme 2-bosqichda, navigatsiya 3-bosqichda.
-            Box(
-                Modifier
-                    .fillMaxSize()
-                    .background(colorResource(R.color.main_background))
-            )
+            AppTheme {
+                // Navigatsiya va ekranlar 3-bosqichdan boshlab
+                Box(Modifier.fillMaxSize().background(AppTheme.colors.mainBackground))
+            }
         }
     }
 }

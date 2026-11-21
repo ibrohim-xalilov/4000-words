@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Faqat debug build: dizayn tizimi galereyasi (release'ga kirmaydi). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- adb shell am start -n uz.alien.dictup/.debug.DesignSystemCatalogActivity -->
+        <activity
+            android:name=".debug.DesignSystemCatalogActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Words" />
+    </application>
+</manifest>
