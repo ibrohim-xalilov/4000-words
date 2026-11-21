@@ -40,6 +40,15 @@ data class LessonRoute(
     val storyNumber: Int = 0,
 )
 
+/** Hikoyani o'qish rejimi. */
+@Serializable
+data class StoryRoute(
+    val collection: Int,
+    val part: Int,
+    val unit: Int,
+    val storyId: Int,
+)
+
 /**
  * Test. Tanlangan unitlar bitta to'plamdan: [parts] va [units] bir xil uzunlikda, juft-juft.
  */

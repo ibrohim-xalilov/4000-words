@@ -309,10 +309,31 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
   aniqlandi (`DEFAULT_TEXT_SIZE`).
 - Lesson va Quiz route'lari (`LessonRoute`, `QuizRoute`) qo'shildi, ekranlari 7- va 9-bosqichlarda.
 
-### Bosqich 7: Lesson va Memorize
-- Lesson: so'z kartochkalari pager, indikator nuqtalar, oxirgi sahifa, tarjima tooltip, TTS, rasm (Coil),
-  rewarded reklama bilan o'qish rejimi (kuniga 3 ta, `DailyAdQuota`).
-- Memorize dialog: spoiler bilan yashirish.
+### Bosqich 7: Lesson va Memorize ✅ (2026-11-21)
+- **Lesson:**
+  - so'z chiplari (2 ustun, holat nuqtasi), "So'zlarni yodlash";
+  - hikoya kartasi ekranning qolgan qismini to'ldiradi; navigatsiya paneli ostida gradient, naushnik FAB;
+  - "Keyingi unit": joriy unit stack'dan chiqadi, orqaga Pick'ga qaytaradi;
+  - sarlavhani uzoq bosish yoki FAB o'qish rejimini ochadi (`StoryRoute`, 8-bosqich).
+- **Hikoya:** eskisidagidek faqat birinchi haqiqiy hikoya (`STORY_COUNT = 1`, tablar hech qachon
+  ko'rinmasdi). Dars so'zlari yashil va qalin, bosilsa so'z ustida tarjima chiqadi. Har qanday teginishda
+  tarjima yopiladi.
+- **Kartochkalar karuseli:**
+  - qo'shni kartochkalar yonda (48dp), 8% kichik va 35% xira; sahifa nuqtalari;
+  - ochilish fade + 0.96 dan kattalashish (274ms);
+  - tashqarini bosish yoki orqaga yopadi, qo'shnini bosish unga o'tkazadi;
+  - rasm (Coil), rasm bo'lmasa so'z avto-o'lchamda;
+  - ma'no va misol bosilsa inglizcha/o'zbekcha almashadi, TTS tugmalari;
+  - oxirgi kartochka: "Boshiga qaytish" va "Test bajarish" (20 savol).
+- **Memorize:** ekranning 92%, tarjimalar o'ngga tekislangan, spoiler, bitta tarjimani bosgan nuqtadan
+  ochish.
+- **TTS:** `SpeechPlayer` (yagona, har o'qishning o'z identifikatori). Sozlanmagan tezlik endi 1.0
+  (eskisida 0 qo'llanardi).
+- **Qaror o'zgardi:** hikoyalarda markdown amalda yo'q (180 ta hikoyani tekshirdim: faqat paragraflar va
+  7 tasida `*kursiv*`). Shuning uchun kutubxona o'rniga kichik `StoryText` formatlovchi yozildi; Markwon ham,
+  boshqa markdown kutubxona ham qo'shilmadi.
+- **Keyinga qoldirildi (11-bosqich):** o'qish rejimiga rewarded reklama va kunlik limit. Hozircha
+  eskisidagi "reklama yuklanmagan" holatidek to'g'ridan-to'g'ri ochiladi.
 
 ### Bosqich 8: Story
 - Hikoya sahifalari, Markdown, so'z tooltip, TTS va tezlik dialogi, reklama dialogi.

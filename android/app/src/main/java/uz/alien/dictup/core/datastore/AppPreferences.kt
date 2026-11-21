@@ -3,7 +3,9 @@ package uz.alien.dictup.core.datastore
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -55,4 +57,15 @@ class AppPreferences @Inject constructor(
     suspend fun setSelectLastPart(collection: Int, part: Int) {
         dataStore.edit { it[PreferenceKeys.selectLastPart(collection)] = part }
     }
+
+    /** O'qish tezligi (1.0 = oddiy). Eskisida sozlanmagan bo'lsa 0 qo'llanardi; endi 1.0. */
+    val speechRate: Flow<Float> = dataStore.data.map { it[PreferenceKeys.TTS_SPEED].orNormal() }
+
+    val speechPitch: Flow<Float> = dataStore.data.map { it[PreferenceKeys.TTS_PITCH].orNormal() }
+
+    suspend fun setSpeechRate(rate: Float) {
+        dataStore.edit { it[PreferenceKeys.TTS_SPEED] = rate }
+    }
+
+    private fun Float?.orNormal(): Float = if (this == null || this <= 0f) 1f else this
 }

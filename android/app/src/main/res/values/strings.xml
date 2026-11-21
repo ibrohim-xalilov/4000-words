@@ -38,6 +38,22 @@
     <string name="select_all">Select All</string>
     <string name="select_nothing_selected">Select at least one unit</string>
 
+    <!-- Lesson -->
+    <string name="lesson_next_unit">Keyingi unit</string>
+    <string name="lesson_memorize">So\'zlarni yodlash</string>
+    <string name="lesson_restart">Boshiga qaytish</string>
+    <string name="lesson_open_quiz">Test bajarish</string>
+    <string name="lesson_no_translation">Tarjimasi mavjud emas</string>
+    <string name="cd_speak_word">So\'zni tinglash</string>
+    <string name="cd_speak_definition">Ta\'rifni tinglash</string>
+    <string name="cd_speak_sentence">Gapni tinglash</string>
+    <string name="cd_listen_story">Hikoyani tinglash</string>
+
+    <!-- Memorize -->
+    <string name="cd_hide_translations">Tarjimalarni yashirish</string>
+    <string name="cd_show_translations">Tarjimalarni ko\'rsatish</string>
+    <string name="cd_close">Yopish</string>
+
     <!-- Welcome -->
     <string name="welcome_brand" translatable="false">4000 Words</string>
     <string name="welcome_tagline">Hikoyalar orqali so\'z yodlang</string>

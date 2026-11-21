@@ -29,6 +29,7 @@ import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.core.domain.NextLessonTarget
 import uz.alien.dictup.feature.home.HomeScreen
+import uz.alien.dictup.feature.lesson.LessonScreen
 import uz.alien.dictup.feature.pick.PickScreen
 import uz.alien.dictup.feature.select.SelectScreen
 import uz.alien.dictup.feature.welcome.WelcomeScreen
@@ -137,9 +138,26 @@ fun AppNavHost(
         composable<SelectRoute> {
             SelectScreen(onStartQuiz = { navController.navigate(it) })
         }
-        composable<LessonRoute> { entry ->
-            val route = entry.toRoute<LessonRoute>()
-            PendingScreen("Lesson ${route.collection}/${route.part}/${route.unit}", onBack = navController::popBackStack)
+        composable<LessonRoute> {
+            LessonScreen(
+                onBack = navController::popBackStack,
+                // Joriy unit stack'da qolmaydi: "orqaga" unitlar ro'yxatiga qaytaradi (eskisidagidek)
+                onOpenUnit = { next ->
+                    navController.navigate(LessonRoute(next.course.id, next.part, next.unit)) {
+                        popUpTo<LessonRoute> { inclusive = true }
+                    }
+                },
+                onOpenStory = { unit, story ->
+                    navController.navigate(StoryRoute(unit.course.id, unit.part, unit.unit, story.id))
+                },
+                onOpenQuiz = { unit ->
+                    navController.navigate(QuizRoute(unit.course.id, listOf(unit.part), listOf(unit.unit), questionCount = 20))
+                },
+            )
+        }
+        composable<StoryRoute> { entry ->
+            val route = entry.toRoute<StoryRoute>()
+            PendingScreen("Story ${route.storyId}", onBack = navController::popBackStack)
         }
         composable<QuizRoute> { entry ->
             val route = entry.toRoute<QuizRoute>()

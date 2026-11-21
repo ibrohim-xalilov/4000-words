@@ -5,6 +5,7 @@ import android.graphics.Typeface
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Text
@@ -113,7 +114,8 @@ fun SpoilerText(
             field.draw(this, frameMillis, center, radius, particleColor, density)
         },
     ) {
-        Text(text = text, style = style, onTextLayout = { layout = it })
+        // To'liq kenglik: textAlign (masalan, o'ngga) bir qatorli matnda ham ishlasin
+        Text(text = text, style = style, onTextLayout = { layout = it }, modifier = Modifier.fillMaxWidth())
     }
 }
 

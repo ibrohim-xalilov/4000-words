@@ -24,6 +24,7 @@ object AppShapes {
     val Corner12 = RoundedCornerShape(12.dp)
     val Corner16 = RoundedCornerShape(16.dp)
     val Corner20 = RoundedCornerShape(20.dp)
+    val Corner24 = RoundedCornerShape(24.dp)
     val Circle = RoundedCornerShape(50)
 }
 
