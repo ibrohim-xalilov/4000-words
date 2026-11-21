@@ -80,6 +80,46 @@
     <string name="quiz_result_practice">Yana mashq qiling</string>
     <string name="quiz_result_practice_message">So\'zlarni qayta o\'qib chiqib, testni yana ishlab ko\'ring.</string>
 
+    <!-- Yangiliklar -->
+    <string name="news_title">Yangiliklar</string>
+    <string name="news_empty">Hozircha yangiliklar yo\'q</string>
+    <string name="news_unread">Yangi xabarlar</string>
+    <string name="news_comment">Izoh qoldirish</string>
+    <string name="news_poll_anonymous">Anonim so\'rovnoma</string>
+    <string name="news_poll_closed">Anonim so\'rovnoma · yakunlangan</string>
+    <string name="news_poll_error">Ulanib bo\'lmadi. Internetni tekshiring</string>
+    <string name="news_poll_loading">Yuklanmoqda…</string>
+    <string name="news_poll_vote">Ovoz bering</string>
+    <string name="news_poll_no_votes">Hali ovoz yo\'q</string>
+    <string name="news_poll_votes">%1$d ta ovoz</string>
+    <string name="news_vote_failed">Ovoz yuborilmadi. Internetni tekshiring</string>
+
+    <!-- Sozlamalar -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_voice">O\'qish ovozi</string>
+    <string name="settings_speed">Tezlik</string>
+    <string name="settings_speed_summary">So\'zlar, gaplar va hikoyalar shu tezlikda o\'qiladi</string>
+    <string name="settings_sounds">Tovushlar</string>
+    <string name="settings_sfx">Tovush effektlari</string>
+    <string name="settings_sfx_summary">Testdagi to\'g\'ri va xato javob ovozlari</string>
+    <string name="settings_music">Fon musiqasi</string>
+    <string name="settings_music_summary">Test davomida yengil musiqa</string>
+
+    <!-- Biz haqimizda -->
+    <string name="about_title">Biz haqimizda</string>
+    <string name="about_description">Ingliz tilining eng kerakli so\'zlarini rasm, misol va hikoyalar orqali yodlang</string>
+    <string name="about_team">Loyiha jamoasi</string>
+    <string name="about_developer_name" translatable="false">Ibrohim Xalilov</string>
+    <string name="about_developer_role">Dasturchi</string>
+    <string name="about_content_name" translatable="false">Olimjon Xolbekov</string>
+    <string name="about_content_role">Kontent mutaxassisi</string>
+    <string name="about_contact">Bog\'lanish</string>
+    <string name="about_channel">Telegram kanalimiz</string>
+    <string name="about_channel_summary">Yangiliklar va takliflar uchun</string>
+    <string name="about_rate">Ilovani baholang</string>
+    <string name="about_rate_summary">Fikringiz ilovani yaxshilashga yordam beradi</string>
+    <string name="about_footer">Ingliz tilini o\'rganuvchilar uchun ❤️ bilan yaratildi</string>
+
     <!-- Memorize -->
     <string name="cd_hide_translations">Tarjimalarni yashirish</string>
     <string name="cd_show_translations">Tarjimalarni ko\'rsatish</string>

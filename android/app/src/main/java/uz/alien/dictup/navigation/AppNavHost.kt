@@ -28,11 +28,14 @@ import kotlinx.coroutines.launch
 import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.core.domain.NextLessonTarget
+import uz.alien.dictup.feature.about.AboutScreen
 import uz.alien.dictup.feature.home.HomeScreen
 import uz.alien.dictup.feature.lesson.LessonScreen
+import uz.alien.dictup.feature.news.NewsScreen
 import uz.alien.dictup.feature.pick.PickScreen
 import uz.alien.dictup.feature.quiz.QuizScreen
 import uz.alien.dictup.feature.select.SelectScreen
+import uz.alien.dictup.feature.settings.SettingsScreen
 import uz.alien.dictup.feature.story.StoryScreen
 import uz.alien.dictup.feature.welcome.WelcomeScreen
 import kotlin.math.PI
@@ -163,8 +166,8 @@ fun AppNavHost(
         composable<QuizRoute> {
             QuizScreen(onExit = navController::popBackStack)
         }
-        composable<SettingsRoute> { PendingScreen("Sozlamalar", onBack = navController::popBackStack) }
-        composable<AboutRoute> { PendingScreen("Biz haqimizda", onBack = navController::popBackStack) }
-        composable<NewsRoute> { PendingScreen("Yangiliklar", onBack = navController::popBackStack) }
+        composable<SettingsRoute> { SettingsScreen(onBack = navController::popBackStack) }
+        composable<AboutRoute> { AboutScreen(onBack = navController::popBackStack) }
+        composable<NewsRoute> { NewsScreen(onBack = navController::popBackStack) }
     }
 }

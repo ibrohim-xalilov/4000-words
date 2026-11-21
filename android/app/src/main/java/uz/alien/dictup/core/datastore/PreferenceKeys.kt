@@ -4,6 +4,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.doublePreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 
 /**
@@ -43,6 +44,16 @@ object PreferenceKeys {
     val TTS_SPEED = floatPreferencesKey("tts_speed")
     val IS_SFX_AVAILABLE = booleanPreferencesKey("is_sfx_available")
     val IS_BG_MUSIC_AVAILABLE = booleanPreferencesKey("is_bg_music_available")
+
+    // ---- Yangiliklar (eskisida SHARED_PREFS da edi, ko'chirish bilan shu yerga keladi)
+    /** Oxirgi ko'rilgan yangilik vaqti: undan keyingilari o'qilmagan. */
+    val NEWS_LAST_SEEN = longPreferencesKey("news_last_seen")
+
+    /** Oxirgi to'liq yangilash (tahrir va o'chirishlar ham olinadi) vaqti. */
+    val NEWS_LAST_FULL_SYNC = longPreferencesKey("news_last_full_sync")
+
+    /** So'rovnomadagi o'z ovozi (variant raqami). */
+    fun newsVote(newsId: String) = intPreferencesKey("news_vote_$newsId")
 
     /**
      * Eski ilovada yozilgan, lekin endi hech qayerda o'qilmaydigan kalitlar.

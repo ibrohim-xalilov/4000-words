@@ -35,10 +35,6 @@ import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.graphics.painter.BitmapPainter
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -46,13 +42,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.core.content.ContextCompat
-import androidx.core.graphics.drawable.toBitmap
 import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.BuildConfig
 import uz.alien.dictup.R
 import uz.alien.dictup.core.designsystem.component.PROGRESS_ANIMATION_MS
 import uz.alien.dictup.core.designsystem.component.decelerateEasing
+import uz.alien.dictup.core.designsystem.component.rememberLauncherIconPainter
 import uz.alien.dictup.core.designsystem.theme.AppFonts
 import uz.alien.dictup.core.designsystem.theme.AppPalette
 import uz.alien.dictup.core.designsystem.theme.AppTheme
@@ -139,7 +134,7 @@ private fun DrawerHeader(progress: DrawerProgress, progressVisible: Boolean) {
         ) {
             Row(Modifier.padding(top = 24.dp), verticalAlignment = Alignment.CenterVertically) {
                 Image(
-                    painter = rememberRoundLauncherIcon(56),
+                    painter = rememberLauncherIconPainter(56.dp),
                     contentDescription = null,
                     modifier = Modifier.size(56.dp),
                 )
@@ -267,16 +262,5 @@ private fun NewsCountBadge(count: Int) {
                 fontWeight = FontWeight.Bold, color = AppPalette.White,
             ),
         )
-    }
-}
-
-/** Adaptiv ikonka (`mipmap/ic_words_round`) `painterResource` bilan o'qilmaydi: bitmap'ga chiziladi. */
-@Composable
-private fun rememberRoundLauncherIcon(sizeDp: Int): BitmapPainter {
-    val context = LocalContext.current
-    val px = with(LocalDensity.current) { sizeDp.dp.roundToPx() }
-    return remember(px) {
-        val drawable = requireNotNull(ContextCompat.getDrawable(context, R.mipmap.ic_words_round))
-        BitmapPainter(drawable.toBitmap(px, px).asImageBitmap())
     }
 }

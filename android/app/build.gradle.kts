@@ -53,6 +53,9 @@ android {
     // eski ilova bazasi bilan moslik (identity hash) shu fayllar orqali tekshiriladi.
     sourceSets {
         getByName("androidTest").assets.directories.add("$projectDir/schemas")
+        // App Check: release va staging Play Integrity'dan foydalanadi (debug'da o'z provayderi)
+        getByName("release").kotlin.directories.add("src/playIntegrity/java")
+        getByName("staging").kotlin.directories.add("src/playIntegrity/java")
     }
 
     buildFeatures {
@@ -95,6 +98,14 @@ dependencies {
     implementation(libs.coil.compose)
     implementation(libs.coil.network.okhttp)
     implementation(libs.play.app.update.ktx)
+
+    // Yangiliklar va so'rovnomalar: Firestore, anonim kirish, App Check
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.firestore)
+    implementation(libs.firebase.auth)
+    releaseImplementation(libs.firebase.appcheck.playintegrity)
+    "stagingImplementation"(libs.firebase.appcheck.playintegrity)
+    debugImplementation(libs.firebase.appcheck.debug)
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)

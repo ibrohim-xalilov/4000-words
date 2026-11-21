@@ -40,6 +40,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import androidx.lifecycle.compose.LifecycleStartEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.launch
 import uz.alien.dictup.R
@@ -59,6 +60,11 @@ fun HomeScreen(
     viewModel: HomeViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    // Eskisidagidek: bosh ekran har ochilganda yangi postlar so'raladi (10 daqiqada bir martadan ko'p emas)
+    LifecycleStartEffect(viewModel) {
+        viewModel.refreshNews()
+        onStopOrDispose { }
+    }
     val context = LocalContext.current
     InAppUpdateEffect()
     HomeScreen(

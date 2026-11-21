@@ -14,6 +14,8 @@ class App : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        // Firestore'dan oldin: so'rovlar App Check tokeni bilan ketadi
+        AppCheckSetup.install()
         // Eski versiyalardagi davriy sinxron ishi: endi yo'q, navbatda qolgan bo'lsa bekor qilinadi.
         WorkManager.getInstance(this).cancelUniqueWork(LEGACY_SYNC_WORK)
         contentSyncManager.requestSync()

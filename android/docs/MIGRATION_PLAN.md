@@ -375,14 +375,37 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
   - 5 savollik test oxirigacha ishladi; bazada `correctCount`/`incorrectCount` 5/15 ga o'zgardi;
   - qayta boshlash ishlaydi; orqaga tugmasi Select'ga qaytaradi.
 
-### Bosqich 10: News, Settings, About
-- News: Firestore kesh, keyin server; o'qilmaganlar; so'rovnoma (1 ovoz, natija ovozdan keyin); rasm,
-  Telegram havolasi, pattern fon.
-- Settings: TTS tezlik va balandlik, SFX, musiqa.
-- About.
+### Bosqich 10: News, Settings, About ✅ (2026-11-21)
+- **Firebase:** Firestore va Auth (BOM 35.2.0). App Check shu bosqichda ulandi, chunki Firestore'da u
+  majburiy: debug'da debug provayder, release/staging'da Play Integrity (`src/playIntegrity`).
+- **Ma'lumot:**
+  - `NewsRepository`: avval Firestore keshi, keyin server. Odatda faqat yangi postlar, kuniga bir marta
+    to'liq yangilash; bosh ekran 10 daqiqada bir martadan ko'p so'ramaydi.
+  - Kalitlar eskisidagidek (`news_last_seen`, `news_last_full_sync`, `news_vote_<id>`), SharedPreferences'dan
+    ko'chiriladi. Sof qoidalar `NewsReadState` va `NewsDocumentParser` da, unit testlar bilan.
+  - So'rovnoma: anonim kirish, bitta ovoz, natija ovozdan keyin (yopilganida hammaga). Variantlar soni
+    parallel so'raladi. Oflayn ovoz 15 soniyadan keyin xato deb ko'rsatiladi (cheksiz "yuklanmoqda" emas).
+- **Ekran:**
+  - Telegram kanal kabi lenta: pastga yopishadi, birinchi o'qilmagan xabarga aylanadi;
+  - sana va "Yangi xabarlar" belgilari, pufakcha, rasm o'z nisbatida, "Izoh qoldirish";
+  - so'rovnoma natijasi 600 ms animatsiya bilan to'ladi.
+- **Markdown:** Markwon o'rniga `NewsMarkdown` (AnnotatedString): sarlavha, qalin, kursiv, o'chirilgan,
+  kod, havolalar, oddiy URL, ro'yxat, iqtibos. Har qator saqlanadi, paragraf oralig'i yarim balandlikda.
+- **O'qilmaganlar:** drawer'da son, bosh ekrandagi menyu tugmasida nuqta.
+- **Settings:** tezlik (`SpeechRateControl`, "Sinab ko'rish"), ovoz effektlari va musiqa. Butun qator
+  bosiladi va ekran o'quvchilari uchun `toggleable`. Pitch eskisida ham UI'da yo'q edi, qo'shilmadi.
+- **About:** jamoa, Telegram va Play Market havolalari. Umumiy qismlar `SettingsList.kt` da.
+- `PendingScreen` o'chirildi.
+- **Emulyatorda tekshirildi:**
+  - Settings va About deep link orqali ochildi, switch holati saqlanadi;
+  - News vaqtinchalik namuna ma'lumot bilan tekshirildi: badge, lenta, Markdown, rasm, ovoz berish, yopilgan
+    so'rovnoma;
+  - haqiqiy Firestore emulyatorda `PERMISSION_DENIED`: debug App Check tokeni konsolda ro'yxatdan o'tmagan.
 
 ### Bosqich 11: Integratsiyalar va release
-- FCM servis, Analytics, Remote Config, App Check.
+- FCM servis, Analytics, Remote Config (App Check 10-bosqichda ulandi).
+- AdMob: natijadan oldingi interstitial, o'qish rejimi uchun rewarded (kunlik limit `ad_quota_*`).
+- News haqiqiy Firestore bilan tekshiriladi (debug App Check tokeni konsolga qo'shilgandan keyin).
 - R8/ProGuard qoidalari, Baseline Profile (tez ochilish uchun).
 - **Yakuniy test:** eski 5.3.0 → yangi versiyaga yangilash (staging va release), barcha ekranlar, light va dark
   rejim, eski va yangi Android versiyalari, ekran burilishi.
