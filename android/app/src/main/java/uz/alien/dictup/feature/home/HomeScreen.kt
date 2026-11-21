@@ -4,10 +4,15 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.waitForUpOrCancellation
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.displayCutout
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.systemBars
+import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.background
@@ -42,9 +47,12 @@ import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.core.designsystem.component.AppBar
 import uz.alien.dictup.core.designsystem.component.AppBarNavigation
 import uz.alien.dictup.core.designsystem.theme.AppTheme
+import uz.alien.dictup.core.model.Course
 
 @Composable
 fun HomeScreen(
+    onOpenBook: (Course, Int) -> Unit,
+    onOpenTest: () -> Unit,
     onOpenNews: () -> Unit,
     onOpenSettings: () -> Unit,
     onOpenAbout: () -> Unit,
@@ -52,8 +60,14 @@ fun HomeScreen(
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
+    InAppUpdateEffect()
     HomeScreen(
         state = state,
+        onBookClick = { course, part ->
+            viewModel.onBookOpened(course)
+            onOpenBook(course, part)
+        },
+        onTestClick = onOpenTest,
         drawerActions = DrawerActions(
             onSubscribe = { ExternalActions.openTelegram(context, TELEGRAM_CHANNEL) },
             onNews = onOpenNews,
@@ -65,7 +79,12 @@ fun HomeScreen(
 }
 
 @Composable
-private fun HomeScreen(state: HomeUiState, drawerActions: DrawerActions) {
+private fun HomeScreen(
+    state: HomeUiState,
+    onBookClick: (Course, Int) -> Unit,
+    onTestClick: () -> Unit,
+    drawerActions: DrawerActions,
+) {
     val colors = AppTheme.colors
     val drawerState = rememberDrawerState(DrawerValue.Closed)
     val scope = rememberCoroutineScope()
@@ -123,6 +142,7 @@ private fun HomeScreen(state: HomeUiState, drawerActions: DrawerActions) {
                 Modifier
                     .fillMaxSize()
                     .background(colors.mainBackground)
+                    .windowInsetsPadding(CONTENT_INSETS)
                     // Chap chetdagi tortish tizimning "orqaga" ishorasi bilan to'qnashmasin
                     .systemGestureExclusion { Rect(0f, 0f, GESTURE_EXCLUSION_PX, it.size.height.toFloat()) },
             ) {
@@ -132,8 +152,13 @@ private fun HomeScreen(state: HomeUiState, drawerActions: DrawerActions) {
                     onNavigationClick = { scope.launch { drawerState.open() } },
                     showNavigationBadge = state.unreadNews > 0,
                 )
-                // 5-bosqich: kitoblar va "Test bajarish"
-                Box(Modifier.fillMaxSize())
+                HomeContent(
+                    beginnerBooks = state.beginnerBooks,
+                    essentialBooks = state.essentialBooks,
+                    onBookClick = onBookClick,
+                    onTestClick = onTestClick,
+                    modifier = Modifier.fillMaxSize(),
+                )
             }
         }
     }
@@ -143,6 +168,11 @@ private const val TELEGRAM_CHANNEL = "dictup"
 private const val TELEGRAM_DEVELOPER = "ibrohim_xalilov"
 private val DRAWER_EDGE = 20.dp
 private const val GESTURE_EXCLUSION_PX = 100f
+/** App bar o'zi tepani oladi; kontent esa pastdagi panel va yonlardan chekinadi. */
+private val CONTENT_INSETS: WindowInsets
+    @Composable get() = WindowInsets.systemBars.union(WindowInsets.displayCutout)
+        .only(WindowInsetsSides.Bottom + WindowInsetsSides.Horizontal)
+
 private val DRAWER_SCRIM = Color(0x99000000)
 
 /** Eski skrinshotdan o'lchangan: `#FBF6EC` ustida `primary` ning ~5.5% i (`#EFF1E3`). */

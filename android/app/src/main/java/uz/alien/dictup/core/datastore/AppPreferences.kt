@@ -3,6 +3,7 @@ package uz.alien.dictup.core.datastore
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
+import kotlinx.coroutines.flow.first
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -25,5 +26,19 @@ class AppPreferences @Inject constructor(
             if (show) prefs[PreferenceKeys.WELCOME_SEEN_VERSION] = versionCode
         }
         return show
+    }
+
+    /** Bosh ekranda oxirgi ochilgan to'plam ("keyingi dars" uchun). */
+    suspend fun lastCollection(): Int = dataStore.data.first()[PreferenceKeys.LAST_COLLECTION] ?: 0
+
+    suspend fun setLastCollection(id: Int) {
+        dataStore.edit { it[PreferenceKeys.LAST_COLLECTION] = id }
+    }
+
+    /** Pick ekranida oxirgi ochilgan bo'lim ("keyingi dars" uchun). */
+    suspend fun lastPart(): Int = dataStore.data.first()[PreferenceKeys.LAST_PART] ?: 0
+
+    suspend fun setLastPart(part: Int) {
+        dataStore.edit { it[PreferenceKeys.LAST_PART] = part }
     }
 }

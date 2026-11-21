@@ -272,10 +272,19 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - Topilgan umumiy xato tuzatildi: `TextStyle(...)` temadagi `includeFontPadding` ni o'chirib qo'yardi.
   Endi barcha matn uslublari `AppTextStyle(...)` orqali yaratiladi.
 
-### Bosqich 5: Home
-- Beginner (4 ustun) va Essential (3 ustun) kitob gridlari, progress.
-- "Test" tugmasi, "next lesson" logikasi.
-- In-app update, news refresh.
+### Bosqich 5: Home ✅ (2026-11-21)
+- Beginner (4 ustun) va Essential (3 ustun) kitoblari, skrolsiz to'r. Muqova ostida rang, tungi rejimda
+  xiralashtiruvchi qatlam.
+- Progress chiziqlari natija kelguncha 100% da turadi, so'ng 900ms da haqiqiy qiymatga tushadi.
+  Foizlar `ProgressRepository` Flow'idan keladi: test natijasi o'zgarsa Home o'zi yangilanadi
+  (eskisidagi `onResume` dagi qayta hisoblash shart emas).
+- Kitob bosilganda `LAST_COLLECTION` saqlanadi. "Test Bajarish" Select'ni ochadi.
+- `/next`: `NextLesson.resolve` (sof funksiya, testli) + `ResolveNextLessonUseCase`. Pick'ni
+  `autoOpen` bilan ochadi, hammasi 100% bo'lsa toast va Select.
+- In-app update: izchil FLEXIBLE oqim, yuklangan yangilanish ekranga qaytganda o'rnatiladi.
+- Eski ilova bilan solishtirildi: kartalar, muqovalar va chiziqlar chegaralari bir xil.
+- **Kelishuv (foydalanuvchi bilan):** 100% piksel mosligi shart emas. O'lchamlar, ranglar va
+  xatti-harakat eskisidagidek bo'lsa yetarli, kichik siljishlar zarar qilmaydi.
 
 ### Bosqich 6: Select va Pick
 - Select: to'plam va qism (ichma-ich `HorizontalPager`), unit tanlash, quiz soni.

@@ -10,6 +10,10 @@
 
     <!-- Bosh ekran va drawer -->
     <string name="home_title">Vocabulary Books</string>
+    <string name="home_beginner_book">Beginner book</string>
+    <string name="home_essential_book">Essential book</string>
+    <string name="home_test_button">Test Bajarish</string>
+    <string name="all_lessons_completed">Siz barcha darslarni tugatdingiz 🎉</string>
     <string name="drawer_subtitle">Ingliz tili so\'zlarini yodlash</string>
     <string name="drawer_beginner">Beginner</string>
     <string name="drawer_essential">Essential</string>

@@ -34,6 +34,7 @@ class MainActivity : ComponentActivity() {
                     navController = rememberNavController(),
                     deepLinks = viewModel.deepLinks,
                     showWelcome = ready.showWelcome,
+                    resolveNextLesson = viewModel::resolveNextLesson,
                 )
             }
         }

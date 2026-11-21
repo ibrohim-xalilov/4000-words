@@ -2,6 +2,7 @@ package uz.alien.dictup.navigation
 
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.tween
+import android.widget.Toast
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -24,7 +25,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
+import uz.alien.dictup.core.domain.NextLessonTarget
 import uz.alien.dictup.feature.home.HomeScreen
 import uz.alien.dictup.feature.welcome.WelcomeScreen
 import kotlin.math.PI
@@ -41,6 +44,7 @@ fun AppNavHost(
     navController: NavHostController,
     deepLinks: Flow<DeepLink>,
     showWelcome: Boolean,
+    resolveNextLesson: suspend () -> NextLessonTarget,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
@@ -65,7 +69,15 @@ fun AppNavHost(
                 is DeepLink.Lesson -> navController.navigate(
                     PickRoute(link.collection, link.part, unit = link.unit, storyNumber = link.storyNumber),
                 )
-                DeepLink.NextLesson -> Unit // 5-bosqich: "keyingi dars" mantiqi Home bilan birga
+                DeepLink.NextLesson -> when (val target = resolveNextLesson()) {
+                    is NextLessonTarget.Part -> navController.navigate(
+                        PickRoute(target.course.id, target.part, autoOpen = true),
+                    )
+                    NextLessonTarget.AllCompleted -> {
+                        Toast.makeText(context, R.string.all_lessons_completed, Toast.LENGTH_LONG).show()
+                        navController.navigate(SelectRoute)
+                    }
+                }
                 DeepLink.Test -> navController.navigate(SelectRoute)
                 DeepLink.Settings -> navController.navigate(SettingsRoute)
                 DeepLink.About -> navController.navigate(AboutRoute)
@@ -104,6 +116,8 @@ fun AppNavHost(
         }
         composable<HomeRoute> {
             HomeScreen(
+                onOpenBook = { course, part -> navController.navigate(PickRoute(course.id, part)) },
+                onOpenTest = { navController.navigate(SelectRoute) },
                 onOpenNews = { navController.navigate(NewsRoute) },
                 onOpenSettings = { navController.navigate(SettingsRoute) },
                 onOpenAbout = { navController.navigate(AboutRoute) },

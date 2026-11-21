@@ -16,6 +16,8 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import uz.alien.dictup.core.data.sync.ContentSyncManager
 import uz.alien.dictup.core.datastore.AppPreferences
+import uz.alien.dictup.core.domain.NextLessonTarget
+import uz.alien.dictup.core.domain.ResolveNextLessonUseCase
 import uz.alien.dictup.navigation.DeepLink
 import javax.inject.Inject
 
@@ -29,7 +31,10 @@ sealed interface LaunchState {
 class MainViewModel @Inject constructor(
     contentSyncManager: ContentSyncManager,
     appPreferences: AppPreferences,
+    private val resolveNextLessonUseCase: ResolveNextLessonUseCase,
 ) : ViewModel() {
+
+    suspend fun resolveNextLesson(): NextLessonTarget = resolveNextLessonUseCase()
 
     private val showWelcome = MutableStateFlow<Boolean?>(null)
 
