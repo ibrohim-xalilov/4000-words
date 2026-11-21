@@ -67,5 +67,19 @@ class AppPreferences @Inject constructor(
         dataStore.edit { it[PreferenceKeys.TTS_SPEED] = rate }
     }
 
+    /** Test ovoz effektlari (to'g'ri/xato). Standart: yoqilgan. */
+    val soundEffectsEnabled: Flow<Boolean> = dataStore.data.map { it[PreferenceKeys.IS_SFX_AVAILABLE] ?: true }
+
+    /** Test fon musiqasi. Standart: yoqilgan. */
+    val musicEnabled: Flow<Boolean> = dataStore.data.map { it[PreferenceKeys.IS_BG_MUSIC_AVAILABLE] ?: true }
+
+    suspend fun setSoundEffectsEnabled(enabled: Boolean) {
+        dataStore.edit { it[PreferenceKeys.IS_SFX_AVAILABLE] = enabled }
+    }
+
+    suspend fun setMusicEnabled(enabled: Boolean) {
+        dataStore.edit { it[PreferenceKeys.IS_BG_MUSIC_AVAILABLE] = enabled }
+    }
+
     private fun Float?.orNormal(): Float = if (this == null || this <= 0f) 1f else this
 }

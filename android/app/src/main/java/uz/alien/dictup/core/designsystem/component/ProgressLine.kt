@@ -10,6 +10,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import uz.alien.dictup.core.designsystem.theme.AppTheme
 
@@ -20,10 +21,11 @@ fun ProgressLine(
     color: Color,
     modifier: Modifier = Modifier,
     trackColor: Color = AppTheme.colors.track,
+    thickness: Dp = 4.dp,
 ) {
     Box(
         modifier
-            .height(4.dp)
+            .height(thickness)
             .clip(CircleShape)
             .background(trackColor),
     ) {

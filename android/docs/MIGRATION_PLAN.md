@@ -353,11 +353,27 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - Eski ilovada debug'da test reklamasi yuklangani uchun o'qish rejimi oldidan reklama dialogi chiqdi
   (11-bosqich uchun namuna).
 
-### Bosqich 9: Quiz va Result
-- 7 variantli savollar, yo'nalish tasodifiy, progress animatsiyasi, "+1" delta.
-- SFX va fon musiqasi (sozlamalarga bog'liq, fade).
-- Natija: yulduzlar, ball sanog'i, matnlar, qayta boshlash.
-- Interstitial reklama. Score'lar atomik yoziladi.
+### Bosqich 9: Quiz va Result ✅ (2026-11-21)
+- **Test:**
+  - `QuizGenerator` orqali 7 variantli savollar, yo'nalishi tasodifiy;
+  - sarlavhada savol raqami, animatsiyali ball deltasi ("+1"/"−1") va "Ball: x";
+  - 6dp progress chizig'i (`ProgressLine` ga `thickness` qo'shildi);
+  - variantlar pastga yopishgan, "Keyingi" / "Natijani ko'rish" tugmasi.
+- **Ball qoidasi** sof funksiyada (`core/domain/QuizScore`, unit testlar bilan):
+  - birinchi urinishda to'g'ri javob +1, har xato −1, xatodan keyingi to'g'ri javob 0;
+  - ball 0 dan pastga tushmaydi; yulduzlar: 90%+ 3, 60%+ 2, 30%+ 1.
+- **Saqlash:** javoblar test tugaganda `ProgressRepository.recordAnswers` bilan bitta tranzaksiyada
+  yoziladi. Yozuv `@ApplicationScope` da ishlaydi, shuning uchun ekran yopilsa ham natija yo'qolmaydi.
+- **Ovoz** (`QuizAudio`):
+  - SFX `SoundPool` da, fon musiqasi `MediaPlayer` da;
+  - musiqa fade-in/fade-out bilan, ekran pauza/resume va natijaga o'tishda sekin to'xtaydi;
+  - SFX va musiqa sozlamalarga bog'liq (`soundEffectsEnabled`, `musicEnabled`, standart: yoqilgan).
+- **Natija:** 220 ms crossfade, yulduzlar overshoot animatsiyasi bilan (3-yulduzdan keyin salyut), ball
+  sanog'i, baho matni, statistika kartalari, "Qayta boshlash" va "Chiqish".
+- Natijadan oldingi interstitial reklama 11-bosqichga qoldirildi.
+- **Emulyatorda tekshirildi:**
+  - 5 savollik test oxirigacha ishladi; bazada `correctCount`/`incorrectCount` 5/15 ga o'zgardi;
+  - qayta boshlash ishlaydi; orqaga tugmasi Select'ga qaytaradi.
 
 ### Bosqich 10: News, Settings, About
 - News: Firestore kesh, keyin server; o'qilmaganlar; so'rovnoma (1 ovoz, natija ovozdan keyin); rasm,

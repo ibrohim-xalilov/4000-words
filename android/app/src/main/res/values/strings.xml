@@ -58,6 +58,28 @@
     <string name="story_play">O\'qish</string>
     <string name="story_pause">To\'xtatish</string>
 
+    <!-- Quiz -->
+    <string name="quiz_score">Ball: %1$d</string>
+    <string name="quiz_prompt">To\'g\'ri tarjimani tanlang</string>
+    <string name="quiz_next">Keyingi</string>
+    <string name="quiz_show_result">Natijani ko\'rish</string>
+    <string name="quiz_points">ball</string>
+    <string name="quiz_stat_first_try">Birinchi urinishda</string>
+    <string name="quiz_stat_wrong">Xatolar</string>
+    <string name="quiz_stat_total">Savollar</string>
+    <string name="quiz_retry">Qayta boshlash</string>
+    <string name="quiz_exit">Chiqish</string>
+    <string name="quiz_result_perfect">Mukammal!</string>
+    <string name="quiz_result_perfect_message">Hamma savolga birinchi urinishda to\'g\'ri javob berdingiz.</string>
+    <string name="quiz_result_great">Ajoyib natija!</string>
+    <string name="quiz_result_great_message">So\'zlarni yaxshi o\'zlashtiryapsiz.</string>
+    <string name="quiz_result_good">Yaxshi natija</string>
+    <string name="quiz_result_good_message">Xato qilgan so\'zlaringizni yana bir bor takrorlang.</string>
+    <string name="quiz_result_ok">Yomon emas</string>
+    <string name="quiz_result_ok_message">So\'zlarni takrorlab, yana bir bor urinib ko\'ring.</string>
+    <string name="quiz_result_practice">Yana mashq qiling</string>
+    <string name="quiz_result_practice_message">So\'zlarni qayta o\'qib chiqib, testni yana ishlab ko\'ring.</string>
+
     <!-- Memorize -->
     <string name="cd_hide_translations">Tarjimalarni yashirish</string>
     <string name="cd_show_translations">Tarjimalarni ko\'rsatish</string>
