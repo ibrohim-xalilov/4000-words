@@ -23,6 +23,21 @@
     <string name="drawer_about">Biz haqimizda</string>
     <string name="drawer_version">Versiya %1$s</string>
 
+    <string name="ok">OK</string>
+    <string name="unit_name">Unit %1$d</string>
+
+    <!-- Pick -->
+    <string name="pick_title">Choice Unit</string>
+    <string name="pick_continue">Davom Etish</string>
+
+    <!-- Select -->
+    <string name="select_start">Testni boshlash</string>
+    <string name="select_clear_all">Clear All</string>
+    <string name="select_invert">Invert</string>
+    <string name="select_random">Random</string>
+    <string name="select_all">Select All</string>
+    <string name="select_nothing_selected">Select at least one unit</string>
+
     <!-- Welcome -->
     <string name="welcome_brand" translatable="false">4000 Words</string>
     <string name="welcome_tagline">Hikoyalar orqali so\'z yodlang</string>

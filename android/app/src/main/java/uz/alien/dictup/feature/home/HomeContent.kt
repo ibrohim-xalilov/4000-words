@@ -10,13 +10,10 @@ import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -33,9 +30,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import uz.alien.dictup.R
+import uz.alien.dictup.core.designsystem.component.BottomActionButton
+import uz.alien.dictup.core.designsystem.component.ProgressLine
 import uz.alien.dictup.core.designsystem.component.animatedPercent
 import uz.alien.dictup.core.designsystem.theme.AppFonts
-import uz.alien.dictup.core.designsystem.theme.AppPalette
 import uz.alien.dictup.core.designsystem.theme.AppShapes
 import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.core.designsystem.theme.AppTheme
@@ -100,26 +98,7 @@ fun HomeContent(
                 )
             }
         }
-        // Eskisida tugma ikki yonida ko'rinmas 52dp joy egallovchilar bor edi
-        Row(Modifier.fillMaxWidth().padding(top = 20.dp, bottom = 24.dp)) {
-            Spacer(Modifier.padding(start = 12.dp).size(52.dp))
-            Box(
-                modifier = Modifier
-                    .padding(horizontal = 20.dp)
-                    .weight(1f)
-                    .height(52.dp)
-                    .clip(AppShapes.Corner12)
-                    .background(colors.secondary)
-                    .clickable(role = Role.Button, onClick = onTestClick),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(
-                    text = stringResource(R.string.home_test_button),
-                    style = AppTextStyle(fontSize = 16.sp, fontFamily = AppFonts.Golos, color = AppPalette.White),
-                )
-            }
-            Spacer(Modifier.padding(end = 12.dp).size(52.dp))
-        }
+        BottomActionButton(text = stringResource(R.string.home_test_button), onClick = onTestClick)
     }
 }
 
@@ -198,33 +177,12 @@ private fun BookCard(
                     .background(colors.layer),
             )
         }
-        BookProgress(
+        ProgressLine(
             percent = progress,
             color = color,
             modifier = Modifier
                 .padding(top = 12.dp, bottom = 3.2.dp)
                 .width(progressWidth),
         )
-    }
-}
-
-/** Eski `LinearProgressIndicator` (trek 4dp, yumaloq uchlar, bo'shliqsiz). */
-@Composable
-private fun BookProgress(percent: Int, color: Color, modifier: Modifier) {
-    Box(
-        modifier
-            .height(4.dp)
-            .clip(CircleShape)
-            .background(AppTheme.colors.track),
-    ) {
-        if (percent > 0) {
-            Box(
-                Modifier
-                    .fillMaxWidth(percent / 100f)
-                    .fillMaxHeight()
-                    .clip(CircleShape)
-                    .background(color),
-            )
-        }
     }
 }

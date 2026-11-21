@@ -31,6 +31,26 @@ data class PickRoute(
 @Serializable
 data object SelectRoute
 
+/** Unit darsi (so'zlar va hikoyalar). [storyNumber]: ochiladigan hikoya (deep link). */
+@Serializable
+data class LessonRoute(
+    val collection: Int,
+    val part: Int,
+    val unit: Int,
+    val storyNumber: Int = 0,
+)
+
+/**
+ * Test. Tanlangan unitlar bitta to'plamdan: [parts] va [units] bir xil uzunlikda, juft-juft.
+ */
+@Serializable
+data class QuizRoute(
+    val collection: Int,
+    val parts: List<Int>,
+    val units: List<Int>,
+    val questionCount: Int,
+)
+
 @Serializable
 data object SettingsRoute
 

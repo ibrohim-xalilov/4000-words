@@ -32,6 +32,12 @@ object PreferenceKeys {
     val LAST_PART = intPreferencesKey("LAST_PART")
     val LAST_COLLECTION_ID = intPreferencesKey("LAST_COLLECTION_ID")
 
+    /**
+     * Select ekranida har to'plamning oxirgi bo'limi. Eskisida kalit xato yasalgani uchun
+     * hech qachon tiklanmasdi (qarang: [OBSOLETE_KEY_PREFIXES]); endi yangi nom bilan ishlaydi.
+     */
+    fun selectLastPart(collection: Int) = intPreferencesKey("SELECT_LAST_PART_$collection")
+
     // ---- Sozlamalar
     val TTS_PITCH = floatPreferencesKey("tts_pitch")
     val TTS_SPEED = floatPreferencesKey("tts_speed")

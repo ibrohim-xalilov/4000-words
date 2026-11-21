@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.dp
 
 /** Eski `shapes.xml` dagi burchaklar. */
 object AppShapes {
+    val Corner6 = RoundedCornerShape(6.dp)
     val Corner8 = RoundedCornerShape(8.dp)
     val Corner10 = RoundedCornerShape(10.dp)
     val Corner12 = RoundedCornerShape(12.dp)

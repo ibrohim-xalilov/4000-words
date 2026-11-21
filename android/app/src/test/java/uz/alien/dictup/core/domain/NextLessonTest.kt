@@ -40,4 +40,13 @@ class NextLessonTest {
     fun allCompleted() {
         assertEquals(NextLessonTarget.AllCompleted, NextLesson.resolve(0, 0, progress(100, 100)))
     }
+
+    @Test
+    fun firstIncompleteUnitSearchesCurrentThenLaterThenEarlierParts() {
+        val done = List(3) { 100 }
+        assertEquals(1 to 2, NextLesson.firstIncompleteUnit(1, listOf(listOf(0, 0, 0), listOf(100, 100, 40), done)))
+        assertEquals(2 to 0, NextLesson.firstIncompleteUnit(1, listOf(listOf(0, 0, 0), done, listOf(10, 0, 0))))
+        assertEquals(0 to 1, NextLesson.firstIncompleteUnit(2, listOf(listOf(100, 99, 0), done, done)))
+        assertEquals(null, NextLesson.firstIncompleteUnit(0, listOf(done, done)))
+    }
 }

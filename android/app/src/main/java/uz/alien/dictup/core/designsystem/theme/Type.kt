@@ -26,8 +26,11 @@ object AppFonts {
  * qo'shimcha qator balandligi va harf oralig'i yo'q. Shunda matn bloklari balandligi eskisiday chiqadi.
  * Shrift berilmasa, eski ilovadagidek tizim shrifti ishlatiladi.
  */
+/** Eski layoutlarda `textSize` berilmagan matnlar o'lchami (o'lchab tekshirilgan). */
+val DEFAULT_TEXT_SIZE = 14.sp
+
 internal val BaseTextStyle = TextStyle(
-    fontSize = 14.sp,
+    fontSize = DEFAULT_TEXT_SIZE,
     letterSpacing = TextUnit.Unspecified,
     lineHeight = TextUnit.Unspecified,
     platformStyle = PlatformTextStyle(includeFontPadding = true),

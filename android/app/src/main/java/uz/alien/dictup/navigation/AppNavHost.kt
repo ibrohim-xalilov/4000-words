@@ -29,6 +29,8 @@ import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.core.domain.NextLessonTarget
 import uz.alien.dictup.feature.home.HomeScreen
+import uz.alien.dictup.feature.pick.PickScreen
+import uz.alien.dictup.feature.select.SelectScreen
 import uz.alien.dictup.feature.welcome.WelcomeScreen
 import kotlin.math.PI
 import kotlin.math.cos
@@ -123,11 +125,26 @@ fun AppNavHost(
                 onOpenAbout = { navController.navigate(AboutRoute) },
             )
         }
-        composable<PickRoute> { entry ->
-            val route = entry.toRoute<PickRoute>()
-            PendingScreen("Pick ${route.collection}/${route.part}", onBack = navController::popBackStack)
+        composable<PickRoute> {
+            PickScreen(
+                onBack = navController::popBackStack,
+                onOpenLesson = { course, part, unit, story ->
+                    navController.navigate(LessonRoute(course.id, part, unit, story))
+                },
+                onAllCompleted = { navController.navigate(SelectRoute) },
+            )
         }
-        composable<SelectRoute> { PendingScreen("Select", onBack = navController::popBackStack) }
+        composable<SelectRoute> {
+            SelectScreen(onStartQuiz = { navController.navigate(it) })
+        }
+        composable<LessonRoute> { entry ->
+            val route = entry.toRoute<LessonRoute>()
+            PendingScreen("Lesson ${route.collection}/${route.part}/${route.unit}", onBack = navController::popBackStack)
+        }
+        composable<QuizRoute> { entry ->
+            val route = entry.toRoute<QuizRoute>()
+            PendingScreen("Quiz ${route.units.size} unit, ${route.questionCount}", onBack = navController::popBackStack)
+        }
         composable<SettingsRoute> { PendingScreen("Sozlamalar", onBack = navController::popBackStack) }
         composable<AboutRoute> { PendingScreen("Biz haqimizda", onBack = navController::popBackStack) }
         composable<NewsRoute> { PendingScreen("Yangiliklar", onBack = navController::popBackStack) }

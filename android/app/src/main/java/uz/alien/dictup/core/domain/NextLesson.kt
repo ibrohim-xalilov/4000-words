@@ -32,4 +32,20 @@ object NextLesson {
         val part = if (course.isValidPart(lastPart)) lastPart else 0
         return NextLessonTarget.Part(course, part)
     }
+
+    /**
+     * To'plam ichida birinchi tugallanmagan unit (Pick ekranidagi "Davom etish"):
+     * avval joriy bo'lim, so'ng keyingilari, oxirida oldingilari.
+     *
+     * @param unitProgress bo'lim -> unitlar foizlari
+     * @return (bo'lim, unit) yoki hammasi 100% bo'lsa null
+     */
+    fun firstIncompleteUnit(startPart: Int, unitProgress: List<List<Int>>): Pair<Int, Int>? {
+        val order = (startPart until unitProgress.size) + (0 until startPart.coerceAtMost(unitProgress.size))
+        for (part in order) {
+            val unit = unitProgress[part].indexOfFirst { it < 100 }
+            if (unit != -1) return part to unit
+        }
+        return null
+    }
 }

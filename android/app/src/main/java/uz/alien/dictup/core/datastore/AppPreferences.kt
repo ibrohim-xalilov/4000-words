@@ -41,4 +41,18 @@ class AppPreferences @Inject constructor(
     suspend fun setLastPart(part: Int) {
         dataStore.edit { it[PreferenceKeys.LAST_PART] = part }
     }
+
+    /** Select ekranida oxirgi tanlangan to'plam. */
+    suspend fun selectLastCollection(): Int = dataStore.data.first()[PreferenceKeys.LAST_COLLECTION_ID] ?: 0
+
+    suspend fun setSelectLastCollection(id: Int) {
+        dataStore.edit { it[PreferenceKeys.LAST_COLLECTION_ID] = id }
+    }
+
+    suspend fun selectLastPart(collection: Int): Int =
+        dataStore.data.first()[PreferenceKeys.selectLastPart(collection)] ?: 0
+
+    suspend fun setSelectLastPart(collection: Int, part: Int) {
+        dataStore.edit { it[PreferenceKeys.selectLastPart(collection)] = part }
+    }
 }

@@ -286,10 +286,28 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - **Kelishuv (foydalanuvchi bilan):** 100% piksel mosligi shart emas. O'lchamlar, ranglar va
   xatti-harakat eskisidagidek bo'lsa yetarli, kichik siljishlar zarar qilmaydi.
 
-### Bosqich 6: Select va Pick
-- Select: to'plam va qism (ichma-ich `HorizontalPager`), unit tanlash, quiz soni.
-- Pick: qism pager, unit ro'yxati, `auto_open`.
-- Ichma-ich pager scroll muammosini Compose `nestedScroll` hal qiladi; eski `NestedScrollableHost` kerak bo'lmaydi.
+### Bosqich 6: Select va Pick ✅ (2026-11-21)
+- **Pick:**
+  - bo'lim tablari, bo'limlar `HorizontalPager` da, unit foizlari 0 dan to'ladi;
+  - sahifa almashganda `LAST_PART` saqlanadi;
+  - "Davom Etish" joriy bo'limdan boshlab birinchi tugallanmagan unitni ochadi
+    (`NextLesson.firstIncompleteUnit`, testli);
+  - `autoOpen` (`/next`) qidiruvni 0-bo'limdan boshlaydi;
+  - deep link'dagi unit to'g'ridan-to'g'ri ochiladi. Bir martalik ishlar burilishda takrorlanmaydi.
+- **Select:**
+  - to'plam va bo'lim uchun ichma-ich `HorizontalPager`;
+  - tanlov bitta `Set` da, sanoqlar undan hisoblanadi (eskisida uch joyda alohida ushlab turilardi);
+  - Clear All / Invert / Random / Select All;
+  - bosib tanlash, uzoq bosib sudrab tanlash va chetda avto-skroll. Gest `Initial` bosqichda ushlanadi,
+    shuning uchun skroll uni "yutib" qo'ymaydi;
+  - test soni slayderi: qadam 5, eng ko'pi = tanlangan unitlar × 20 (1..6 unit uchun);
+  - bo'sh tanlovda snackbar.
+  - Oxirgi bo'lim endi haqiqatan eslab qolinadi (yangi `SELECT_LAST_PART_n` kaliti; eskisida kalit
+    xatosi sababli doim 1-bo'lim ochilardi).
+  - Eskisidagi `delay(5)` bilan ketma-ket tanlash animatsiyasi yo'q: hamma ramkalar birdaniga 137ms da o'zgaradi.
+- Umumiy: `BottomActionButton`, `ProgressLine`. `textSize` berilmagan eski matnlar 14sp ekani o'lchab
+  aniqlandi (`DEFAULT_TEXT_SIZE`).
+- Lesson va Quiz route'lari (`LessonRoute`, `QuizRoute`) qo'shildi, ekranlari 7- va 9-bosqichlarda.
 
 ### Bosqich 7: Lesson va Memorize
 - Lesson: so'z kartochkalari pager, indikator nuqtalar, oxirgi sahifa, tarjima tooltip, TTS, rasm (Coil),
