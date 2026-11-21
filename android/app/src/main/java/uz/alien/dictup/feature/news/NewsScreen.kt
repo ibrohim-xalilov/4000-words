@@ -1,6 +1,17 @@
 package uz.alien.dictup.feature.news
 
 import android.widget.Toast
+import androidx.compose.foundation.interaction.DragInteraction
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.snapshotFlow
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.cancelChildren
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+import uz.alien.dictup.core.designsystem.component.shimmer
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
@@ -32,7 +43,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -56,7 +66,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import coil3.compose.AsyncImage
+import coil3.compose.SubcomposeAsyncImage
 import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.core.designsystem.component.AppBar
@@ -149,11 +159,32 @@ private fun NewsList(
 ) {
     val listState = rememberLazyListState()
     var scrolledInitially by rememberSaveable { mutableStateOf(false) }
+    // Rasm nisbatlari ro'yxat darajasida: aylantirib qaytilganda xabar darhol to'g'ri balandlikda chiqadi
+    val imageRatios = remember { mutableStateMapOf<String, Float>() }
     LaunchedEffect(state.news.isNotEmpty()) {
         if (scrolledInitially || state.news.isEmpty()) return@LaunchedEffect
         scrolledInitially = true
         val target = state.news.indexOfFirst { it.id == state.firstUnreadId }.takeIf { it >= 0 }
-        listState.scrollToItem(target ?: state.news.lastIndex)
+            ?: state.news.lastIndex
+        listState.scrollToItem(target)
+        // Rasmlar yuklanib xabarlar balandligi o'zgaradi: maqsad joyidan siljimasin (aks holda oxirgi
+        // xabar ekrandan pastga chiqib ketadi). Foydalanuvchi o'zi aylantira boshlasa to'xtaydi.
+        withTimeoutOrNull(SETTLE_MS) {
+            coroutineScope {
+                val userScrolled = CompletableDeferred<Unit>()
+                launch {
+                    listState.interactionSource.interactions.first { it is DragInteraction.Start }
+                    userScrolled.complete(Unit)
+                }
+                launch {
+                    snapshotFlow { listState.layoutInfo.visibleItemsInfo.map { it.key to it.size } }
+                        .drop(1)
+                        .collect { listState.scrollToItem(target) }
+                }
+                userScrolled.await()
+                coroutineContext.cancelChildren()
+            }
+        }
     }
 
     val navBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
@@ -171,6 +202,7 @@ private fun NewsList(
                 showDay = previous == null || !NewsDates.sameDay(previous.date, news.date),
                 showUnreadMarker = news.id == state.firstUnreadId,
                 pollState = state.polls[news.id],
+                imageRatios = imageRatios,
                 onPollShown = { onPollShown(news) },
                 onVote = { option -> onVote(news, option) },
                 onComment = onComment,
@@ -185,6 +217,7 @@ private fun NewsItem(
     showDay: Boolean,
     showUnreadMarker: Boolean,
     pollState: PollState?,
+    imageRatios: MutableMap<String, Float>,
     onPollShown: () -> Unit,
     onVote: (Int) -> Unit,
     onComment: (String) -> Unit,
@@ -202,7 +235,7 @@ private fun NewsItem(
                 .clip(BubbleShape)
                 .background(colors.cardBackground),
         ) {
-            news.image?.let { NewsImage(it) }
+            news.image?.let { NewsImage(it, imageRatios) }
             if (news.text.isNotBlank()) {
                 val style = NewsMarkdown.Style(link = colors.primary, quote = colors.textNoBackground)
                 val text = remember(news.text, style) { NewsMarkdown.toAnnotatedString(news.text, style) }
@@ -255,28 +288,39 @@ private fun NewsChip(
     )
 }
 
-/** Rasm o'z nisbatida (juda baland yoki juda keng bo'lsa kesiladi); yuklanguncha 16:9 joy. */
+/**
+ * Rasm o'z nisbatida (juda baland yoki juda keng bo'lsa kesiladi). Yuklanguncha 16:9 joyda skelet;
+ * nisbat [ratios] da saqlanadi, shuning uchun qayta ko'ringanda balandlik sakramaydi.
+ */
 @Composable
-private fun NewsImage(url: String) {
-    var heightRatio by remember(url) { mutableFloatStateOf(9f / 16f) }
+private fun NewsImage(url: String, ratios: MutableMap<String, Float>) {
     var failed by remember(url) { mutableStateOf(false) }
     if (failed) return
-    AsyncImage(
+    val heightRatio = ratios[url] ?: DEFAULT_IMAGE_RATIO
+    SubcomposeAsyncImage(
         model = url,
         contentDescription = null,
         contentScale = ContentScale.Crop,
         modifier = Modifier
             .fillMaxWidth()
             .aspectRatio(1f / heightRatio),
+        loading = { Box(Modifier.fillMaxSize().shimmer()) },
         onSuccess = { success ->
             val image = success.result.image
             if (image.width > 0 && image.height > 0) {
-                heightRatio = (image.height.toFloat() / image.width).coerceIn(0.4f, 1.25f)
+                ratios[url] = (image.height.toFloat() / image.width).coerceIn(MIN_IMAGE_RATIO, MAX_IMAGE_RATIO)
             }
         },
         onError = { failed = true },
     )
 }
+
+private const val DEFAULT_IMAGE_RATIO = 9f / 16f
+private const val MIN_IMAGE_RATIO = 0.4f
+private const val MAX_IMAGE_RATIO = 1.25f
+
+/** Ochilgandan keyin rasmlar yuklanguncha ro'yxat maqsad xabarda ushlab turiladigan eng uzoq vaqt. */
+private const val SETTLE_MS = 6_000L
 
 @Composable
 private fun Poll(poll: NewsPoll, state: PollState?, onVote: (Int) -> Unit) {
