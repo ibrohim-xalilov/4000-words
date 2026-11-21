@@ -43,6 +43,15 @@
                 <data android:host="4000.uz" android:pathPrefix="/" />
             </intent-filter>
         </activity>
+
+        <!-- FCM: fonda kelgan xabarlarni tizim o'zi ko'rsatadi (eskisidagi bo'sh servis kerak emas) -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_words_notification" />
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-7031957988362944~6054415021" />
     </application>
 
 </manifest>

@@ -58,6 +58,13 @@
     <string name="story_play">O\'qish</string>
     <string name="story_pause">To\'xtatish</string>
 
+    <!-- Hikoya uchun reklama -->
+    <string name="story_ad_title">Hikoyani o\'qish rejimi</string>
+    <string name="story_ad_message">Qisqa reklamani ko\'ring — bu hikoya bugun o\'qish rejimida ochiq bo\'ladi. 3 ta reklamadan keyin bugun boshqa so\'ralmaydi.</string>
+    <string name="story_ad_count">Bugun: %1$d / %2$d</string>
+    <string name="story_ad_watch">Reklamani ko\'rish</string>
+    <string name="story_ad_cancel">Bekor qilish</string>
+
     <!-- Quiz -->
     <string name="quiz_score">Ball: %1$d</string>
     <string name="quiz_prompt">To\'g\'ri tarjimani tanlang</string>

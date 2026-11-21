@@ -1,6 +1,7 @@
 package uz.alien.dictup.feature.quiz
 
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.LocalActivity
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.animateIntAsState
@@ -58,6 +59,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import uz.alien.dictup.R
+import uz.alien.dictup.core.ads.rememberAdsManager
 import uz.alien.dictup.core.designsystem.component.ConfettiOverlay
 import uz.alien.dictup.core.designsystem.component.ProgressLine
 import uz.alien.dictup.core.designsystem.component.decelerateEasing
@@ -85,6 +87,10 @@ fun QuizScreen(onExit: () -> Unit, viewModel: QuizViewModel = hiltViewModel()) {
     var lastDelta by remember { mutableStateOf<Int?>(null) }
     var deltaKey by remember { mutableIntStateOf(0) }
     var musicStarted by remember { mutableStateOf(false) }
+    val ads = rememberAdsManager()
+    val activity = LocalActivity.current
+    // Natijadan oldingi reklama ochiq: qaytganda musiqa qayta yoqilmasin
+    var showingAd by remember { mutableStateOf(false) }
 
     LaunchedEffect(viewModel) {
         viewModel.events.collect { event ->
@@ -99,7 +105,8 @@ fun QuizScreen(onExit: () -> Unit, viewModel: QuizViewModel = hiltViewModel()) {
     }
     // Musiqa: birinchi marta 6s da, qaytganda 0.4s da kuchayadi; ekrandan chiqilganda pasayadi
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
-        if (viewModel.state.value.result == null) {
+        ads.preloadInterstitial()
+        if (viewModel.state.value.result == null && !showingAd) {
             scope.launch { audio.fadeInMusic(if (musicStarted) 400 else 6000) }
             musicStarted = true
         }
@@ -141,7 +148,23 @@ fun QuizScreen(onExit: () -> Unit, viewModel: QuizViewModel = hiltViewModel()) {
                 lastDelta = lastDelta,
                 deltaKey = deltaKey,
                 onAnswer = viewModel::answer,
-                onNext = viewModel::next,
+                onNext = {
+                    if (!state.isLast) {
+                        viewModel.next()
+                    } else if (!showingAd && state.answeredCorrectly) {
+                        // Eskisidagidek: kerak bo'lsa avval reklama (kuniga 3 tagacha), so'ng natija
+                        scope.launch {
+                            showingAd = true
+                            try {
+                                audio.fadeOutMusic(400)
+                                activity?.let { ads.showInterstitial(it) }
+                            } finally {
+                                showingAd = false
+                                viewModel.next()
+                            }
+                        }
+                    }
+                },
                 modifier = Modifier.graphicsLayer { alpha = questionAlpha.value },
             )
         }

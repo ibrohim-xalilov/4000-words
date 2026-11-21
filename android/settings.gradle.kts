@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "4000 Words"
 include(":app")
+include(":baselineprofile")

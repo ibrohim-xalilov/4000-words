@@ -74,8 +74,8 @@ Bu bo'lim yangilanishda (eski 5.3.0 dan yangi versiyaga) foydalanuvchi ma'lumoti
   `common.data.gz`, qismlar: sha256 → gzip → CSV). Rasmlar: `/pictures/{wordId}.jpg`.
 - **Firestore:** `news/{id}` va `news/{id}/votes/{uid}`, anonim auth. App Check: debug'da Debug provider,
   release va staging'da Play Integrity.
-- **Remote Config kalitlari:** `ads_available`, `assets_version`, `developer`, `developer_contact`,
-  `frequency_of_ads`, `instagram`, `is_referral_available`, `telegram`, `website`.
+- **Remote Config:** eskisida faqat `fetchAndActivate` chaqirilgan, birorta qiymat o'qilmagan. Yangisiga
+  o'tkazilmaydi (qarang: qaror 6).
 - **Deep linklar:**
   - Sxemalar `app`, `http`, `https`, host `4000.uz` (http va https uchun `autoVerify`).
   - Yo'llar: `/lesson?c&p&u&sn`, `/next`, `/test`, `/settings`, `/share`, `/rate`, `/statistics`,
@@ -163,7 +163,7 @@ Har bir punkt eski kodda topilgan. O'ng ustunda yangi loyihadagi qoida.
   `Screen(state, onAction)` ko'rinishida.
 - **DI:** Hilt (`hilt-navigation-compose`).
 - **Ma'lumot:** Room, DataStore, OkHttp, kotlinx.serialization (Gson o'rniga), Coroutines/Flow.
-- **Boshqa:** Coil 3 (Glide o'rniga), Firebase (Firestore, Auth, App Check, Remote Config, FCM, Analytics),
+- **Boshqa:** Coil 3 (Glide o'rniga), Firebase (Firestore, Auth, App Check, FCM, Analytics),
   AdMob, Play In-App Update.
 - **Paketlar** (avval bitta `:app` moduli, qatlamlar paket bo'yicha qat'iy ajratiladi; build sekinlashsa
   `core`/`feature` modullarga bo'linadi):
@@ -215,7 +215,7 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
   server sinxroni 15 daqiqada bir martadan ko'p emas.
 - Repository'lar: `CourseRepository` (so'zlar ID bo'yicha JOIN, hikoyalar), `ProgressRepository`
   (SQL agregatlar, Flow, atomik javob yozish). `QuizGenerator` sof funksiya.
-- News (Firestore) va Remote Config repository'lari o'z ekranlari bilan birga 10–11-bosqichlarda yoziladi.
+- News (Firestore) repository'si o'z ekrani bilan birga 10-bosqichda yoziladi.
 - Testlar: 26 ta JVM va 7 ta instrumented test.
 - **Haqiqiy yangilanish tekshirildi:** eski 5.3.0 (debug) ga progress qo'shilib, ustidan yangi build
   o'rnatildi. Progress aynan saqlandi, `t`/`tp` tuzatildi, sozlamalar ko'chdi, ilova yiqilmadi.
@@ -402,14 +402,37 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
     so'rovnoma;
   - haqiqiy Firestore emulyatorda `PERMISSION_DENIED`: debug App Check tokeni konsolda ro'yxatdan o'tmagan.
 
-### Bosqich 11: Integratsiyalar va release
-- FCM servis, Analytics, Remote Config (App Check 10-bosqichda ulandi).
-- AdMob: natijadan oldingi interstitial, o'qish rejimi uchun rewarded (kunlik limit `ad_quota_*`).
-- News haqiqiy Firestore bilan tekshiriladi (debug App Check tokeni konsolga qo'shilgandan keyin).
-- R8/ProGuard qoidalari, Baseline Profile (tez ochilish uchun).
-- **Yakuniy test:** eski 5.3.0 → yangi versiyaga yangilash (staging va release), barcha ekranlar, light va dark
-  rejim, eski va yangi Android versiyalari, ekran burilishi.
-- **Tayyor:** staging build ichki test trekida tekshiriladi.
+### Bosqich 11: Integratsiyalar va release ✅ (2026-11-21)
+- **FCM:** eskisidagi servis faqat log yozardi, shuning uchun olib tashlandi. Fonda kelgan xabarlarni
+  SDK o'zi ko'rsatadi (ikonka `ic_words_notification`).
+- **Analytics:** eskisida `logEvent` yo'q edi; faqat avtomatik statistika (sessiyalar, faol foydalanuvchilar).
+- **Remote Config:** olib tashlandi (qaror 6).
+- **AdMob** (`core/ads`):
+  - `AdsManager` reklamalarni oldindan yuklaydi; reklama tayyor bo'lmasa foydalanuvchi kutdirilmaydi;
+  - interstitial "Natijani ko'rish" bosilganda, natijadan oldin;
+  - rewarded o'qish rejimi uchun: dialog "Bugun: x / 3"; ko'rilgan hikoya shu kun reklamasiz ochiladi,
+    oxirigacha ko'rilmasa ochilmaydi;
+  - kunlik limit (3) sof `AdQuotaState` da (unit testlar bilan), kalitlar eskisidek (`ad_quota_*`);
+  - debug va staging'da test reklamalar, haqiqiylari faqat release'da (`BuildConfig.AD_*_ID`);
+  - reklama Activity bilan ko'rsatiladi, shuning uchun ekran boshqaradi (ViewModel'ga Activity berilmaydi).
+- **R8:** qo'shimcha qoidalar kerak bo'lmadi (kutubxonalar o'z qoidalari bilan keladi, Gson/Retrofit yo'q).
+  Staging build emulyatorda barcha ekranlar bo'yicha tekshirildi, xato yo'q.
+- **Baseline Profile:**
+  - `:baselineprofile` moduli: ishga tushish → bosh ekran → kitob → dars yo'li;
+  - `benchmark` build turida R8 o'chirilgan (profil asl nomlar bilan);
+  - natija `app/src/main/baselineProfiles/baseline-prof.txt` da, release APK'ga kiradi
+    (`assets/dexopt/baseline.prof`);
+  - qayta yaratish buyrug'i `baselineprofile/build.gradle.kts` da.
+- **Yakuniy test (emulyator, API 36):**
+  - eski 5.3.0 debug → yangi debug: ilova ochildi, SharedPreferences ko'chirildi (o'qish tezligi,
+    bugungi reklama hisobi, `news_last_seen`);
+  - reklamalar test rejimida oxirigacha ishladi; tungi rejimda yangi ekranlar to'g'ri;
+  - JVM va instrumented testlar o'tdi.
+- **Qolgan (qo'lda, Play orqali):**
+  - release kaliti bilan imzolangan build'ni eski release ustiga o'rnatib tekshirish;
+  - staging'ni ichki test trekida sinash (Play Integrity faqat Play'dan o'rnatilganda ishlaydi);
+  - debug App Check tokenini konsolga qo'shib, News'ni haqiqiy ma'lumot bilan tekshirish;
+  - eski Android (API 24–27) va ekran burilishi.
 
 ---
 
@@ -422,3 +445,6 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 4. **Modullar:** bitta `:app` moduli, qatlamlar paketlar orqali ajratiladi.
 5. **`t`/`tp` mapper farqi:** tuzatiladi. Mavjud foydalanuvchilarda noto'g'ri yozilgan `native_words`
    ma'lumotlari qayta seed qilinadi (seed versiyasi oshiriladi). `scores` jadvaliga tegilmaydi.
+6. **Remote Config:** olib tashlanadi. Eskisida qiymatlari hech qayerda o'qilmagan (faqat yuklab olingan),
+   ya'ni ilovaga ta'siri yo'q edi. Kerak bo'lsa (masalan, reklamani masofadan o'chirish) o'sha paytda
+   aniq kalit bilan qo'shiladi.

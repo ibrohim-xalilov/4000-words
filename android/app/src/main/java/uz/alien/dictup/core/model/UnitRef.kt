@@ -1,6 +1,7 @@
 package uz.alien.dictup.core.model
 
 /** Bitta dars (unit) manzili. Faqat [of] orqali yaratiladi, shuning uchun doim to'g'ri. */
+@ConsistentCopyVisibility
 data class UnitRef private constructor(
     val course: Course,
     val part: Int,

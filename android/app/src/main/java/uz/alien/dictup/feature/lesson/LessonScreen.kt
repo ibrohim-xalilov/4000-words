@@ -86,7 +86,8 @@ fun LessonScreen(
     var showMemorize by rememberSaveable { mutableStateOf(false) }
     var tooltip by remember { mutableStateOf<WordTooltip?>(null) }
     val availableStory = (story as? LessonStory.Available)?.story
-    val openStory = { availableStory?.let { onOpenStory(unit, it) } }
+    val openStoryWithAd = rememberStoryAdGate(onOpenStory)
+    val openStory = { availableStory?.let { openStoryWithAd(unit, it) } }
 
     val colors = AppTheme.colors
     Box(

@@ -26,6 +26,11 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         buildConfigField("String", "R2_BASE_URL", "\"https://pub-6e47b1773dc442dc969c5d51b2cfe125.r2.dev/\"")
+
+        // Debug va staging: Google'ning test reklamalari. O'z reklamamizni ko'rish yoki bosish AdMob
+        // hisobini xavfga qo'yadi, staging paketi esa AdMob'da ro'yxatdan o'tmagan.
+        buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
+        buildConfigField("String", "AD_REWARDED_ID", "\"ca-app-pub-3940256099942544/5224354917\"")
     }
 
     buildTypes {
@@ -33,14 +38,30 @@ android {
             optimization {
                 enable = true
             }
+            buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-7031957988362944/5271395557\"")
+            buildConfigField("String", "AD_REWARDED_ID", "\"ca-app-pub-7031957988362944/4534925817\"")
         }
         // Release'ning aynan nusxasi, lekin alohida paket: Play Store'dagi ilova bilan
         // yonma-yon o'rnatiladi. Nomi src/staging/res/values/strings.xml da.
         create("staging") {
             initWith(getByName("release"))
             applicationIdSuffix = ".staging"
+            buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
+            buildConfigField("String", "AD_REWARDED_ID", "\"ca-app-pub-3940256099942544/5224354917\"")
             versionNameSuffix = "-staging"
             matchingFallbacks += listOf("release")
+        }
+        // Faqat Baseline Profile yaratish uchun (`:baselineprofile`). R8 o'chirilgan: profil asl klass va
+        // metod nomlari bilan yoziladi, release'da R8 uni o'zi yangi nomlarga moslaydi. Debug kaliti bilan
+        // imzolanadi; paket staging bilan bir xil (google-services.json'da bor).
+        create("benchmark") {
+            initWith(getByName("staging"))
+            optimization {
+                enable = false
+            }
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += listOf("release")
+            isDebuggable = false
         }
     }
 
@@ -56,6 +77,7 @@ android {
         // App Check: release va staging Play Integrity'dan foydalanadi (debug'da o'z provayderi)
         getByName("release").kotlin.directories.add("src/playIntegrity/java")
         getByName("staging").kotlin.directories.add("src/playIntegrity/java")
+        getByName("benchmark").kotlin.directories.add("src/playIntegrity/java")
     }
 
     buildFeatures {
@@ -103,8 +125,13 @@ dependencies {
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.firestore)
     implementation(libs.firebase.auth)
+    // Push xabarlar (FCM o'zi ko'rsatadi) va avtomatik statistika (sessiyalar, faol foydalanuvchilar)
+    implementation(libs.firebase.messaging)
+    implementation(libs.firebase.analytics)
+    implementation(libs.play.services.ads)
     releaseImplementation(libs.firebase.appcheck.playintegrity)
     "stagingImplementation"(libs.firebase.appcheck.playintegrity)
+    "benchmarkImplementation"(libs.firebase.appcheck.playintegrity)
     debugImplementation(libs.firebase.appcheck.debug)
 
     testImplementation(libs.junit)
