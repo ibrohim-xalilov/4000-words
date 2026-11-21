@@ -335,9 +335,23 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - **Keyinga qoldirildi (11-bosqich):** o'qish rejimiga rewarded reklama va kunlik limit. Hozircha
   eskisidagi "reklama yuklanmagan" holatidek to'g'ridan-to'g'ri ochiladi.
 
-### Bosqich 8: Story
-- Hikoya sahifalari, Markdown, so'z tooltip, TTS va tezlik dialogi, reklama dialogi.
-- Markdown uchun qaror kerak (6-bo'lim).
+### Bosqich 8: Story ✅ (2026-11-21)
+- **"Reading mode":**
+  - hikoya kartasi va pastki boshqaruv paneli (oldingi gap, o'qish/pauza, keyingi gap);
+  - fon navigatsiya paneli ostigacha boradi;
+  - app bar'da tezlik tugmasi.
+- **O'qish:**
+  - gaplar eskisidagi qoida bilan ajratiladi va TTS'da ketma-ket o'qiladi;
+  - joriy gap `text_selected` fonida;
+  - o'qilayotgan gap ko'rinmay qolsa karta o'sha qatorga aylanadi (pastdan 92dp), oxirida boshiga qaytadi;
+  - gapni bosish shu gapdan davom ettiradi, so'zni bosish tarjimani ko'rsatadi.
+  - Har gap tugashi `SpeechPlayer.speakAndAwait` orqali kutiladi; eskisidagi umumiy callback va
+    `SharedFlow` ishlatilmaydi.
+- **Tezlik dialogi:** `SpeechRateControl`, "Sinab ko'rish", OK. Qiymat darhol `tts_speed` ga saqlanadi va
+  qo'llanadi (emulyatorda tekshirildi).
+- **Umumiy komponent:** `StoryTextView` (Lesson va Story uchun).
+- Eski ilovada debug'da test reklamasi yuklangani uchun o'qish rejimi oldidan reklama dialogi chiqdi
+  (11-bosqich uchun namuna).
 
 ### Bosqich 9: Quiz va Result
 - 7 variantli savollar, yo'nalish tasodifiy, progress animatsiyasi, "+1" delta.

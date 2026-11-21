@@ -49,6 +49,15 @@
     <string name="cd_speak_sentence">Gapni tinglash</string>
     <string name="cd_listen_story">Hikoyani tinglash</string>
 
+    <!-- Story -->
+    <string name="story_title">Reading mode</string>
+    <string name="story_speed">O\'qish tezligi</string>
+    <string name="story_try">Sinab ko\'rish</string>
+    <string name="story_previous">Oldingi gap</string>
+    <string name="story_next">Keyingi gap</string>
+    <string name="story_play">O\'qish</string>
+    <string name="story_pause">To\'xtatish</string>
+
     <!-- Memorize -->
     <string name="cd_hide_translations">Tarjimalarni yashirish</string>
     <string name="cd_show_translations">Tarjimalarni ko\'rsatish</string>

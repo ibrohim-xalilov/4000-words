@@ -40,14 +40,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.layout.LayoutCoordinates
-import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -69,7 +66,7 @@ import uz.alien.dictup.core.model.Story
 import uz.alien.dictup.core.model.UnitRef
 import uz.alien.dictup.core.model.WordEntry
 import uz.alien.dictup.feature.memorize.MemorizeDialog
-import uz.alien.dictup.feature.story.StoryText
+import uz.alien.dictup.feature.story.StoryTextView
 
 /** Unit darsi (eski `LessonActivity`): so'zlar, "So'zlarni yodlash" va hikoya. */
 @Composable
@@ -267,19 +264,6 @@ private fun StoryCard(
     modifier: Modifier,
 ) {
     val colors = AppTheme.colors
-    var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
-    var coordinates by remember { mutableStateOf<LayoutCoordinates?>(null) }
-    val text = remember(story, words, colors.textHighlight) {
-        StoryText.build(story.title, story.content, words.map { it.word }, colors.textHighlight) { index, start, end ->
-            val l = layout ?: return@build
-            val c = coordinates ?: return@build
-            val box = l.getBoundingBox(start)
-            val last = l.getBoundingBox(end - 1)
-            val top = l.getLineTop(l.getLineForOffset(start))
-            val anchor = c.localToWindow(Offset((box.left + last.right) / 2f, top))
-            onWordClick(WordTooltip(words[index].nativeWord, anchor.x, anchor.y))
-        }
-    }
     Column(
         modifier
             .padding(top = 12.dp)
@@ -288,13 +272,11 @@ private fun StoryCard(
             .padding(12.dp)
             .padding(bottom = bottomPadding),
     ) {
-        Text(
-            text = text,
-            modifier = Modifier
-                .padding(start = 8.dp, end = 8.dp, top = 24.dp, bottom = 24.dp + 88.dp)
-                .onGloballyPositioned { coordinates = it },
-            onTextLayout = { layout = it },
-            style = AppTextStyle(fontSize = 16.sp, fontFamily = AppFonts.Golos, color = colors.primaryText),
+        StoryTextView(
+            story = story,
+            words = words,
+            onWordTooltip = onWordClick,
+            modifier = Modifier.padding(start = 8.dp, end = 8.dp, top = 24.dp, bottom = 24.dp + 88.dp),
         )
     }
 }

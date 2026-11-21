@@ -89,8 +89,8 @@ class AndroidSpeechPlayer @Inject constructor(
         return try {
             done.await()
         } catch (e: CancellationException) {
-            pending.remove(id)
-            tts.stop()
+            // Faqat o'zi hali o'qilayotgan bo'lsa to'xtatadi: yangi o'qishni tasodifan to'xtatib qo'ymasin
+            if (pending.remove(id) != null) tts.stop()
             throw e
         }
     }

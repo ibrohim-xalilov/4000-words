@@ -32,6 +32,7 @@ import uz.alien.dictup.feature.home.HomeScreen
 import uz.alien.dictup.feature.lesson.LessonScreen
 import uz.alien.dictup.feature.pick.PickScreen
 import uz.alien.dictup.feature.select.SelectScreen
+import uz.alien.dictup.feature.story.StoryScreen
 import uz.alien.dictup.feature.welcome.WelcomeScreen
 import kotlin.math.PI
 import kotlin.math.cos
@@ -155,9 +156,8 @@ fun AppNavHost(
                 },
             )
         }
-        composable<StoryRoute> { entry ->
-            val route = entry.toRoute<StoryRoute>()
-            PendingScreen("Story ${route.storyId}", onBack = navController::popBackStack)
+        composable<StoryRoute> {
+            StoryScreen(onBack = navController::popBackStack)
         }
         composable<QuizRoute> { entry ->
             val route = entry.toRoute<QuizRoute>()
