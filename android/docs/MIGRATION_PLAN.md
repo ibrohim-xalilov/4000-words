@@ -241,12 +241,24 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
 - **Solishtirish usuli (keyingi bosqichlar uchun):** `android-old` nusxasi scratchpad'da debug
   `applicationIdSuffix = ".staging"` bilan build qilinadi va yangi ilova bilan yonma-yon o'rnatiladi.
 
-### Bosqich 3: Ilova qobig'i
-- `MainActivity`: splash (`setKeepOnScreenCondition`), edge-to-edge.
-- Navigatsiya va 274ms fade transition.
-- Drawer: menyu, news badge, progress animatsiyasi, versiya, Telegram havolalari, gesture exclusion.
-- Back handling. Deep link'larni route'larga o'girish.
-- **Tayyor:** splash eskisi bilan bir xil. Barcha deep linklar (adb bilan) to'g'ri ekranga olib boradi.
+### Bosqich 3: Ilova qobig'i ✅ (2026-11-21)
+- `MainActivity`: splash birinchi ochilishda mahalliy ma'lumot tayyor bo'lguncha turadi. Edge-to-edge.
+  Deep link `onCreate`/`onNewIntent` da `MainViewModel` ga beriladi, navigatsiya tayyor bo'lgach bajariladi
+  (eskisidagi `postDelayed(274)` yo'q).
+- Navigatsiya: type-safe route'lar (`navigation/Routes.kt`). Barcha o'tishlar 274 ms fade,
+  `AccelerateDecelerate` easing.
+- `DeepLink.parse`: eski yo'llar va parametr qoidalari, unit testlar bilan. `adb` orqali tekshirildi
+  (sovuq va iliq ishga tushirish, noto'g'ri havolalar e'tiborsiz). `/next` 5-bosqichda ulanadi.
+- Drawer (faqat Home):
+  - kenglik `min(ekran − 64dp, 360dp)`, scrim qora 60%, fon `#EFF1E3` (eskisidagi tonal qatlam);
+  - sarlavha bezak doiralari bilan, kamida 200dp;
+  - o'zlashtirish chiziqlari drawer ko'rina boshlaganda 0 dan to'ladi, yopilganda 0 ga qaytadi;
+  - yangiliklar soni (10-bosqichda ulanadi), versiya yozuvi va Telegram havolalari;
+  - faqat chap chetdan (20dp) tortib ochiladi, orqaga tugmasi yopadi.
+- Eski drawer skrinshoti bilan piksel taqqoslandi: ranglar aynan, matnlar 0–1px farq bilan.
+  Golos shrifti variable bo'lsa ham, eski `TextView` qalin matnni sun'iy qalinlashtirish bilan
+  chizgani aniqlandi (glif o'rinlari o'lchandi). Compose ham shunday chizadi.
+- Hali ko'chirilmagan ekranlar o'rnida vaqtinchalik `PendingScreen` turadi.
 
 ### Bosqich 4: Welcome
 - Animatsiya to'liq qayta yaratiladi (2.5-bo'limdagi vaqtlar bilan). Har versiyada 1 marta ko'rsatiladi.

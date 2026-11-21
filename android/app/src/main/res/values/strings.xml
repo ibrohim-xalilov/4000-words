@@ -5,6 +5,20 @@
     <string name="cd_open_menu">Menyuni ochish</string>
     <string name="cd_back">Orqaga</string>
 
+    <string name="share_app_title">Do\'stlaringiz bilan ulashing</string>
+    <string name="no_browser">No browser found to open link</string>
+
+    <!-- Bosh ekran va drawer -->
+    <string name="home_title">Vocabulary Books</string>
+    <string name="drawer_subtitle">Ingliz tili so\'zlarini yodlash</string>
+    <string name="drawer_beginner">Beginner</string>
+    <string name="drawer_essential">Essential</string>
+    <string name="drawer_subscribe">Telegram kanalimiz</string>
+    <string name="drawer_news">Yangiliklar</string>
+    <string name="drawer_settings">Sozlamalar</string>
+    <string name="drawer_about">Biz haqimizda</string>
+    <string name="drawer_version">Versiya %1$s</string>
+
     <!-- O'qish tezligi -->
     <string name="cd_speech_slower">Sekinroq</string>
     <string name="cd_speech_faster">Tezroq</string>

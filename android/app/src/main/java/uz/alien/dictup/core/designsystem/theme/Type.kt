@@ -10,7 +10,11 @@ import androidx.compose.ui.unit.sp
 import uz.alien.dictup.R
 
 object AppFonts {
-    /** Ilovaning asosiy shrifti (eski layoutlarda `@font/golos`). */
+    /**
+     * Ilovaning asosiy shrifti (eski layoutlarda `@font/golos`). Fayl variable (`wght` 400..900), lekin
+     * eski `TextView` `textStyle="bold"` ni sun'iy qalinlashtirish bilan chizgan (glif kengliklari
+     * o'lchab tekshirildi). Shuning uchun bu yerda ham bitta shrift va sun'iy qalinlik.
+     */
     val Golos = FontFamily(Font(R.font.golos))
 }
 
