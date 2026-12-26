@@ -48,6 +48,4 @@ export const ANDROID = {
   packageName: "uz.alien.dictup",
   playStoreUrl:
     "https://play.google.com/store/apps/details?id=uz.alien.dictup",
-  intentUrl:
-    "intent://details?id=uz.alien.dictup#Intent;scheme=market;package=com.android.vending;end",
 } as const;
