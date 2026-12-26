@@ -34,6 +34,11 @@ android {
     }
 
     buildTypes {
+        // Play Store'dagi ilova bilan yonma-yon o'rnatiladi. Nomi src/debug/res da, yangi logo src/rebrand/res da.
+        debug {
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+        }
         release {
             optimization {
                 enable = true
@@ -49,6 +54,15 @@ android {
             buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
             buildConfigField("String", "AD_REWARDED_ID", "\"ca-app-pub-3940256099942544/5224354917\"")
             versionNameSuffix = "-staging"
+            matchingFallbacks += listOf("release")
+        }
+        // Release tezligini telefonda ko'rish uchun: R8 bilan, yangi logo bilan, alohida paket. Debug kaliti
+        // bilan imzolanadi, shuning uchun App Check (Yangiliklar) ishlamasligi mumkin.
+        create("perf") {
+            initWith(getByName("staging"))
+            applicationIdSuffix = ".perf"
+            versionNameSuffix = "-perf"
+            signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += listOf("release")
         }
         // Faqat Baseline Profile yaratish uchun (`:baselineprofile`). R8 o'chirilgan: profil asl klass va
@@ -78,6 +92,10 @@ android {
         getByName("release").kotlin.directories.add("src/playIntegrity/java")
         getByName("staging").kotlin.directories.add("src/playIntegrity/java")
         getByName("benchmark").kotlin.directories.add("src/playIntegrity/java")
+        getByName("perf").kotlin.directories.add("src/playIntegrity/java")
+        // Rebrending e'longacha faqat shu ikki build'da; release'ga kirmaydi
+        getByName("debug").res.directories.add("src/rebrand/res")
+        getByName("perf").res.directories.add("src/rebrand/res")
     }
 
     buildFeatures {
@@ -132,6 +150,7 @@ dependencies {
     releaseImplementation(libs.firebase.appcheck.playintegrity)
     "stagingImplementation"(libs.firebase.appcheck.playintegrity)
     "benchmarkImplementation"(libs.firebase.appcheck.playintegrity)
+    "perfImplementation"(libs.firebase.appcheck.playintegrity)
     debugImplementation(libs.firebase.appcheck.debug)
 
     testImplementation(libs.junit)

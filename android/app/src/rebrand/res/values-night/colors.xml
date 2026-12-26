@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_words_splashscreen_background">@color/main_background</color>
+    <color name="welcome_foreground">#F3F4F6</color>
+</resources>

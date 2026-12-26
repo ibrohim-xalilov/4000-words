@@ -57,9 +57,6 @@ object AppPalette {
     val Green500 = Color(0xFF4CAF50)
     val Yellow700 = Color(0xFFFBC02D)
     val Start = Color(0xFFE57373)
-    val WelcomeForeground = Color(0xFFFFFFFF)
-    val SplashBackgroundLight = Color(0xFF29C258)
-    val SplashBackgroundDark = Color(0xFF2F3645)
 
     /** So'z tarjimasi tooltip'i foni (`#a0000000`). */
     val TooltipBackground = Color(0xA0000000)

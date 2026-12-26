@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Yashil plitka ko'rinishi uchun splash foni ilova foni bilan bir xil (Vocabily'dagidek) -->
+    <color name="ic_words_splashscreen_background">@color/main_background</color>
+    <color name="welcome_foreground">#2B241B</color>
+</resources>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash animatsiyasi (Android 12+): Vocabily'niki bilan bir xil tartib va vaqtlar, jami 1400 ms
+     (= integer/splash_animation_ms). Vektorning o'z qiymatlari oxirgi kadr: Android 7-11 uni qimirlamasdan
+     ko'rsatadi. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+  <aapt:attr name="android:drawable">
+    <vector android:width="108dp" android:height="108dp"
+        android:viewportWidth="108" android:viewportHeight="108">
+      <group android:scaleX="0.058" android:scaleY="0.058" android:translateX="25" android:translateY="25">
+        <group android:name="g_bg" android:pivotX="500" android:pivotY="500">
+          <path android:name="bg" android:pathData="M256,0h488a256,256 0 0 1 256,256v488a256,256 0 0 1 -256,256h-488a256,256 0 0 1 -256,-256v-488a256,256 0 0 1 256,-256z">
+            <aapt:attr name="android:fillColor">
+              <gradient android:type="radial" android:centerX="350" android:centerY="250" android:gradientRadius="900"
+                  android:startColor="#1FD65F" android:endColor="#057A33" />
+            </aapt:attr>
+          </path>
+        </group>
+        <group android:scaleX="1.03" android:scaleY="1.03" android:translateX="-54.14" android:translateY="-11.91">
+          <group android:name="g_back" android:pivotX="432" android:pivotY="547" android:rotation="-16">
+            <path android:fillColor="#8FE9AC" android:pathData="M300,322h264a88,88 0 0 1 88,88v274a88,88 0 0 1 -88,88h-264a88,88 0 0 1 -88,-88v-274a88,88 0 0 1 88,-88z" />
+          </group>
+          <group android:name="g_front" android:pivotX="545" android:pivotY="515" android:rotation="8">
+            <path android:fillColor="#FFFFFF" android:pathData="M396,265h298a96,96 0 0 1 96,96v308a96,96 0 0 1 -96,96h-298a96,96 0 0 1 -96,-96v-308a96,96 0 0 1 96,-96z" />
+          </group>
+          <group android:name="g_w" android:pivotX="545" android:pivotY="510">
+            <group android:pivotX="12" android:pivotY="12.02" android:rotation="8" android:scaleX="16.05" android:scaleY="16.05"
+                android:translateX="533" android:translateY="497.98">
+              <path android:fillColor="#06602A" android:strokeColor="#06602A" android:strokeWidth="1" android:strokeLineJoin="round"
+                  android:pathData="m6.384,19.411q0.067,-1.294 0.067,-2.574 0,-5.85 -0.635,-8.122 -0.633,-2.272 -2.252,-2.272 -1.526,0 -3.563,3.186l0.339,-1.776q2.31,-3.264 4.477,-3.264 4.01,0 4.01,10.536l-0.014,1.332q4.428,-6.32 5.055,-11.424l1.213,-0.287q1.776,5.731 1.776,11.398 1.906,-2.467 3.238,-5.194 1.332,-2.731 1.332,-4.141 0,-0.824 -0.575,-1.906l2.925,-0.157q0.223,0.601 0.223,1.108 0,1.045 -1.201,3.142 -1.201,2.095 -3.943,5.789l-0.705,0.955 -2.429,3.343 -1.32,0.328 0.041,-1.581q0,-5.316 -0.667,-8.711 -3.145,6.529 -5.98,9.964z" />
+            </group>
+          </group>
+          <path android:name="s1" android:strokeColor="#FFD23F" android:strokeWidth="40" android:strokeLineCap="round" android:pathData="M700,214L712,158" />
+          <path android:name="s2" android:strokeColor="#FFD23F" android:strokeWidth="40" android:strokeLineCap="round" android:pathData="M784,246L826,204" />
+          <path android:name="s3" android:strokeColor="#FFD23F" android:strokeWidth="40" android:strokeLineCap="round" android:pathData="M832,319L890,306" />
+        </group>
+      </group>
+    </vector>
+  </aapt:attr>
+  <target android:name="g_bg">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0.85" android:valueTo="0.85" android:duration="100" />
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0.85" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </set>
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0.85" android:valueTo="0.85" android:duration="100" />
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0.85" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="bg">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="fillAlpha" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="100" />
+          <objectAnimator android:propertyName="fillAlpha" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="g_back">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="380" />
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="380" />
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="rotation" android:valueType="floatType" android:valueFrom="-50" android:valueTo="-50" android:duration="380" />
+          <objectAnimator android:propertyName="rotation" android:valueType="floatType" android:valueFrom="-50" android:valueTo="-16" android:duration="380" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="g_front">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="520" />
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="520" />
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="380" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="rotation" android:valueType="floatType" android:valueFrom="24" android:valueTo="24" android:duration="520" />
+          <objectAnimator android:propertyName="rotation" android:valueType="floatType" android:valueFrom="24" android:valueTo="8" android:duration="380" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="g_w">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="820" />
+          <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="320" android:interpolator="@android:anim/overshoot_interpolator" />
+        </set>
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="820" />
+          <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="320" android:interpolator="@android:anim/overshoot_interpolator" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="s1">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="trimPathEnd" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="1080" />
+          <objectAnimator android:propertyName="trimPathEnd" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="200" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="s2">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="trimPathEnd" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="1130" />
+          <objectAnimator android:propertyName="trimPathEnd" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="200" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+  <target android:name="s3">
+    <aapt:attr name="android:animation">
+      <set android:ordering="together">
+        <set android:ordering="sequentially">
+          <objectAnimator android:propertyName="trimPathEnd" android:valueType="floatType" android:valueFrom="0" android:valueTo="0" android:duration="1180" />
+          <objectAnimator android:propertyName="trimPathEnd" android:valueType="floatType" android:valueFrom="0" android:valueTo="1" android:duration="200" android:interpolator="@android:interpolator/decelerate_cubic" />
+        </set>
+      </set>
+    </aapt:attr>
+  </target>
+</animated-vector>

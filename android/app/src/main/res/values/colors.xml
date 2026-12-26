@@ -20,4 +20,5 @@
     <color name="ic_words_splashscreen">#E1FFE8</color>
     <color name="ic_words_splashscreen_line">#00E1FFE8</color>
     <color name="ic_words_splashscreen_background">#29C258</color>
+    <color name="welcome_foreground">#FFFFFF</color>
 </resources>

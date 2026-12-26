@@ -52,6 +52,7 @@ fun AppNavHost(
     navController: NavHostController,
     deepLinks: Flow<DeepLink>,
     showWelcome: Boolean,
+    playWelcome: Boolean,
     resolveNextLesson: suspend () -> NextLessonTarget,
     modifier: Modifier = Modifier,
 ) {
@@ -110,6 +111,7 @@ fun AppNavHost(
             enterTransition = { EnterTransition.None },
         ) {
             WelcomeScreen(
+                play = playWelcome,
                 onFinished = {
                     if (navController.currentDestination?.hasRoute<WelcomeRoute>() == true) {
                         navController.popBackStack()

@@ -33,6 +33,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
@@ -46,19 +47,17 @@ import kotlinx.coroutines.launch
 import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
-import uz.alien.dictup.core.designsystem.theme.AppPalette
-import uz.alien.dictup.core.designsystem.theme.AppTheme
 import kotlin.random.Random
 
 /**
- * Xush kelibsiz ekrani (har versiyada bir marta). Eski `WelcomeActivity` bilan bir xil vaqtlar:
+ * Xush kelibsiz ekrani (har versiyada bir marta). Jami ~5 soniya, ekranga bosilsa darhol yopiladi:
  *  - kubning uch qirrasi navbat bilan aylanib, 0.5 dan kattalashib "moddiylashadi", so'ng ko'tariladi;
  *  - "4000 Words" va tagline harfma-harf pastdan chiqadi;
  *  - pastdagi muallif nomi "matrix decode" bilan ochiladi (bosilsa Telegram).
- * Fon splash rangida: splash -> welcome o'tishi sezilmaydi.
+ * [play]: animatsiya splash ekrandan ketgach boshlanadi.
  */
 @Composable
-fun WelcomeScreen(onFinished: () -> Unit) {
+fun WelcomeScreen(play: Boolean, onFinished: () -> Unit) {
     val context = LocalContext.current
     val brand = stringResource(R.string.welcome_brand)
     val tagline = stringResource(R.string.welcome_tagline)
@@ -70,16 +69,23 @@ fun WelcomeScreen(onFinished: () -> Unit) {
     val riseDistancePx = context.resources.displayMetrics.heightPixels / 6f
 
     BackHandler(onBack = onFinished)
-    LaunchedEffect(state) {
+    LaunchedEffect(state, play) {
+        if (!play) return@LaunchedEffect
         state.play(riseDistancePx = riseDistancePx, textBasePx = TEXT_BASE_OFFSET_DP * density)
         onFinished()
     }
 
-    val splashBackground = if (AppTheme.colors.isDark) AppPalette.SplashBackgroundDark else AppPalette.SplashBackgroundLight
+    // Splash bilan bitta resurs: splash -> welcome o'tishi sezilmaydi
+    val splashBackground = colorResource(R.color.ic_words_splashscreen_background)
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(splashBackground),
+            .background(splashBackground)
+            .clickable(
+                interactionSource = remember { MutableInteractionSource() },
+                indication = null,
+                onClick = onFinished,
+            ),
         contentAlignment = Alignment.Center,
     ) {
         Box(
@@ -119,7 +125,7 @@ fun WelcomeScreen(onFinished: () -> Unit) {
                 fontFamily = FontFamily.Monospace,
                 fontWeight = FontWeight.Bold,
                 fontSize = 16.sp,
-                color = AppPalette.WelcomeForeground,
+                color = colorResource(R.color.welcome_foreground),
             ),
         )
     }
@@ -140,7 +146,7 @@ private fun CubeFace(@DrawableRes icon: Int, face: FaceState) {
                 rotationZ = face.startRotation * (1f - face.progress)
             },
         contentScale = ContentScale.Fit,
-        colorFilter = ColorFilter.tint(AppPalette.WelcomeForeground),
+        colorFilter = ColorFilter.tint(colorResource(R.color.welcome_foreground)),
     )
 }
 
@@ -158,7 +164,7 @@ private fun CascadeRow(
     val style = AppTextStyle(
         fontSize = fontSize,
         fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal,
-        color = AppPalette.WelcomeForeground,
+        color = colorResource(R.color.welcome_foreground),
     )
     Row(modifier.graphicsLayer { this.alpha = alpha }) {
         text.forEachIndexed { index, char ->
@@ -199,21 +205,21 @@ private class WelcomeAnimationState(private val footer: String) {
 
     suspend fun play(riseDistancePx: Float, textBasePx: Float) {
         setOffset(0f, textBasePx)
-        delay(500)
+        delay(150)
         coroutineScope {
             launch { materialize(left) }
             launch { delay(70); materialize(top) }
             launch { delay(140); materialize(right) }
         }
-        delay(300)
+        delay(150)
         animate(450, FastOutSlowInEasing) { setOffset(-riseDistancePx * it, textBasePx) }
-        delay(900)
+        delay(100)
         animate(600, LinearEasing) { brand = it }
-        delay(400)
+        delay(100)
         animate(900, FastOutSlowInEasing) { tagline = it }
-        delay(2200)
+        delay(200)
         scrambleFooter()
-        delay(2700)
+        delay(1200)
     }
 
     private fun setOffset(cube: Float, textBase: Float) {

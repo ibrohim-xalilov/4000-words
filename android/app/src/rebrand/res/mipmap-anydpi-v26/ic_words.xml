@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yangi logo (debug va perf): e'londan keyin src/main ga ko'chiriladi -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_words_card_background"/>
+    <foreground android:drawable="@drawable/ic_words_card_foreground"/>
+    <monochrome android:drawable="@drawable/ic_words_card_monochrome"/>
+</adaptive-icon>

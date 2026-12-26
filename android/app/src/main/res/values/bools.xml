@@ -2,4 +2,6 @@
 <resources>
     <!-- Och fonda tizim panellari ikonkalari qora -->
     <bool name="light_system_bars">true</bool>
+    <!-- Splash foni yashil: ustidagi panel belgilari oq -->
+    <bool name="splash_light_system_bars">false</bool>
 </resources>

@@ -29,7 +29,7 @@ Bu bo'lim yangilanishda (eski 5.3.0 dan yangi versiyaga) foydalanuvchi ma'lumoti
 ### 2.1 Ilova identifikatori va build
 | Narsa | Qiymat |
 |---|---|
-| applicationId | `uz.alien.dictup` (staging: `.staging` suffiksi, nomi "4000 Words Staging") |
+| applicationId | `uz.alien.dictup` (staging: `.staging`, debug: `.debug`, perf: `.perf` suffiksi) |
 | versionCode | 31 dan katta (32 dan boshlanadi) |
 | Imzo (signing key) | eskisi bilan bir xil, aks holda Play Store yangilanishni qabul qilmaydi |
 | Build type'lar | `debug`, `release`, `staging` (release nusxasi) |
@@ -236,7 +236,7 @@ Har bosqich oxirida "Tayyor" mezoni tekshiriladi va sizning tasdig'ingiz bilan k
   - `TranslationBubble`
 - Ko'chirilmadi, chunki eskisida ishlatilmagan: `TypeWriterTextView`, `DotPatternDrawable`,
   `ConfettiView.celebrate`, `base_dialog` va undagi animatsiyalar, `shuttle_x` shrifti.
-- Tekshiruv: debug'dagi galereya (`adb shell am start -n uz.alien.dictup/.debug.DesignSystemCatalogActivity`).
+- Tekshiruv: debug'dagi galereya (`adb shell am start -n uz.alien.dictup.debug/uz.alien.dictup.debug.DesignSystemCatalogActivity`).
   AppBar eski ilova skrinshoti bilan bir xil koordinatalarda chiqdi.
 - **Solishtirish usuli (keyingi bosqichlar uchun):** `android-old` nusxasi scratchpad'da debug
   `applicationIdSuffix = ".staging"` bilan build qilinadi va yangi ilova bilan yonma-yon o'rnatiladi.
