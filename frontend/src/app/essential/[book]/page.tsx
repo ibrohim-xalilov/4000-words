@@ -39,7 +39,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BookPage({ params }: Props) {
   const { book } = await params;
   const units = bookUnits(Number(book));
-  const allReady = units.every((u) => u.ready);
 
   return (
     <main className="mx-auto max-w-xl px-5 py-8">
@@ -60,8 +59,7 @@ export default async function BookPage({ params }: Props) {
         >
           «4000 Essential English Words {book}» kitobida 30 ta unit, 600 ta
           so'z bor. Hammasi tarjimasi, talaffuzi va testlari bilan bepul
-          ilovada.
-          {allReady && " Unitni tanlab, shu yerda ham o'rganishingiz mumkin."}
+          ilovada. Unitni tanlab, shu yerda ham o'rganishingiz mumkin.
         </p>
       </header>
 
@@ -74,45 +72,28 @@ export default async function BookPage({ params }: Props) {
         className="mt-3 divide-y divide-(--app-border) border-y"
         style={{ borderColor: "var(--app-border)" }}
       >
-        {units.map(({ unit, words, ready }) => {
-          const text = (
-            <span className="min-w-0 flex-1">
-              <span className="block font-semibold">Unit {unit}</span>
-              <span
-                className="block text-sm"
-                style={{ color: "var(--app-text-soft)" }}
-              >
-                <span lang="en">{words.join(", ")}</span>…
-              </span>
-            </span>
-          );
-          return (
-            <li key={unit}>
-              {ready ? (
-                <Link
-                  href={`/essential/${book}/${unit}/`}
-                  className="flex min-h-14 items-center gap-3 py-3 transition hover:text-accent"
+        {units.map(({ unit, words }) => (
+          <li key={unit}>
+            <Link
+              href={`/essential/${book}/${unit}/`}
+              className="flex min-h-14 items-center gap-3 py-3 transition hover:text-accent"
+            >
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold">Unit {unit}</span>
+                <span
+                  className="block text-sm"
+                  style={{ color: "var(--app-text-soft)" }}
                 >
-                  {text}
-                  <ChevronRight
-                    className="size-5 shrink-0 text-accent"
-                    aria-hidden
-                  />
-                </Link>
-              ) : (
-                <div className="flex min-h-14 items-center gap-3 py-3">
-                  {text}
-                  <span
-                    className="shrink-0 text-xs"
-                    style={{ color: "var(--app-text-soft)" }}
-                  >
-                    Ilovada bor
-                  </span>
-                </div>
-              )}
-            </li>
-          );
-        })}
+                  <span lang="en">{words.join(", ")}</span>…
+                </span>
+              </span>
+              <ChevronRight
+                className="size-5 shrink-0 text-accent"
+                aria-hidden
+              />
+            </Link>
+          </li>
+        ))}
       </ul>
 
       <nav className="mt-10" aria-label="Boshqa kitoblar">

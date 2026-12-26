@@ -1,4 +1,3 @@
-import books from "@/content/essential/books.json";
 import units from "@/content/essential/units.json";
 
 /**
@@ -27,11 +26,9 @@ export const UNITS: Unit[] = units;
 
 /** Har kitobning 30 ta unitidagi birinchi 4 ta so'z, kitob sahifasi uchun. */
 export function bookUnits(book: number) {
-  return books[book - 1].map((words, i) => ({
-    unit: i + 1,
-    words,
-    /** Sahifasi tayyor bo'lsa, havola qo'yiladi. */
-    ready: UNITS.some((u) => u.book === book && u.unit === i + 1),
+  return UNITS.filter((u) => u.book === book).map(({ unit, words }) => ({
+    unit,
+    words: words.slice(0, 4).map((w) => w.en),
   }));
 }
 
