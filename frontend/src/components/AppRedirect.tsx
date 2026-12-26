@@ -2,15 +2,14 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 
-import { ANDROID } from "@/lib/config";
 import { playLink } from "@/lib/playLink";
 
 /** Statik HTML va brauzer farqini hydration'ga zarar bermay aniqlash. */
 const noSubscribe = () => () => {};
 
-function currentPlayLink() {
+function currentPlayLink(utm?: string) {
   return playLink(
-    window.location.search,
+    utm ?? window.location.search,
     /android/i.test(navigator.userAgent),
   );
 }
@@ -20,19 +19,26 @@ function currentPlayLink() {
  * o'rnatilmagan bo'lsa brauzer shu sahifani ko'rsatadi va Google Play'ga
  * yo'naltiradi.
  */
-export function AppRedirect({ auto = false }: { auto?: boolean }) {
+export function AppRedirect({
+  auto = false,
+  utm,
+}: {
+  auto?: boolean;
+  /** Berilsa, manzildagi utm_* o'rniga shu ishlatiladi. */
+  utm?: string;
+}) {
   // Statik HTML Play Store havolasi bilan chiqadi; Android'da hydration'dan
   // keyin market intent'iga almashadi, utm_* belgilari ham shunda qo'shiladi.
   const href = useSyncExternalStore(
     noSubscribe,
-    currentPlayLink,
-    () => ANDROID.playStoreUrl,
+    () => currentPlayLink(utm),
+    () => playLink(utm ?? "", false),
   );
 
   useEffect(() => {
     if (!auto) return;
-    window.location.href = currentPlayLink();
-  }, [auto]);
+    window.location.href = currentPlayLink(utm);
+  }, [auto, utm]);
 
   return (
     <a

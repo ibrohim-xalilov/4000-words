@@ -7,9 +7,11 @@ interface Props {
   description: string;
   /** Sahifa ochilishi bilan Play Store'ga yo'naltirilsinmi. */
   auto?: boolean;
+  /** Qisqa havolaning utm_* belgilari. */
+  utm?: string;
 }
 
-export function AppLinkFallback({ title, description, auto }: Props) {
+export function AppLinkFallback({ title, description, auto, utm }: Props) {
   return (
     <main className="mx-auto flex min-h-dvh max-w-md flex-col justify-center px-6 py-12">
       <div
@@ -23,7 +25,7 @@ export function AppLinkFallback({ title, description, auto }: Props) {
         <p className="mt-3" style={{ color: "var(--app-text-soft)" }}>
           {description}
         </p>
-        <AppRedirect auto={auto} />
+        <AppRedirect auto={auto} utm={utm} />
         <Link href="/" className="mt-4 inline-block text-sm opacity-70 hover:underline">
           Bosh sahifa
         </Link>
