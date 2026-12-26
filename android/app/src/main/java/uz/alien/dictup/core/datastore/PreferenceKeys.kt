@@ -52,6 +52,15 @@ object PreferenceKeys {
     /** Oxirgi to'liq yangilash (tahrir va o'chirishlar ham olinadi) vaqti. */
     val NEWS_LAST_FULL_SYNC = longPreferencesKey("news_last_full_sync")
 
+    /** Yangi xabar haqida bildirishnoma (yozilmagan bo'lsa yoqilgan). */
+    val NEWS_NOTIFICATIONS = booleanPreferencesKey("news_notifications")
+
+    /** Oxirgi muvaffaqiyatli obuna holati: `mavzu:true|false`. */
+    val NEWS_SYNCED_TOPIC = stringPreferencesKey("news_synced_topic")
+
+    /** Yangiliklar ekranidagi "bildirishnoma yuboraylikmi" savoliga javob berilgan. */
+    val NEWS_NOTIFICATIONS_ASKED = booleanPreferencesKey("news_notifications_asked")
+
     /** So'rovnomadagi o'z ovozi (variant raqami). */
     fun newsVote(newsId: String) = intPreferencesKey("news_vote_$newsId")
 

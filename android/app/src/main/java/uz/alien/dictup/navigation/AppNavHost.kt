@@ -85,6 +85,7 @@ fun AppNavHost(
                 DeepLink.Test -> navController.navigate(SelectRoute)
                 DeepLink.Settings -> navController.navigate(SettingsRoute)
                 DeepLink.About -> navController.navigate(AboutRoute)
+                DeepLink.News -> navController.navigate(NewsRoute) { launchSingleTop = true }
                 DeepLink.Share -> ExternalActions.shareApp(context)
                 DeepLink.Rate -> ExternalActions.openPlayStore(context)
                 is DeepLink.Donate -> ExternalActions.openInBrowser(context, link.url.toUri())

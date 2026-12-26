@@ -5,6 +5,7 @@ import androidx.work.WorkManager
 import dagger.hilt.android.HiltAndroidApp
 import uz.alien.dictup.core.ads.AdsManager
 import uz.alien.dictup.core.data.sync.ContentSyncManager
+import uz.alien.dictup.core.notifications.NewsNotifications
 import javax.inject.Inject
 
 @HiltAndroidApp
@@ -16,6 +17,9 @@ class App : Application() {
     @Inject
     lateinit var adsManager: AdsManager
 
+    @Inject
+    lateinit var newsNotifications: NewsNotifications
+
     override fun onCreate() {
         super.onCreate()
         // Firestore'dan oldin: so'rovlar App Check tokeni bilan ketadi
@@ -24,6 +28,7 @@ class App : Application() {
         WorkManager.getInstance(this).cancelUniqueWork(LEGACY_SYNC_WORK)
         contentSyncManager.requestSync()
         adsManager.initialize()
+        newsNotifications.initialize()
     }
 
     private companion object {

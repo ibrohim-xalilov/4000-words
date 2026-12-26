@@ -17,6 +17,8 @@ sealed interface DeepLink {
     /** `/donate...`: havolaning o'zi brauzerda ochiladi. */
     data class Donate(val url: String) : DeepLink
     data object About : DeepLink
+    /** Bildirishnoma bosildi (havolasi yo'q). */
+    data object News : DeepLink
 
     companion object {
         const val HOST = "4000.uz"

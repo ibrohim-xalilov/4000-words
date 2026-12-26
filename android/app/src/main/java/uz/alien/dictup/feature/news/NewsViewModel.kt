@@ -1,5 +1,6 @@
 package uz.alien.dictup.feature.news
 
+import android.os.Build
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -13,9 +14,11 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import uz.alien.dictup.core.common.AppLog
 import uz.alien.dictup.core.data.news.NewsRepository
+import uz.alien.dictup.core.datastore.NewsPreferences
 import uz.alien.dictup.core.domain.NewsReadState
 import uz.alien.dictup.core.model.News
 import uz.alien.dictup.core.model.PollResult
+import uz.alien.dictup.core.notifications.NewsNotifications
 import javax.inject.Inject
 import kotlin.coroutines.cancellation.CancellationException
 
@@ -35,6 +38,8 @@ data class NewsUiState(
     /** Ekran ochilgan paytdagi birinchi o'qilmagan xabar ("Yangi xabarlar" belgisi shu ustida). */
     val firstUnreadId: String? = null,
     val polls: Map<String, PollState> = emptyMap(),
+    /** Bildirishnoma taklifi ko'rsatilsinmi (bir marta, ruxsat berilmagan bo'lsa). */
+    val askNotifications: Boolean = false,
 )
 
 sealed interface NewsEvent {
@@ -44,6 +49,8 @@ sealed interface NewsEvent {
 @HiltViewModel
 class NewsViewModel @Inject constructor(
     private val repository: NewsRepository,
+    private val preferences: NewsPreferences,
+    private val notifications: NewsNotifications,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(NewsUiState())
@@ -53,6 +60,12 @@ class NewsViewModel @Inject constructor(
     val events: Flow<NewsEvent> = _events.receiveAsFlow()
 
     init {
+        viewModelScope.launch {
+            // Android 13 dan oldin ruxsat so'ralmaydi, bildirishnoma o'zi ishlaydi
+            val ask = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                !notifications.allowedBySystem() && !preferences.notificationsAsked()
+            _uiState.update { it.copy(askNotifications = ask) }
+        }
         viewModelScope.launch {
             // Chegara ochilish paytida olinadi: ko'rsatilgach o'qilgan deb belgilansa ham belgi joyida qoladi
             val seenAtOpen = repository.lastSeen()
@@ -70,6 +83,15 @@ class NewsViewModel @Inject constructor(
             }
             repository.refresh(force = true)
             _uiState.update { it.copy(loaded = true) }
+        }
+    }
+
+    /** Taklif yoqildi yoki yopildi: qaytib ko'rsatilmaydi, keyin Sozlamalardan yoqsa bo'ladi. */
+    fun answerNotifications(enable: Boolean) {
+        _uiState.update { it.copy(askNotifications = false) }
+        viewModelScope.launch {
+            preferences.setNotificationsAsked()
+            if (enable) preferences.setNotificationsEnabled(true)
         }
     }
 

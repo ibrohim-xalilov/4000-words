@@ -55,6 +55,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
@@ -80,6 +81,7 @@ import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.core.designsystem.theme.AppTheme
 import uz.alien.dictup.core.model.News
 import uz.alien.dictup.core.model.NewsPoll
+import uz.alien.dictup.core.notifications.rememberNotificationRequest
 import kotlin.math.roundToInt
 
 /** Pufakcha: pastki chap burchagi kichikroq (Telegram kanaldagidek). */
@@ -102,8 +104,14 @@ fun NewsScreen(onBack: () -> Unit, viewModel: NewsViewModel = hiltViewModel()) {
         }
     }
 
+    val requestNotifications = rememberNotificationRequest(openSettings = false) { }
+
     NewsContent(
         state = state,
+        onAnswerNotifications = { enable ->
+            viewModel.answerNotifications(enable)
+            if (enable) requestNotifications()
+        },
         onBack = onBack,
         onPollShown = viewModel::onPollShown,
         onVote = viewModel::vote,
@@ -114,6 +122,7 @@ fun NewsScreen(onBack: () -> Unit, viewModel: NewsViewModel = hiltViewModel()) {
 @Composable
 private fun NewsContent(
     state: NewsUiState,
+    onAnswerNotifications: (Boolean) -> Unit,
     onBack: () -> Unit,
     onPollShown: (News) -> Unit,
     onVote: (News, Int) -> Unit,
@@ -130,6 +139,7 @@ private fun NewsContent(
             navigation = AppBarNavigation.Back,
             onNavigationClick = onBack,
         )
+        if (state.askNotifications) NotificationOffer(onAnswerNotifications)
         Box(
             Modifier
                 .weight(1f)
@@ -146,6 +156,55 @@ private fun NewsContent(
                     verticalPadding = 6,
                 )
             }
+        }
+    }
+}
+
+/** Ruxsat aynan kerak joyda so'raladi: foydalanuvchi yangiliklarni o'qiyotganda, bir marta. */
+@Composable
+private fun NotificationOffer(onAnswer: (Boolean) -> Unit) {
+    val colors = AppTheme.colors
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .background(colors.background)
+            .padding(start = 16.dp, end = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            text = stringResource(R.string.news_notify_question),
+            modifier = Modifier.weight(1f).padding(vertical = 12.dp),
+            style = AppTextStyle(fontFamily = AppFonts.Golos, fontSize = 14.sp, color = colors.primaryText),
+        )
+        Box(
+            Modifier
+                .height(48.dp)
+                .clip(AppShapes.Corner10)
+                .clickable(role = Role.Button) { onAnswer(true) }
+                .padding(horizontal = 12.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(
+                text = stringResource(R.string.news_notify_enable),
+                style = AppTextStyle(
+                    fontFamily = AppFonts.Golos, fontSize = 15.sp,
+                    fontWeight = FontWeight.Bold, color = colors.textHighlight,
+                ),
+            )
+        }
+        Box(
+            Modifier
+                .size(48.dp)
+                .clip(CircleShape)
+                .clickable(role = Role.Button) { onAnswer(false) },
+            contentAlignment = Alignment.Center,
+        ) {
+            Image(
+                painter = painterResource(R.drawable.v_close),
+                contentDescription = stringResource(R.string.news_notify_close),
+                modifier = Modifier.size(18.dp),
+                colorFilter = ColorFilter.tint(colors.textNoBackground),
+            )
         }
     }
 }

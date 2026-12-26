@@ -101,6 +101,10 @@
     <string name="news_poll_votes">%1$d ta ovoz</string>
     <string name="news_vote_failed">Ovoz yuborilmadi. Internetni tekshiring</string>
 
+    <string name="news_notify_question">Yangiliklardan xabardor bo\'lish uchun bildirishnomani yoqing</string>
+    <string name="news_notify_enable">Yoqish</string>
+    <string name="news_notify_close">Yopish</string>
+
     <!-- Sozlamalar -->
     <string name="settings_title">Sozlamalar</string>
     <string name="settings_voice">O\'qish ovozi</string>
@@ -111,6 +115,10 @@
     <string name="settings_sfx_summary">Testdagi to\'g\'ri va xato javob ovozlari</string>
     <string name="settings_music">Fon musiqasi</string>
     <string name="settings_music_summary">Test davomida yengil musiqa</string>
+
+    <string name="settings_notifications">Bildirishnomalar</string>
+    <string name="settings_news">Yangiliklar</string>
+    <string name="settings_news_summary">Yangi xabar chiqqanda bildirishnoma keladi</string>
 
     <!-- Biz haqimizda -->
     <string name="about_title">Biz haqimizda</string>

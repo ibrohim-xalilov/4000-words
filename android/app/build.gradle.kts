@@ -27,6 +27,9 @@ android {
 
         buildConfigField("String", "R2_BASE_URL", "\"https://pub-6e47b1773dc442dc969c5d51b2cfe125.r2.dev/\"")
 
+        // Yangiliklar bildirishnomasi mavzusi: foydalanuvchilarga (`news`) faqat release obuna bo'ladi
+        buildConfigField("String", "NEWS_TOPIC", "\"news_test\"")
+
         // Debug va staging: Google'ning test reklamalari. O'z reklamamizni ko'rish yoki bosish AdMob
         // hisobini xavfga qo'yadi, staging paketi esa AdMob'da ro'yxatdan o'tmagan.
         buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
@@ -43,6 +46,7 @@ android {
             optimization {
                 enable = true
             }
+            buildConfigField("String", "NEWS_TOPIC", "\"news\"")
             buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-7031957988362944/5271395557\"")
             buildConfigField("String", "AD_REWARDED_ID", "\"ca-app-pub-7031957988362944/4534925817\"")
         }
@@ -51,6 +55,7 @@ android {
         create("staging") {
             initWith(getByName("release"))
             applicationIdSuffix = ".staging"
+            buildConfigField("String", "NEWS_TOPIC", "\"news_test\"")
             buildConfigField("String", "AD_INTERSTITIAL_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
             buildConfigField("String", "AD_REWARDED_ID", "\"ca-app-pub-3940256099942544/5224354917\"")
             versionNameSuffix = "-staging"

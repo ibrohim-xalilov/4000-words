@@ -14,10 +14,12 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import uz.alien.dictup.core.data.news.NewsRepository
 import uz.alien.dictup.core.data.sync.ContentSyncManager
 import uz.alien.dictup.core.datastore.AppPreferences
 import uz.alien.dictup.core.domain.NextLessonTarget
 import uz.alien.dictup.core.domain.ResolveNextLessonUseCase
+import uz.alien.dictup.core.notifications.NewsNotifications
 import uz.alien.dictup.navigation.DeepLink
 import javax.inject.Inject
 
@@ -31,6 +33,7 @@ sealed interface LaunchState {
 class MainViewModel @Inject constructor(
     contentSyncManager: ContentSyncManager,
     appPreferences: AppPreferences,
+    private val newsRepository: NewsRepository,
     private val resolveNextLessonUseCase: ResolveNextLessonUseCase,
 ) : ViewModel() {
 
@@ -56,6 +59,14 @@ class MainViewModel @Inject constructor(
     val deepLinks: Flow<DeepLink> = _deepLinks.receiveAsFlow()
 
     fun onIntent(intent: Intent?) {
+        if (intent?.getStringExtra(NewsNotifications.EXTRA_OPEN) == NewsNotifications.OPEN_NEWS) {
+            // "Oxirgi ilovalar"dan qaytilganda tizim eski intentni qayta beradi: Yangiliklar yana ochilmasin
+            if (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return
+            _deepLinks.trySend(DeepLink.News)
+            // Yangiliklar allaqachon ochiq bo'lsa ham yangi xabar darhol chiqsin
+            viewModelScope.launch { newsRepository.refresh(force = true) }
+            return
+        }
         if (intent?.action != Intent.ACTION_VIEW) return
         val uri = intent.data ?: return
         val link = DeepLink.parse(uri.scheme, uri.host, uri.path, uri.toString(), uri::getQueryParameter)

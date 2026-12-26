@@ -34,6 +34,26 @@ class NewsPreferences @Inject constructor(
         dataStore.edit { it[PreferenceKeys.NEWS_LAST_FULL_SYNC] = value }
     }
 
+    val notificationsEnabled: Flow<Boolean> = dataStore.data.map { it[PreferenceKeys.NEWS_NOTIFICATIONS] ?: true }
+
+    suspend fun setNotificationsEnabled(value: Boolean) {
+        dataStore.edit { it[PreferenceKeys.NEWS_NOTIFICATIONS] = value }
+    }
+
+    suspend fun syncedTopic(): String? = dataStore.data.first()[PreferenceKeys.NEWS_SYNCED_TOPIC]
+
+    suspend fun setSyncedTopic(value: String?) {
+        dataStore.edit { prefs ->
+            if (value == null) prefs.remove(PreferenceKeys.NEWS_SYNCED_TOPIC) else prefs[PreferenceKeys.NEWS_SYNCED_TOPIC] = value
+        }
+    }
+
+    suspend fun notificationsAsked(): Boolean = dataStore.data.first()[PreferenceKeys.NEWS_NOTIFICATIONS_ASKED] ?: false
+
+    suspend fun setNotificationsAsked() {
+        dataStore.edit { it[PreferenceKeys.NEWS_NOTIFICATIONS_ASKED] = true }
+    }
+
     suspend fun myVote(newsId: String): Int? =
         dataStore.data.first()[PreferenceKeys.newsVote(newsId)]?.takeIf { it >= 0 }
 

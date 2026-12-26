@@ -24,6 +24,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.LifecycleStartEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import uz.alien.dictup.R
@@ -41,6 +42,7 @@ import uz.alien.dictup.core.designsystem.theme.AppFonts
 import uz.alien.dictup.core.designsystem.theme.AppPalette
 import uz.alien.dictup.core.designsystem.theme.AppTextStyle
 import uz.alien.dictup.core.designsystem.theme.AppTheme
+import uz.alien.dictup.core.notifications.rememberNotificationRequest
 
 /** Sozlamalar (eski `SettingActivity`): o'qish tezligi, test ovoz effektlari va fon musiqasi. */
 @Composable
@@ -48,6 +50,11 @@ fun SettingsScreen(onBack: () -> Unit, viewModel: SettingsViewModel = hiltViewMo
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     // Ekrandan chiqilganda namunaviy gap o'qilishda davom etmasin
     LifecycleStartEffect(viewModel) { onStopOrDispose { viewModel.stopSpeaking() } }
+    LifecycleResumeEffect(viewModel) {
+        viewModel.checkNotificationAccess()
+        onPauseOrDispose { }
+    }
+    val requestNotifications = rememberNotificationRequest(openSettings = true, viewModel::checkNotificationAccess)
 
     SettingsContent(
         state = state,
@@ -56,6 +63,7 @@ fun SettingsScreen(onBack: () -> Unit, viewModel: SettingsViewModel = hiltViewMo
         onTrySpeech = viewModel::speakSample,
         onToggleSoundEffects = viewModel::toggleSoundEffects,
         onToggleMusic = viewModel::toggleMusic,
+        onToggleNews = { viewModel.toggleNewsNotifications(requestNotifications) },
     )
 }
 
@@ -67,6 +75,7 @@ private fun SettingsContent(
     onTrySpeech: () -> Unit,
     onToggleSoundEffects: () -> Unit,
     onToggleMusic: () -> Unit,
+    onToggleNews: () -> Unit,
 ) {
     val colors = AppTheme.colors
     Column(
@@ -132,6 +141,18 @@ private fun SettingsContent(
                     checked = state.music,
                     leading = { SettingsRowIcon(R.drawable.v_music) },
                     trailing = { SettingsSwitch(state.music) },
+                )
+            }
+
+            SettingsSectionTitle(stringResource(R.string.settings_notifications))
+            SettingsCard {
+                SettingsRow(
+                    title = stringResource(R.string.settings_news),
+                    subtitle = stringResource(R.string.settings_news_summary),
+                    onClick = onToggleNews,
+                    checked = state.newsNotifications,
+                    leading = { SettingsRowIcon(R.drawable.v_campaign) },
+                    trailing = { SettingsSwitch(state.newsNotifications) },
                 )
             }
         }
