@@ -79,7 +79,9 @@ function Uzbek() {
           ko'rsatadi. Buning uchun u reklama identifikatori, IP manzil (undan
           taxminiy joylashuv aniqlanadi), qurilma haqidagi ma'lumot va
           reklamani ko'rgan yoki bosganingizdan foydalanishi mumkin. Reklama
-          sizga moslashtirilgan bo'lishi mumkin.
+          sizga moslashtirilgan bo'lishi mumkin. Google reklama qismidagi
+          xatolar va uning ishlash tezligi haqidagi texnik ma'lumotni ham
+          oladi.
         </p>
         <p>
           Reklama identifikatorini telefon sozlamalaridagi Google bo'limidan
@@ -193,7 +195,8 @@ function English() {
           The app is free and shows ads served by Google. For this, Google may
           use your advertising ID, IP address (which gives an approximate
           location), device information and whether you saw or tapped an ad.
-          Ads may be personalised.
+          Ads may be personalised. Google also receives technical data about
+          crashes and performance of the ads component.
         </p>
         <p>
           You can reset or delete your advertising ID in the Google section of
