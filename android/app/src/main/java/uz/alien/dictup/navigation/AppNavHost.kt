@@ -10,7 +10,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -21,10 +20,8 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.toRoute
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.launch
 import uz.alien.dictup.R
 import uz.alien.dictup.core.common.ExternalActions
 import uz.alien.dictup.core.domain.NextLessonTarget
@@ -57,8 +54,6 @@ fun AppNavHost(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    val notificationPermission = rememberNotificationPermissionRequest()
 
     // Welcome bir marta ochiladi: burilish yoki jarayon tiklanganda qayta emas
     var welcomeLaunched by rememberSaveable { mutableStateOf(false) }
@@ -115,11 +110,6 @@ fun AppNavHost(
                 onFinished = {
                     if (navController.currentDestination?.hasRoute<WelcomeRoute>() == true) {
                         navController.popBackStack()
-                        // Eskisidagidek: Welcome yopilgach, o'tish tugagach ruxsat so'raladi
-                        scope.launch {
-                            delay(SCREEN_TRANSITION_MS.toLong())
-                            notificationPermission()
-                        }
                     }
                 },
             )
