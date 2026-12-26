@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="main_background">#0F1115</color>
-    <color name="primary">#29C258</color>
+    <color name="main_background">#181B20</color>
+    <color name="primary">#1E9E48</color>
     <color name="ripple">#1E5A33</color>
     <color name="brand">#FFFFFF</color>
     <color name="secondary_text">#E5E7EB</color>
