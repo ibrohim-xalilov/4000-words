@@ -47,7 +47,7 @@ export const viewport: Viewport = {
   // Brauzer paneli rangi — ilova temasiga mos.
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#2f3645" },
+    { media: "(prefers-color-scheme: dark)", color: "#181b20" },
   ],
   width: "device-width",
   initialScale: 1,

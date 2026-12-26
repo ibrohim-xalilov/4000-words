@@ -17,6 +17,8 @@
   --color-brand-dark: #029a30;
   --color-brand-light: #29c258;
   --color-brand-tint: #e1ffe8;
+  /* Belgilar rangi: tunda tugma yashilidan ochroq. */
+  --color-accent: #03c03c;
 }
 
 :root {
@@ -34,22 +36,28 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* Ilovaning tungi foni: values-night/colors.xml → main_background */
-    --app-background: #2f3645;
-    --app-surface: #3d4659;
-    --app-text: #ffffff;
-    --app-text-soft: #ccd1e4;
-    --app-border: #647599;
+    /* Ilovaning tungi ranglari: designsystem/theme/Color.kt → DarkAppColors. Pastdagi .dark bilan bir xil. */
+    --app-background: #181b20;
+    --app-surface: #21252c;
+    --app-text: #f3f4f6;
+    --app-text-soft: #9ca3af;
+    --app-border: #30353f;
+    --color-brand: #1e9e48;
+    --color-brand-dark: #188a3e;
+    --color-accent: #5ad687;
   }
 }
 
 /* Telegram o'z temasini bergan bo'lsa, shu klass ustunlik qiladi. */
 .dark {
-  --app-background: #2f3645;
-  --app-surface: #3d4659;
-  --app-text: #ffffff;
-  --app-text-soft: #ccd1e4;
-  --app-border: #647599;
+  --app-background: #181b20;
+  --app-surface: #21252c;
+  --app-text: #f3f4f6;
+  --app-text-soft: #9ca3af;
+  --app-border: #30353f;
+  --color-brand: #1e9e48;
+  --color-brand-dark: #188a3e;
+  --color-accent: #5ad687;
 }
 
 html {

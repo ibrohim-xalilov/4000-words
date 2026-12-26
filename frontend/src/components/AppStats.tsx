@@ -27,7 +27,7 @@ export function AppStats({ className = "" }: { className?: string }) {
             borderLeft: i > 0 ? "1px solid var(--app-border)" : undefined,
           }}
         >
-          <Icon className="size-4 text-brand" aria-hidden />
+          <Icon className="size-4 text-accent" aria-hidden />
           <span className="text-lg font-semibold leading-none">{value}</span>
           <span className="text-xs" style={{ color: "var(--app-text-soft)" }}>
             {label}

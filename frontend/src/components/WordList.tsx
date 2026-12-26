@@ -62,7 +62,7 @@ export function WordList({ words }: { words: Word[] }) {
                 className="grid size-11 shrink-0 place-items-center rounded-full"
                 style={{ background: "var(--app-surface)" }}
               >
-                <Volume2 className="size-5 text-brand" aria-hidden />
+                <Volume2 className="size-5 text-accent" aria-hidden />
               </button>
               <div className="min-w-0 flex-1">
                 <p className="flex flex-wrap items-baseline gap-x-2">

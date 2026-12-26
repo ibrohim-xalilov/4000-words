@@ -85,7 +85,7 @@ export default function HomePage() {
                 style={{ borderColor: "var(--app-border)" }}
               >
                 Essential {book}
-                <ChevronRight className="size-4 text-brand" aria-hidden />
+                <ChevronRight className="size-4 text-accent" aria-hidden />
               </Link>
             </li>
           ))}
@@ -98,7 +98,7 @@ export default function HomePage() {
           {FEATURES.map(({ icon: Icon, title, text }) => (
             <li key={title} className="flex gap-3">
               <Icon
-                className="mt-0.5 size-5 shrink-0 text-brand"
+                className="mt-0.5 size-5 shrink-0 text-accent"
                 aria-hidden
                 strokeWidth={2}
               />

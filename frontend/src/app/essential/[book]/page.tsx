@@ -91,11 +91,11 @@ export default async function BookPage({ params }: Props) {
               {ready ? (
                 <Link
                   href={`/essential/${book}/${unit}/`}
-                  className="flex min-h-14 items-center gap-3 py-3 transition hover:text-brand"
+                  className="flex min-h-14 items-center gap-3 py-3 transition hover:text-accent"
                 >
                   {text}
                   <ChevronRight
-                    className="size-5 shrink-0 text-brand"
+                    className="size-5 shrink-0 text-accent"
                     aria-hidden
                   />
                 </Link>
