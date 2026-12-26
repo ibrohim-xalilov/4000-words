@@ -2,6 +2,7 @@ import {
   BookOpen,
   BookText,
   Brain,
+  ChevronRight,
   ClipboardCheck,
   MessageSquareQuote,
   Volume2,
@@ -12,6 +13,7 @@ import { AppRedirect } from "@/components/AppRedirect";
 import { AppStats } from "@/components/AppStats";
 import { JsonLd } from "@/components/JsonLd";
 import { APP, SITE } from "@/lib/config";
+import { BOOKS } from "@/lib/essential";
 import { FAQ } from "@/lib/faq";
 import { appSchema, faqSchema, websiteSchema } from "@/lib/schema";
 
@@ -68,6 +70,27 @@ export default function HomePage() {
       </header>
 
       <AppStats className="mt-6" />
+
+      <section className="mt-10">
+        <h2 className="text-xl font-semibold">Kitob so'zlari tarjimasi bilan</h2>
+        <p className="mt-1 text-sm" style={{ color: "var(--app-text-soft)" }}>
+          Har bir kitobda 30 ta unit, 600 ta so'z bor.
+        </p>
+        <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {BOOKS.map((book) => (
+            <li key={book}>
+              <Link
+                href={`/essential/${book}/`}
+                className="flex min-h-14 items-center justify-between rounded-xl border px-4 font-semibold transition hover:border-brand"
+                style={{ borderColor: "var(--app-border)" }}
+              >
+                Essential {book}
+                <ChevronRight className="size-4 text-brand" aria-hidden />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section className="mt-10">
         <h2 className="text-xl font-semibold">Ilova imkoniyatlari</h2>

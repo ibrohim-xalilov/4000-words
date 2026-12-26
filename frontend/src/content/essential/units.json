@@ -1,0 +1,4982 @@
+[
+  {
+    "book": 4,
+    "unit": 1,
+    "words": [
+      {
+        "en": "aroma",
+        "type": "ot",
+        "ipa": "əˈroʊmə",
+        "uz": "xushbo'y hid, ifor",
+        "example": "The aroma of fresh bread filled the kitchen.",
+        "exampleUz": "Oshxonani yangi nonning xushbo'y hidi tutib ketdi."
+      },
+      {
+        "en": "beverage",
+        "type": "ot",
+        "ipa": "ˈbevərɪdʒ",
+        "uz": "ichimlik",
+        "example": "Tea is the most popular beverage in Uzbekistan.",
+        "exampleUz": "Choy O'zbekistonda eng mashhur ichimlik."
+      },
+      {
+        "en": "cluster",
+        "type": "ot",
+        "ipa": "ˈklʌstər",
+        "uz": "g'uj, to'da, bosh",
+        "example": "A cluster of stars shone above the village.",
+        "exampleUz": "Qishloq tepasida bir to'da yulduz porlardi."
+      },
+      {
+        "en": "combine",
+        "type": "fe'l",
+        "ipa": "kəmˈbaɪn",
+        "uz": "birlashtirmoq, qo'shmoq",
+        "example": "Combine the eggs and the flour in a bowl.",
+        "exampleUz": "Idishda tuxum bilan unni qo'shing."
+      },
+      {
+        "en": "condensed",
+        "type": "sifat",
+        "ipa": "kənˈdenst",
+        "uz": "quyultirilgan",
+        "example": "She adds condensed milk to her coffee.",
+        "exampleUz": "U qahvasiga quyultirilgan sut qo'shadi."
+      },
+      {
+        "en": "contemporary",
+        "type": "sifat",
+        "ipa": "kənˈtempəreri",
+        "uz": "zamonaviy, hozirgi",
+        "example": "This museum shows contemporary art.",
+        "exampleUz": "Bu muzeyda zamonaviy san'at namoyish etiladi."
+      },
+      {
+        "en": "cultivate",
+        "type": "fe'l",
+        "ipa": "ˈkʌltɪveɪt",
+        "uz": "yetishtirmoq, parvarishlamoq",
+        "example": "Farmers in this valley cultivate cotton.",
+        "exampleUz": "Bu vodiyda dehqonlar paxta yetishtiradi."
+      },
+      {
+        "en": "divine",
+        "type": "sifat",
+        "ipa": "dɪˈvaɪn",
+        "uz": "ilohiy",
+        "example": "The ancient Greeks prayed for divine help.",
+        "exampleUz": "Qadimgi yunonlar ilohiy yordam so'rab ibodat qilgan."
+      },
+      {
+        "en": "humid",
+        "type": "sifat",
+        "ipa": "ˈhjuːmɪd",
+        "uz": "nam, rutubatli",
+        "example": "Summers near the sea are hot and humid.",
+        "exampleUz": "Dengiz bo'yida yoz issiq va rutubatli bo'ladi."
+      },
+      {
+        "en": "odor",
+        "type": "ot",
+        "ipa": "ˈoʊdər",
+        "uz": "hid, badbo'y hid",
+        "example": "There is a strange odor in the fridge.",
+        "exampleUz": "Muzlatkichdan g'alati hid kelyapti."
+      },
+      {
+        "en": "palate",
+        "type": "ot",
+        "ipa": "ˈpælət",
+        "uz": "tanglay",
+        "example": "The hot soup burned my palate.",
+        "exampleUz": "Issiq sho'rva tanglayimni kuydirdi."
+      },
+      {
+        "en": "paradise",
+        "type": "ot",
+        "ipa": "ˈpærədaɪs",
+        "uz": "jannat",
+        "example": "This quiet beach is a paradise for tourists.",
+        "exampleUz": "Bu sokin sohil sayyohlar uchun jannat."
+      },
+      {
+        "en": "plantation",
+        "type": "ot",
+        "ipa": "plænˈteɪʃən",
+        "uz": "plantatsiya",
+        "example": "They work on a tea plantation.",
+        "exampleUz": "Ular choy plantatsiyasida ishlaydi."
+      },
+      {
+        "en": "rapid",
+        "type": "sifat",
+        "ipa": "ˈræpɪd",
+        "uz": "tez, jadal",
+        "example": "The doctor noticed her rapid breathing.",
+        "exampleUz": "Shifokor uning tez nafas olayotganini payqadi."
+      },
+      {
+        "en": "rate",
+        "type": "ot",
+        "ipa": "reɪt",
+        "uz": "sur'at, tezlik",
+        "example": "Prices are rising at a fast rate.",
+        "exampleUz": "Narxlar tez sur'atda oshyapti."
+      },
+      {
+        "en": "soothing",
+        "type": "sifat",
+        "ipa": "ˈsuːðɪŋ",
+        "uz": "tinchlantiruvchi, orom beruvchi",
+        "example": "Her soothing voice calmed the child.",
+        "exampleUz": "Uning orom beruvchi ovozi bolani tinchlantirdi."
+      },
+      {
+        "en": "subtle",
+        "type": "sifat",
+        "ipa": "ˈsʌtəl",
+        "uz": "nozik, sezilar-sezilmas",
+        "example": "There is a subtle difference between these two colors.",
+        "exampleUz": "Bu ikki rang orasida sezilar-sezilmas farq bor."
+      },
+      {
+        "en": "texture",
+        "type": "ot",
+        "ipa": "ˈtekstʃər",
+        "uz": "tekstura, sirt tuzilishi",
+        "example": "Silk has a smooth texture.",
+        "exampleUz": "Ipakning sirti silliq bo'ladi."
+      },
+      {
+        "en": "toxic",
+        "type": "sifat",
+        "ipa": "ˈtɑːksɪk",
+        "uz": "zaharli",
+        "example": "Some mushrooms are toxic.",
+        "exampleUz": "Ba'zi qo'ziqorinlar zaharli bo'ladi."
+      },
+      {
+        "en": "vary",
+        "type": "fe'l",
+        "ipa": "ˈveri",
+        "uz": "farq qilmoq, o'zgarib turmoq",
+        "example": "Prices vary from shop to shop.",
+        "exampleUz": "Narxlar har do'konda har xil bo'ladi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 2,
+    "words": [
+      {
+        "en": "accident",
+        "type": "ot",
+        "ipa": "ˈæksədənt",
+        "uz": "baxtsiz hodisa, avariya",
+        "example": "There was an accident on the main road this morning.",
+        "exampleUz": "Bugun ertalab katta yo'lda avariya bo'ldi."
+      },
+      {
+        "en": "admiral",
+        "type": "ot",
+        "ipa": "ˈædmərəl",
+        "uz": "admiral",
+        "example": "The admiral gave orders to all the ships.",
+        "exampleUz": "Admiral hamma kemalarga buyruq berdi."
+      },
+      {
+        "en": "arc",
+        "type": "ot",
+        "ipa": "ɑːrk",
+        "uz": "yoy, kamon shakli",
+        "example": "The ball flew in a high arc over the wall.",
+        "exampleUz": "To'p baland yoy chizib devordan oshib tushdi."
+      },
+      {
+        "en": "character",
+        "type": "ot",
+        "ipa": "ˈkerɪktər",
+        "uz": "fe'l-atvor, xarakter",
+        "example": "My grandfather has a calm and kind character.",
+        "exampleUz": "Bobomning fe'l-atvori vazmin va mehribon."
+      },
+      {
+        "en": "conscience",
+        "type": "ot",
+        "ipa": "ˈkɑːnʃəns",
+        "uz": "vijdon",
+        "example": "Give back the money, and your conscience will be clear.",
+        "exampleUz": "Pulni qaytar, shunda vijdoning toza bo'ladi."
+      },
+      {
+        "en": "fiery",
+        "type": "sifat",
+        "ipa": "ˈfaɪəri",
+        "uz": "olovli, lovullab yonayotgan",
+        "example": "We watched the fiery sky as the sun went down.",
+        "exampleUz": "Quyosh botayotganda olovli osmonni tomosha qildik."
+      },
+      {
+        "en": "flesh",
+        "type": "ot",
+        "ipa": "fleʃ",
+        "uz": "tana, et",
+        "example": "The knife cut through the skin and into the flesh.",
+        "exampleUz": "Pichoq terini kesib, etgacha yetdi."
+      },
+      {
+        "en": "grapefruit",
+        "type": "ot",
+        "ipa": "ˈgreɪpfruːt",
+        "uz": "greypfrut",
+        "example": "I drink a glass of grapefruit juice in the morning.",
+        "exampleUz": "Ertalab bir stakan greypfrut sharbati ichaman."
+      },
+      {
+        "en": "hay",
+        "type": "ot",
+        "ipa": "heɪ",
+        "uz": "pichan",
+        "example": "The cows eat dry hay in winter.",
+        "exampleUz": "Sigirlar qishda quruq pichan yeydi."
+      },
+      {
+        "en": "horrified",
+        "type": "sifat",
+        "ipa": "ˈhɔːrəfaɪd",
+        "uz": "dahshatga tushgan",
+        "example": "She was horrified when she saw the broken car.",
+        "exampleUz": "Pachoqlangan mashinani ko'rib, u dahshatga tushdi."
+      },
+      {
+        "en": "kerosene",
+        "type": "ot",
+        "ipa": "ˈkerəsiːn",
+        "uz": "kerosin",
+        "example": "Before electricity, people used kerosene in their lamps.",
+        "exampleUz": "Elektr bo'lmagan paytda odamlar chiroqqa kerosin quyishgan."
+      },
+      {
+        "en": "loop",
+        "type": "ot",
+        "ipa": "luːp",
+        "uz": "halqa, sirtmoq",
+        "example": "Pass the end of the string through the loop.",
+        "exampleUz": "Ipning uchini halqadan o'tkazing."
+      },
+      {
+        "en": "paddle",
+        "type": "ot",
+        "ipa": "ˈpædəl",
+        "uz": "eshkak",
+        "example": "He lost his paddle, and the boat stopped moving.",
+        "exampleUz": "U eshkagini yo'qotib qo'ydi va qayiq to'xtab qoldi."
+      },
+      {
+        "en": "raft",
+        "type": "ot",
+        "ipa": "ræft",
+        "uz": "sol",
+        "example": "The boys built a raft from old wood.",
+        "exampleUz": "Bolalar eski yog'ochlardan sol yasashdi."
+      },
+      {
+        "en": "sour",
+        "type": "sifat",
+        "ipa": "ˈsaʊər",
+        "uz": "nordon, achchiq",
+        "example": "The green apples were too sour to eat.",
+        "exampleUz": "Yashil olmalar yeb bo'lmaydigan darajada nordon edi."
+      },
+      {
+        "en": "stake",
+        "type": "ot",
+        "ipa": "steɪk",
+        "uz": "qoziq",
+        "example": "Tie the young tree to a wooden stake.",
+        "exampleUz": "Yosh daraxtni yog'och qoziqqa bog'lang."
+      },
+      {
+        "en": "steward",
+        "type": "ot",
+        "ipa": "ˈstuːərd",
+        "uz": "styuard, xizmatchi",
+        "example": "The steward brought us tea during the flight.",
+        "exampleUz": "Parvoz paytida styuard bizga choy olib keldi."
+      },
+      {
+        "en": "string",
+        "type": "ot",
+        "ipa": "strɪŋ",
+        "uz": "ip, kanop",
+        "example": "He tied the box with a piece of string.",
+        "exampleUz": "U qutini bir parcha ip bilan bog'ladi."
+      },
+      {
+        "en": "thorn",
+        "type": "ot",
+        "ipa": "θɔːrn",
+        "uz": "tikan",
+        "example": "A thorn from the rose went into my finger.",
+        "exampleUz": "Atirgulning tikani barmog'imga kirib ketdi."
+      },
+      {
+        "en": "wreck",
+        "type": "fe'l",
+        "ipa": "rek",
+        "uz": "vayron qilmoq, buzib tashlamoq",
+        "example": "The storm wrecked three houses near the river.",
+        "exampleUz": "Bo'ron daryo bo'yidagi uchta uyni vayron qildi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 3,
+    "words": [
+      {
+        "en": "admonish",
+        "type": "fe'l",
+        "ipa": "ædˈmɑːnɪʃ",
+        "uz": "tanbeh bermoq, ogohlantirmoq",
+        "example": "The teacher admonished him for coming late again.",
+        "exampleUz": "Yana kech qolgani uchun o'qituvchi unga tanbeh berdi."
+      },
+      {
+        "en": "audible",
+        "type": "sifat",
+        "ipa": "ˈɑːdəbəl",
+        "uz": "eshitiladigan",
+        "example": "Her voice was barely audible on the phone.",
+        "exampleUz": "Telefonda uning ovozi zo'rg'a eshitilardi."
+      },
+      {
+        "en": "awesome",
+        "type": "sifat",
+        "ipa": "ˈɑːsəm",
+        "uz": "ajoyib, hayratlanarli",
+        "example": "The view from the top of the mountain was awesome.",
+        "exampleUz": "Tog' cho'qqisidan manzara ajoyib edi."
+      },
+      {
+        "en": "beware",
+        "type": "fe'l",
+        "ipa": "bɪˈwer",
+        "uz": "ehtiyot bo'lmoq",
+        "example": "Beware of the dog when you open the gate.",
+        "exampleUz": "Darvozani ochganda itdan ehtiyot bo'ling."
+      },
+      {
+        "en": "brag",
+        "type": "fe'l",
+        "ipa": "bræg",
+        "uz": "maqtanmoq",
+        "example": "He always brags about his new phone.",
+        "exampleUz": "U doim yangi telefoni bilan maqtanadi."
+      },
+      {
+        "en": "conscious",
+        "type": "sifat",
+        "ipa": "ˈkɑːnʃəs",
+        "uz": "anglagan, sezib turgan",
+        "example": "I was conscious that everyone was looking at me.",
+        "exampleUz": "Hamma menga qarab turganini sezib turardim."
+      },
+      {
+        "en": "disagree",
+        "type": "fe'l",
+        "ipa": "dɪsəˈgriː",
+        "uz": "rozi bo'lmaslik, kelishmaslik",
+        "example": "My brother and I often disagree about football.",
+        "exampleUz": "Akam bilan futbol haqida ko'p kelisholmaymiz."
+      },
+      {
+        "en": "echo",
+        "type": "fe'l",
+        "ipa": "ˈekoʊ",
+        "uz": "aks sado bermoq",
+        "example": "Our voices echoed in the empty hall.",
+        "exampleUz": "Bo'sh zalda ovozimiz aks sado berdi."
+      },
+      {
+        "en": "eventual",
+        "type": "sifat",
+        "ipa": "əˈventʃuːəl",
+        "uz": "oxir-oqibatdagi, pirovard",
+        "example": "Hard work led to her eventual success.",
+        "exampleUz": "Tinimsiz mehnat uni oxir-oqibat muvaffaqiyatga olib keldi."
+      },
+      {
+        "en": "hint",
+        "type": "ot",
+        "ipa": "hɪnt",
+        "uz": "ishora, maslahat",
+        "example": "Give me a hint, but don't tell me the answer.",
+        "exampleUz": "Menga bir ishora ber, lekin javobini aytma."
+      },
+      {
+        "en": "idiot",
+        "type": "ot",
+        "ipa": "ˈɪdiət",
+        "uz": "ahmoq, tentak",
+        "example": "I felt like an idiot when I forgot her name.",
+        "exampleUz": "Uning ismini unutib qo'yganimda o'zimni ahmoqdek his qildim."
+      },
+      {
+        "en": "immense",
+        "type": "sifat",
+        "ipa": "ɪˈmens",
+        "uz": "ulkan, beqiyos",
+        "example": "The desert is immense, and it is easy to get lost.",
+        "exampleUz": "Cho'l beqiyos katta, unda adashib qolish oson."
+      },
+      {
+        "en": "indirect",
+        "type": "sifat",
+        "ipa": "ɪndəˈrekt",
+        "uz": "bilvosita, aylanma",
+        "example": "We took an indirect road to see the old village.",
+        "exampleUz": "Eski qishloqni ko'rish uchun aylanma yo'ldan yurdik."
+      },
+      {
+        "en": "option",
+        "type": "ot",
+        "ipa": "ˈɑːpʃən",
+        "uz": "tanlov, variant",
+        "example": "You have two options: go by train or by bus.",
+        "exampleUz": "Sizda ikkita variant bor: poyezdda yoki avtobusda borish."
+      },
+      {
+        "en": "pastime",
+        "type": "ot",
+        "ipa": "ˈpæstaɪm",
+        "uz": "ermak, sevimli mashg'ulot",
+        "example": "Playing chess is my father's favorite pastime.",
+        "exampleUz": "Shaxmat o'ynash dadamning sevimli mashg'uloti."
+      },
+      {
+        "en": "perfect",
+        "type": "sifat",
+        "ipa": "ˈpɜːrfɪkt",
+        "uz": "mukammal, benuqson",
+        "example": "The weather was perfect for a picnic.",
+        "exampleUz": "Ob-havo sayr uchun ayni muddao edi."
+      },
+      {
+        "en": "pinpoint",
+        "type": "fe'l",
+        "ipa": "ˈpɪnpɔɪnt",
+        "uz": "aniq belgilamoq, aniqlamoq",
+        "example": "The doctor could not pinpoint the cause of the pain.",
+        "exampleUz": "Shifokor og'riqning sababini aniq belgilay olmadi."
+      },
+      {
+        "en": "switch",
+        "type": "fe'l",
+        "ipa": "swɪtʃ",
+        "uz": "almashtirmoq, o'tkazmoq",
+        "example": "Can we switch seats? I want to sit by the window.",
+        "exampleUz": "Joyimizni almashtirsak bo'ladimi? Deraza yonida o'tirmoqchiman."
+      },
+      {
+        "en": "thorough",
+        "type": "sifat",
+        "ipa": "ˈθɜːroʊ",
+        "uz": "puxta, sinchkov",
+        "example": "The police made a thorough search of the house.",
+        "exampleUz": "Politsiya uyni sinchiklab tintuv qildi."
+      },
+      {
+        "en": "torment",
+        "type": "fe'l",
+        "ipa": "ˈtɔːrment",
+        "uz": "qiynamoq, azob bermoq",
+        "example": "Mosquitoes tormented us all night.",
+        "exampleUz": "Chivinlar tuni bilan bizni qiynab chiqdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 4,
+    "words": [
+      {
+        "en": "beak",
+        "type": "ot",
+        "ipa": "biːk",
+        "uz": "tumshuq",
+        "example": "The bird held a small fish in its beak.",
+        "exampleUz": "Qush tumshug'ida kichkina baliqni ushlab turardi."
+      },
+      {
+        "en": "damp",
+        "type": "sifat",
+        "ipa": "dæmp",
+        "uz": "nam, zax",
+        "example": "My clothes were still damp after the rain.",
+        "exampleUz": "Yomg'irdan keyin kiyimim hali ham nam edi."
+      },
+      {
+        "en": "disapprove",
+        "type": "fe'l",
+        "ipa": "dɪsəˈpruːv",
+        "uz": "ma'qullamaslik, qarshi bo'lmoq",
+        "example": "My parents disapprove of late parties.",
+        "exampleUz": "Ota-onam kechgacha davom etadigan bazmlarni ma'qullashmaydi."
+      },
+      {
+        "en": "except",
+        "type": "ko'makchi",
+        "ipa": "ɪkˈsept",
+        "uz": "-dan tashqari, bundan mustasno",
+        "example": "The shop is open every day except Sunday.",
+        "exampleUz": "Do'kon yakshanbadan tashqari har kuni ochiq."
+      },
+      {
+        "en": "flight",
+        "type": "ot",
+        "ipa": "flaɪt",
+        "uz": "parvoz, uchish",
+        "example": "The flight from Tashkent to Istanbul takes five hours.",
+        "exampleUz": "Toshkentdan Istanbulga parvoz besh soat davom etadi."
+      },
+      {
+        "en": "fond",
+        "type": "sifat",
+        "ipa": "fɑːnd",
+        "uz": "yaxshi ko'radigan, ishqiboz",
+        "example": "My sister is very fond of cats.",
+        "exampleUz": "Singlim mushuklarni juda yaxshi ko'radi."
+      },
+      {
+        "en": "immoral",
+        "type": "sifat",
+        "ipa": "ɪˈmɔːrəl",
+        "uz": "axloqsiz, nomaqbul",
+        "example": "Lying to a friend for money is immoral.",
+        "exampleUz": "Pul uchun do'stga yolg'on gapirish axloqsizlik."
+      },
+      {
+        "en": "ivy",
+        "type": "ot",
+        "ipa": "ˈaɪvi",
+        "uz": "pechak",
+        "example": "Green ivy covered the walls of the old house.",
+        "exampleUz": "Eski uyning devorlarini yashil pechak qoplagan edi."
+      },
+      {
+        "en": "moan",
+        "type": "fe'l",
+        "ipa": "moʊn",
+        "uz": "ingramoq, nola qilmoq",
+        "example": "He moaned with pain when the nurse touched his leg.",
+        "exampleUz": "Hamshira oyog'iga tekkanda u og'riqdan ingradi."
+      },
+      {
+        "en": "oblivious",
+        "type": "sifat",
+        "ipa": "əˈblɪviəs",
+        "uz": "bexabar, e'tiborsiz",
+        "example": "He was reading, oblivious to the noise around him.",
+        "exampleUz": "U atrofidagi shovqindan bexabar kitob o'qirdi."
+      },
+      {
+        "en": "perish",
+        "type": "fe'l",
+        "ipa": "ˈperɪʃ",
+        "uz": "halok bo'lmoq, nobud bo'lmoq",
+        "example": "Many animals perished in the forest fire.",
+        "exampleUz": "O'rmondagi yong'inda ko'p hayvonlar nobud bo'ldi."
+      },
+      {
+        "en": "pit",
+        "type": "ot",
+        "ipa": "pɪt",
+        "uz": "chuqur, o'ra",
+        "example": "They dug a deep pit behind the garden.",
+        "exampleUz": "Ular bog' orqasida chuqur o'ra qazishdi."
+      },
+      {
+        "en": "rim",
+        "type": "ot",
+        "ipa": "rɪm",
+        "uz": "cheti, labi (idishning)",
+        "example": "There is a crack on the rim of my cup.",
+        "exampleUz": "Piyolamning labida darz bor."
+      },
+      {
+        "en": "roost",
+        "type": "ot",
+        "ipa": "ruːst",
+        "uz": "qo'nadigan joy, qush uyasi",
+        "example": "The birds return to their roost at sunset.",
+        "exampleUz": "Qushlar quyosh botganda qo'nadigan joyiga qaytadi."
+      },
+      {
+        "en": "slippery",
+        "type": "sifat",
+        "ipa": "ˈslɪpəri",
+        "uz": "sirpanchiq, toyg'oq",
+        "example": "Be careful, the wet floor is slippery.",
+        "exampleUz": "Ehtiyot bo'ling, ho'l pol sirpanchiq."
+      },
+      {
+        "en": "soar",
+        "type": "fe'l",
+        "ipa": "sɔːr",
+        "uz": "baland parvoz qilmoq, samoga ko'tarilmoq",
+        "example": "An eagle soared high above the mountains.",
+        "exampleUz": "Burgut tog'lar ustida baland parvoz qilardi."
+      },
+      {
+        "en": "trivial",
+        "type": "sifat",
+        "ipa": "ˈtrɪviəl",
+        "uz": "arzimas, ahamiyatsiz",
+        "example": "Don't argue about such trivial things.",
+        "exampleUz": "Bunday arzimas narsalar ustida tortishmang."
+      },
+      {
+        "en": "typical",
+        "type": "sifat",
+        "ipa": "ˈtɪpəkəl",
+        "uz": "odatiy, xos",
+        "example": "Plov is a typical dish at Uzbek weddings.",
+        "exampleUz": "Osh o'zbek to'ylariga xos taom."
+      },
+      {
+        "en": "utterly",
+        "type": "ravish",
+        "ipa": "ˈʌtərli",
+        "uz": "mutlaqo, butunlay",
+        "example": "I was utterly tired after the long walk.",
+        "exampleUz": "Uzoq yurishdan keyin butunlay charchagan edim."
+      },
+      {
+        "en": "weep",
+        "type": "fe'l",
+        "ipa": "wiːp",
+        "uz": "yig'lamoq, ko'z yosh to'kmoq",
+        "example": "She wept when her son came home from the army.",
+        "exampleUz": "O'g'li armiyadan qaytganda u yig'lab yubordi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 5,
+    "words": [
+      {
+        "en": "awhile",
+        "type": "ravish",
+        "ipa": "əˈwaɪl",
+        "uz": "biroz vaqt, bir oz",
+        "example": "Sit here and rest awhile.",
+        "exampleUz": "Shu yerda o'tirib, biroz dam oling."
+      },
+      {
+        "en": "cyberspace",
+        "type": "ot",
+        "ipa": "ˈsaɪbərspeɪs",
+        "uz": "kibermakon",
+        "example": "Children should learn how to stay safe in cyberspace.",
+        "exampleUz": "Bolalar kibermakonda xavfsiz bo'lishni o'rganishi kerak."
+      },
+      {
+        "en": "edit",
+        "type": "fe'l",
+        "ipa": "ˈedət",
+        "uz": "tahrir qilmoq",
+        "example": "I need to edit this text before I send it.",
+        "exampleUz": "Bu matnni yuborishdan oldin tahrir qilishim kerak."
+      },
+      {
+        "en": "essay",
+        "type": "ot",
+        "ipa": "ˈeseɪ",
+        "uz": "insho, esse",
+        "example": "She wrote an essay about her favorite book.",
+        "exampleUz": "U sevimli kitobi haqida insho yozdi."
+      },
+      {
+        "en": "evaluate",
+        "type": "fe'l",
+        "ipa": "ɪˈvæljuːeɪt",
+        "uz": "baholamoq",
+        "example": "The teacher will evaluate our work on Friday.",
+        "exampleUz": "O'qituvchi ishimizni juma kuni baholaydi."
+      },
+      {
+        "en": "faint",
+        "type": "fe'l",
+        "ipa": "feɪnt",
+        "uz": "hushidan ketmoq",
+        "example": "He fainted because the room was too hot.",
+        "exampleUz": "Xona juda issiqligidan u hushidan ketdi."
+      },
+      {
+        "en": "global",
+        "type": "sifat",
+        "ipa": "ˈgloʊbəl",
+        "uz": "global, jahonshumul",
+        "example": "English has become a global language.",
+        "exampleUz": "Ingliz tili jahonshumul tilga aylandi."
+      },
+      {
+        "en": "gymnasium",
+        "type": "ot",
+        "ipa": "dʒɪmˈneɪziəm",
+        "uz": "sport zali",
+        "example": "We play basketball in the school gymnasium.",
+        "exampleUz": "Biz maktabning sport zalida basketbol o'ynaymiz."
+      },
+      {
+        "en": "highlight",
+        "type": "fe'l",
+        "ipa": "ˈhaɪlaɪt",
+        "uz": "ajratib ko'rsatmoq, bo'yab belgilamoq",
+        "example": "Highlight the new words with a yellow pen.",
+        "exampleUz": "Yangi so'zlarni sariq ruchka bilan ajratib belgilang."
+      },
+      {
+        "en": "ignorant",
+        "type": "sifat",
+        "ipa": "ˈɪgnərənt",
+        "uz": "bexabar, bilimsiz",
+        "example": "I am completely ignorant about car engines.",
+        "exampleUz": "Mashina motorlari haqida umuman bexabarman."
+      },
+      {
+        "en": "index",
+        "type": "ot",
+        "ipa": "ˈɪndeks",
+        "uz": "ko'rsatkich (kitobda)",
+        "example": "Look for the word in the index at the back of the book.",
+        "exampleUz": "So'zni kitob oxiridagi ko'rsatkichdan qidiring."
+      },
+      {
+        "en": "lecture",
+        "type": "ot",
+        "ipa": "ˈlektʃər",
+        "uz": "ma'ruza",
+        "example": "The lecture on history lasted two hours.",
+        "exampleUz": "Tarix bo'yicha ma'ruza ikki soat davom etdi."
+      },
+      {
+        "en": "moral",
+        "type": "ot",
+        "ipa": "ˈmɔːrəl",
+        "uz": "ibrat, saboq",
+        "example": "The moral of the tale is that greed is bad.",
+        "exampleUz": "Ertakning sabog'i shuki, ochko'zlik yomon."
+      },
+      {
+        "en": "operate",
+        "type": "fe'l",
+        "ipa": "ˈɑːpəreɪt",
+        "uz": "ishlamoq, faoliyat yuritmoq",
+        "example": "This machine operates day and night.",
+        "exampleUz": "Bu mashina kechayu kunduz ishlaydi."
+      },
+      {
+        "en": "private",
+        "type": "sifat",
+        "ipa": "ˈpraɪvət",
+        "uz": "shaxsiy, xususiy",
+        "example": "Please don't read my private letters.",
+        "exampleUz": "Iltimos, shaxsiy xatlarimni o'qimang."
+      },
+      {
+        "en": "recent",
+        "type": "sifat",
+        "ipa": "ˈriːsənt",
+        "uz": "yaqinda bo'lgan, so'nggi",
+        "example": "Her recent book is even better than the first.",
+        "exampleUz": "Uning so'nggi kitobi birinchisidan ham yaxshi."
+      },
+      {
+        "en": "resolution",
+        "type": "ot",
+        "ipa": "rezəˈluːʃən",
+        "uz": "qaror, ahd",
+        "example": "My New Year's resolution is to learn ten words a day.",
+        "exampleUz": "Yangi yildagi ahdim kuniga o'nta so'z yodlash."
+      },
+      {
+        "en": "semester",
+        "type": "ot",
+        "ipa": "səˈmestər",
+        "uz": "semestr",
+        "example": "We have six exams this semester.",
+        "exampleUz": "Bu semestrda oltita imtihonimiz bor."
+      },
+      {
+        "en": "typewritten",
+        "type": "sifat",
+        "ipa": "ˈtaɪprɪtən",
+        "uz": "bosma, mashinkada yozilgan",
+        "example": "He found an old typewritten letter in the box.",
+        "exampleUz": "U qutidan mashinkada yozilgan eski xatni topdi."
+      },
+      {
+        "en": "weird",
+        "type": "sifat",
+        "ipa": "wɪrd",
+        "uz": "g'alati, antiqa",
+        "example": "I heard a weird sound in the kitchen.",
+        "exampleUz": "Oshxonadan g'alati tovush eshitdim."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 6,
+    "words": [
+      {
+        "en": "absolute",
+        "type": "sifat",
+        "ipa": "ˈæbsəluːt",
+        "uz": "mutlaq, to'liq",
+        "example": "The teacher asked for absolute silence.",
+        "exampleUz": "O'qituvchi mutlaq jimlikni so'radi."
+      },
+      {
+        "en": "alas",
+        "type": "undov",
+        "ipa": "əˈlæs",
+        "uz": "afsus, attang",
+        "example": "Alas, the last bus had already left.",
+        "exampleUz": "Attang, oxirgi avtobus allaqachon ketib bo'lgan edi."
+      },
+      {
+        "en": "attentive",
+        "type": "sifat",
+        "ipa": "əˈtentɪv",
+        "uz": "diqqatli, e'tiborli",
+        "example": "An attentive student notices every mistake.",
+        "exampleUz": "Diqqatli o'quvchi har bir xatoni payqaydi."
+      },
+      {
+        "en": "cape",
+        "type": "ot",
+        "ipa": "keɪp",
+        "uz": "plash, yopinchiq",
+        "example": "The hero in the film wears a red cape.",
+        "exampleUz": "Filmdagi qahramon qizil plash kiyadi."
+      },
+      {
+        "en": "envision",
+        "type": "fe'l",
+        "ipa": "enˈvɪʒən",
+        "uz": "ko'z oldiga keltirmoq, tasavvur qilmoq",
+        "example": "I can envision a school with a big green yard.",
+        "exampleUz": "Katta yashil hovlili maktabni ko'z oldimga keltira olaman."
+      },
+      {
+        "en": "evenly",
+        "type": "ravish",
+        "ipa": "ˈiːvənli",
+        "uz": "teng, bir tekisda",
+        "example": "Spread the butter evenly on the bread.",
+        "exampleUz": "Yog'ni nonga bir tekisda surting."
+      },
+      {
+        "en": "folk",
+        "type": "ot",
+        "ipa": "foʊk",
+        "uz": "odamlar, xalq",
+        "example": "The folk in this village are very friendly.",
+        "exampleUz": "Bu qishloq odamlari juda samimiy."
+      },
+      {
+        "en": "melt",
+        "type": "fe'l",
+        "ipa": "melt",
+        "uz": "erimoq",
+        "example": "The ice cream melted in the sun.",
+        "exampleUz": "Muzqaymoq quyoshda erib ketdi."
+      },
+      {
+        "en": "patch",
+        "type": "ot",
+        "ipa": "pætʃ",
+        "uz": "parcha, bir parcha yer",
+        "example": "Grandma grows tomatoes in a small patch of land.",
+        "exampleUz": "Buvim bir parcha yerda pomidor yetishtiradi."
+      },
+      {
+        "en": "pleasure",
+        "type": "ot",
+        "ipa": "ˈpleʒər",
+        "uz": "zavq, mamnunlik",
+        "example": "Reading before bed gives me great pleasure.",
+        "exampleUz": "Uxlashdan oldin kitob o'qish menga katta zavq beradi."
+      },
+      {
+        "en": "pop",
+        "type": "ot",
+        "ipa": "pɑːp",
+        "uz": "paq etgan ovoz, gursillash",
+        "example": "The balloon burst with a loud pop.",
+        "exampleUz": "Shar qattiq \"paq\" etib yorilib ketdi."
+      },
+      {
+        "en": "pudding",
+        "type": "ot",
+        "ipa": "ˈpʊdɪŋ",
+        "uz": "puding",
+        "example": "Mom made a sweet rice pudding for dessert.",
+        "exampleUz": "Onam shirinlikka guruchli shirin puding tayyorladi."
+      },
+      {
+        "en": "rail",
+        "type": "ot",
+        "ipa": "reɪl",
+        "uz": "panjara, to'siq tayoqchasi",
+        "example": "Hold the rail when you go down the stairs.",
+        "exampleUz": "Zinadan tushayotganda panjarani ushlang."
+      },
+      {
+        "en": "recipe",
+        "type": "ot",
+        "ipa": "ˈresəpi",
+        "uz": "retsept",
+        "example": "Can you give me the recipe for this cake?",
+        "exampleUz": "Shu tortning retseptini bera olasizmi?"
+      },
+      {
+        "en": "role",
+        "type": "ot",
+        "ipa": "roʊl",
+        "uz": "rol, vazifa",
+        "example": "Parents play an important role in a child's life.",
+        "exampleUz": "Bola hayotida ota-onaning roli katta."
+      },
+      {
+        "en": "shrink",
+        "type": "fe'l",
+        "ipa": "ʃrɪŋk",
+        "uz": "kichraymoq, qisqarmoq",
+        "example": "My sweater shrank after I washed it in hot water.",
+        "exampleUz": "Issiq suvda yuvganimdan keyin sviterim kichrayib qoldi."
+      },
+      {
+        "en": "soak",
+        "type": "fe'l",
+        "ipa": "soʊk",
+        "uz": "ivitmoq, ho'llamoq",
+        "example": "Soak the beans in water overnight.",
+        "exampleUz": "Loviyani bir kecha suvga ivitib qo'ying."
+      },
+      {
+        "en": "spark",
+        "type": "ot",
+        "ipa": "spɑːrk",
+        "uz": "uchqun",
+        "example": "A single spark can start a forest fire.",
+        "exampleUz": "Birgina uchqun o'rmonni yondirib yuborishi mumkin."
+      },
+      {
+        "en": "spirit",
+        "type": "ot",
+        "ipa": "ˈspɪrət",
+        "uz": "ruh, tabiat",
+        "example": "She has a free spirit and loves to travel.",
+        "exampleUz": "Uning ruhi erkin, sayohatni yaxshi ko'radi."
+      },
+      {
+        "en": "suit",
+        "type": "ot",
+        "ipa": "suːt",
+        "uz": "kostyum",
+        "example": "He wore a black suit to the wedding.",
+        "exampleUz": "U to'yga qora kostyum kiyib bordi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 7,
+    "words": [
+      {
+        "en": "account",
+        "type": "ot",
+        "ipa": "əˈkaʊnt",
+        "uz": "hisob, bank hisobi",
+        "example": "I opened a bank account to save money.",
+        "exampleUz": "Pul yig'ish uchun bankda hisob ochdim."
+      },
+      {
+        "en": "architect",
+        "type": "ot",
+        "ipa": "ˈɑːrkətekt",
+        "uz": "me'mor, arxitektor",
+        "example": "The architect showed us the plan of the new house.",
+        "exampleUz": "Me'mor bizga yangi uyning loyihasini ko'rsatdi."
+      },
+      {
+        "en": "conceal",
+        "type": "fe'l",
+        "ipa": "kənˈsiːl",
+        "uz": "yashirmoq",
+        "example": "She tried to conceal her tears.",
+        "exampleUz": "U ko'z yoshlarini yashirishga urindi."
+      },
+      {
+        "en": "crime",
+        "type": "ot",
+        "ipa": "kraɪm",
+        "uz": "jinoyat",
+        "example": "Stealing a car is a serious crime.",
+        "exampleUz": "Mashina o'g'irlash og'ir jinoyat."
+      },
+      {
+        "en": "deed",
+        "type": "ot",
+        "ipa": "diːd",
+        "uz": "mulk hujjati, guvohnoma",
+        "example": "My uncle keeps the deed to his house in a safe.",
+        "exampleUz": "Amakim uyining hujjatini seyfda saqlaydi."
+      },
+      {
+        "en": "gratitude",
+        "type": "ot",
+        "ipa": "ˈgrætətuːd",
+        "uz": "minnatdorchilik",
+        "example": "I sent her flowers to show my gratitude.",
+        "exampleUz": "Minnatdorchiligimni bildirish uchun unga gul yubordim."
+      },
+      {
+        "en": "habitat",
+        "type": "ot",
+        "ipa": "ˈhæbətæt",
+        "uz": "yashash muhiti, makon",
+        "example": "The forest is the natural habitat of bears.",
+        "exampleUz": "O'rmon ayiqlarning tabiiy yashash muhiti."
+      },
+      {
+        "en": "intervene",
+        "type": "fe'l",
+        "ipa": "ɪntərˈviːn",
+        "uz": "aralashmoq, o'rtaga tushmoq",
+        "example": "A teacher intervened and stopped the fight.",
+        "exampleUz": "O'qituvchi o'rtaga tushib, janjalni to'xtatdi."
+      },
+      {
+        "en": "landmark",
+        "type": "ot",
+        "ipa": "ˈlændmɑːrk",
+        "uz": "mo'ljal, diqqatga sazovor joy",
+        "example": "The Registan is the most famous landmark in Samarkand.",
+        "exampleUz": "Registon Samarqandning eng mashhur diqqatga sazovor joyi."
+      },
+      {
+        "en": "legal",
+        "type": "sifat",
+        "ipa": "ˈliːgəl",
+        "uz": "qonuniy, huquqiy",
+        "example": "You need legal advice before you sign this paper.",
+        "exampleUz": "Bu qog'ozga imzo chekishdan oldin huquqiy maslahat olishingiz kerak."
+      },
+      {
+        "en": "memorable",
+        "type": "sifat",
+        "ipa": "ˈmemərəbəl",
+        "uz": "esda qolarli, unutilmas",
+        "example": "Our trip to the sea was memorable.",
+        "exampleUz": "Dengizga sayohatimiz unutilmas bo'ldi."
+      },
+      {
+        "en": "oblige",
+        "type": "fe'l",
+        "ipa": "əˈblaɪdʒ",
+        "uz": "majbur qilmoq, majburiyat yuklamoq",
+        "example": "The law obliges drivers to wear seat belts.",
+        "exampleUz": "Qonun haydovchilarni xavfsizlik kamarini taqishga majbur qiladi."
+      },
+      {
+        "en": "offense",
+        "type": "ot",
+        "ipa": "əˈfens",
+        "uz": "huquqbuzarlik, jinoyat",
+        "example": "Driving without a license is an offense.",
+        "exampleUz": "Guvohnomasiz mashina haydash huquqbuzarlik."
+      },
+      {
+        "en": "proclaim",
+        "type": "fe'l",
+        "ipa": "proʊˈkleɪm",
+        "uz": "e'lon qilmoq",
+        "example": "The king proclaimed a day of celebration.",
+        "exampleUz": "Podshoh bayram kunini e'lon qildi."
+      },
+      {
+        "en": "rally",
+        "type": "ot",
+        "ipa": "ˈræli",
+        "uz": "miting, ommaviy yig'in",
+        "example": "Thousands of people came to the rally.",
+        "exampleUz": "Mitingga minglab odam keldi."
+      },
+      {
+        "en": "resolve",
+        "type": "fe'l",
+        "ipa": "rɪˈzɑːlv",
+        "uz": "hal qilmoq",
+        "example": "They resolved the problem without shouting.",
+        "exampleUz": "Ular muammoni baqir-chaqirsiz hal qilishdi."
+      },
+      {
+        "en": "resource",
+        "type": "ot",
+        "ipa": "ˈriːsɔːrs",
+        "uz": "resurs, mablag'",
+        "example": "Water is a valuable resource in dry countries.",
+        "exampleUz": "Quruq mamlakatlarda suv qimmatli resurs."
+      },
+      {
+        "en": "sentence",
+        "type": "ot",
+        "ipa": "ˈsentəns",
+        "uz": "hukm, jazo muddati",
+        "example": "The thief received a sentence of three years.",
+        "exampleUz": "O'g'ri uch yillik jazo oldi."
+      },
+      {
+        "en": "volunteer",
+        "type": "fe'l",
+        "ipa": "vɑːlənˈtɪr",
+        "uz": "ko'ngilli bo'lmoq",
+        "example": "She volunteered to help at the hospital.",
+        "exampleUz": "U shifoxonada yordam berishga ko'ngilli bo'ldi."
+      },
+      {
+        "en": "witness",
+        "type": "ot",
+        "ipa": "ˈwɪtnəs",
+        "uz": "guvoh",
+        "example": "The only witness saw the man's face.",
+        "exampleUz": "Yagona guvoh o'sha odamning yuzini ko'rgan."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 8,
+    "words": [
+      {
+        "en": "access",
+        "type": "ot",
+        "ipa": "ˈækses",
+        "uz": "kirish huquqi, foydalanish imkoni",
+        "example": "Students have free access to the library.",
+        "exampleUz": "Talabalar kutubxonadan bepul foydalanish imkoniga ega."
+      },
+      {
+        "en": "conduct",
+        "type": "ot",
+        "ipa": "ˈkɑːndəkt",
+        "uz": "xulq, xatti-harakat",
+        "example": "The director praised the class for its good conduct.",
+        "exampleUz": "Direktor sinfni yaxshi xulqi uchun maqtadi."
+      },
+      {
+        "en": "constant",
+        "type": "sifat",
+        "ipa": "ˈkɑːnstənt",
+        "uz": "doimiy, tinimsiz",
+        "example": "The constant noise of cars kept me awake.",
+        "exampleUz": "Mashinalarning tinimsiz shovqini uxlatmadi."
+      },
+      {
+        "en": "crack",
+        "type": "ot",
+        "ipa": "kræk",
+        "uz": "yoriq, darz",
+        "example": "There is a long crack in the wall.",
+        "exampleUz": "Devorda uzun yoriq bor."
+      },
+      {
+        "en": "device",
+        "type": "ot",
+        "ipa": "dɪˈvaɪs",
+        "uz": "qurilma, moslama",
+        "example": "This small device measures your heart rate.",
+        "exampleUz": "Bu kichik qurilma yurak urishini o'lchaydi."
+      },
+      {
+        "en": "enclose",
+        "type": "fe'l",
+        "ipa": "ɪnˈkloʊz",
+        "uz": "o'rab olmoq, ichiga olmoq",
+        "example": "A high fence encloses the garden.",
+        "exampleUz": "Bog'ni baland panjara o'rab turadi."
+      },
+      {
+        "en": "grip",
+        "type": "fe'l",
+        "ipa": "grɪp",
+        "uz": "mahkam ushlamoq, changallamoq",
+        "example": "The child gripped his mother's hand.",
+        "exampleUz": "Bola onasining qo'lini mahkam ushladi."
+      },
+      {
+        "en": "halt",
+        "type": "fe'l",
+        "ipa": "hɔːlt",
+        "uz": "to'xtamoq",
+        "example": "The train halted because of heavy snow.",
+        "exampleUz": "Qalin qor tufayli poyezd to'xtadi."
+      },
+      {
+        "en": "impending",
+        "type": "sifat",
+        "ipa": "ɪmˈpendɪŋ",
+        "uz": "yaqinlashib kelayotgan, muqarrar",
+        "example": "Dark clouds were a sign of the impending storm.",
+        "exampleUz": "Qora bulutlar yaqinlashib kelayotgan bo'rondan darak berardi."
+      },
+      {
+        "en": "influence",
+        "type": "fe'l",
+        "ipa": "ˈɪnfluːəns",
+        "uz": "ta'sir qilmoq",
+        "example": "Friends can influence the way we think.",
+        "exampleUz": "Do'stlar fikrlashimizga ta'sir qilishi mumkin."
+      },
+      {
+        "en": "law",
+        "type": "ot",
+        "ipa": "lɔː",
+        "uz": "qonun",
+        "example": "Everyone must obey the law.",
+        "exampleUz": "Hamma qonunga bo'ysunishi shart."
+      },
+      {
+        "en": "mode",
+        "type": "ot",
+        "ipa": "moʊd",
+        "uz": "rejim",
+        "example": "Put your phone in silent mode during the film.",
+        "exampleUz": "Kino paytida telefoningizni ovozsiz rejimga o'tkazing."
+      },
+      {
+        "en": "perspire",
+        "type": "fe'l",
+        "ipa": "pərˈspaɪr",
+        "uz": "terlamoq",
+        "example": "We perspire more on hot summer days.",
+        "exampleUz": "Yozning issiq kunlarida ko'proq terlaymiz."
+      },
+      {
+        "en": "replace",
+        "type": "fe'l",
+        "ipa": "rɪˈpleɪs",
+        "uz": "almashtirmoq",
+        "example": "I replaced the old battery with a new one.",
+        "exampleUz": "Eski batareyani yangisiga almashtirdim."
+      },
+      {
+        "en": "snap",
+        "type": "fe'l",
+        "ipa": "snæp",
+        "uz": "sindirmoq (qars etib)",
+        "example": "He snapped the dry stick in two.",
+        "exampleUz": "U quruq tayoqni qars etkazib ikkiga sindirdi."
+      },
+      {
+        "en": "sly",
+        "type": "sifat",
+        "ipa": "slaɪ",
+        "uz": "ayyor, mug'ambir",
+        "example": "The sly fox stole a chicken at night.",
+        "exampleUz": "Ayyor tulki kechasi bitta tovuqni o'g'irlab ketdi."
+      },
+      {
+        "en": "tend",
+        "type": "fe'l",
+        "ipa": "tend",
+        "uz": "moyil bo'lmoq, odatlanmoq",
+        "example": "I tend to wake up early, even on weekends.",
+        "exampleUz": "Dam olish kunlari ham erta turishga odatlanganman."
+      },
+      {
+        "en": "valid",
+        "type": "sifat",
+        "ipa": "ˈvælɪd",
+        "uz": "asosli, haqiqiy",
+        "example": "You need a valid passport to travel.",
+        "exampleUz": "Sayohat uchun haqiqiy pasport kerak."
+      },
+      {
+        "en": "version",
+        "type": "ot",
+        "ipa": "ˈvɜːrʒən",
+        "uz": "variant, talqin",
+        "example": "I like the old version of this song more.",
+        "exampleUz": "Menga bu qo'shiqning eski varianti ko'proq yoqadi."
+      },
+      {
+        "en": "whatsoever",
+        "type": "ravish",
+        "ipa": "wʌtsoʊˈevər",
+        "uz": "hech qanday, umuman",
+        "example": "I have no idea whatsoever where he is.",
+        "exampleUz": "Uning qayerdaligini umuman bilmayman."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 9,
+    "words": [
+      {
+        "en": "alongside",
+        "type": "ravish",
+        "ipa": "əlɔːŋˈsaɪd",
+        "uz": "yonma-yon, yonida",
+        "example": "A small boat sailed alongside our ship.",
+        "exampleUz": "Kichkina qayiq kemamiz bilan yonma-yon suzib borardi."
+      },
+      {
+        "en": "appetite",
+        "type": "ot",
+        "ipa": "ˈæpətaɪt",
+        "uz": "ishtaha",
+        "example": "Fresh air gives me a good appetite.",
+        "exampleUz": "Toza havoda ishtaham ochiladi."
+      },
+      {
+        "en": "assist",
+        "type": "fe'l",
+        "ipa": "əˈsɪst",
+        "uz": "yordam bermoq",
+        "example": "A nurse assisted the doctor during the operation.",
+        "exampleUz": "Operatsiya paytida hamshira shifokorga yordam berdi."
+      },
+      {
+        "en": "breeze",
+        "type": "ot",
+        "ipa": "briːz",
+        "uz": "shabada, mayin shamol",
+        "example": "A cool breeze came from the lake.",
+        "exampleUz": "Ko'ldan salqin shabada esdi."
+      },
+      {
+        "en": "defy",
+        "type": "fe'l",
+        "ipa": "dɪˈfaɪ",
+        "uz": "bo'ysunmaslik, qarshi chiqmoq",
+        "example": "The boy defied his father and went out.",
+        "exampleUz": "Bola otasiga bo'ysunmay, ko'chaga chiqib ketdi."
+      },
+      {
+        "en": "display",
+        "type": "fe'l",
+        "ipa": "dɪˈspleɪ",
+        "uz": "namoyish qilmoq, ko'rgazmaga qo'ymoq",
+        "example": "The museum displays coins from the time of Temur.",
+        "exampleUz": "Muzeyda Temur davridagi tangalar namoyish qilinadi."
+      },
+      {
+        "en": "efficient",
+        "type": "sifat",
+        "ipa": "ɪˈfɪʃənt",
+        "uz": "samarali, tejamkor",
+        "example": "New lamps are more efficient than the old ones.",
+        "exampleUz": "Yangi chiroqlar eskilaridan tejamkorroq."
+      },
+      {
+        "en": "feeble",
+        "type": "sifat",
+        "ipa": "ˈfiːbəl",
+        "uz": "zaif, nimjon",
+        "example": "After the illness, his voice was feeble.",
+        "exampleUz": "Kasallikdan keyin uning ovozi zaif edi."
+      },
+      {
+        "en": "forgive",
+        "type": "fe'l",
+        "ipa": "fərˈgɪv",
+        "uz": "kechirmoq",
+        "example": "Please forgive me for being late.",
+        "exampleUz": "Kechikkanim uchun meni kechiring."
+      },
+      {
+        "en": "lively",
+        "type": "sifat",
+        "ipa": "ˈlaɪvli",
+        "uz": "serg'ayrat, jonli",
+        "example": "Navruz is a lively holiday with music and dancing.",
+        "exampleUz": "Navro'z musiqa va raqsga boy jonli bayram."
+      },
+      {
+        "en": "majestic",
+        "type": "sifat",
+        "ipa": "məˈdʒestɪk",
+        "uz": "salobatli, muhtasham",
+        "example": "The majestic mountains were covered with snow.",
+        "exampleUz": "Salobatli tog'lar qor bilan qoplangan edi."
+      },
+      {
+        "en": "nor",
+        "type": "bog'lovchi",
+        "ipa": "nɔːr",
+        "uz": "na, ham (inkorda)",
+        "example": "He has neither the time nor the money to travel.",
+        "exampleUz": "Sayohat qilishga uning na vaqti, na puli bor."
+      },
+      {
+        "en": "outraged",
+        "type": "sifat",
+        "ipa": "ˈaʊtreɪdʒd",
+        "uz": "g'azablangan, quturgan",
+        "example": "She was outraged when they sold her a broken phone.",
+        "exampleUz": "Unga buzuq telefon sotishganda, u juda g'azablandi."
+      },
+      {
+        "en": "pessimistic",
+        "type": "sifat",
+        "ipa": "pesəˈmɪstɪk",
+        "uz": "pessimistik, tushkun",
+        "example": "Don't be so pessimistic, we can still win.",
+        "exampleUz": "Bunchalik tushkun bo'lmang, hali yutishimiz mumkin."
+      },
+      {
+        "en": "rumor",
+        "type": "ot",
+        "ipa": "ˈruːmər",
+        "uz": "mish-mish",
+        "example": "There is a rumor that the school will close.",
+        "exampleUz": "Maktab yopilarmish, degan mish-mish bor."
+      },
+      {
+        "en": "slap",
+        "type": "fe'l",
+        "ipa": "slæp",
+        "uz": "shapaloq urmoq",
+        "example": "She slapped the mosquito on her arm.",
+        "exampleUz": "U qo'lidagi chivinni shapaloqlab urdi."
+      },
+      {
+        "en": "smash",
+        "type": "fe'l",
+        "ipa": "smæʃ",
+        "uz": "chil-chil qilmoq, sindirmoq",
+        "example": "The ball smashed the kitchen window.",
+        "exampleUz": "To'p oshxona oynasini chil-chil qildi."
+      },
+      {
+        "en": "subject",
+        "type": "ot",
+        "ipa": "ˈsʌbdʒɪkt",
+        "uz": "mavzu",
+        "example": "The subject of today's talk is healthy food.",
+        "exampleUz": "Bugungi suhbat mavzusi foydali ovqat."
+      },
+      {
+        "en": "wage",
+        "type": "ot",
+        "ipa": "weɪdʒ",
+        "uz": "ish haqi, maosh",
+        "example": "Workers asked for a higher wage.",
+        "exampleUz": "Ishchilar ish haqini oshirishni so'rashdi."
+      },
+      {
+        "en": "whereas",
+        "type": "bog'lovchi",
+        "ipa": "weˈræz",
+        "uz": "holbuki, esa",
+        "example": "Tashkent is flat, whereas my hometown is in the mountains.",
+        "exampleUz": "Toshkent tekislikda, mening shahrim esa tog'larda joylashgan."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 10,
+    "words": [
+      {
+        "en": "animate",
+        "type": "sifat",
+        "ipa": "ˈænəmət",
+        "uz": "jonli, tirik",
+        "example": "Plants are animate, but stones are not.",
+        "exampleUz": "O'simliklar tirik, toshlar esa yo'q."
+      },
+      {
+        "en": "classify",
+        "type": "fe'l",
+        "ipa": "ˈklæsəfaɪ",
+        "uz": "tasniflamoq, guruhlamoq",
+        "example": "We classify books by subject in our library.",
+        "exampleUz": "Kutubxonamizda kitoblarni mavzusiga qarab guruhlaymiz."
+      },
+      {
+        "en": "concede",
+        "type": "fe'l",
+        "ipa": "kənˈsiːd",
+        "uz": "tan olmoq (istamay)",
+        "example": "He finally conceded that he was wrong.",
+        "exampleUz": "U nihoyat nohaqligini tan oldi."
+      },
+      {
+        "en": "concept",
+        "type": "ot",
+        "ipa": "ˈkɑːnsept",
+        "uz": "tushuncha, g'oya",
+        "example": "Zero is an important concept in mathematics.",
+        "exampleUz": "Nol matematikada muhim tushuncha."
+      },
+      {
+        "en": "construct",
+        "type": "fe'l",
+        "ipa": "kənˈstrʌkt",
+        "uz": "qurmoq, barpo etmoq",
+        "example": "They constructed a new bridge over the river.",
+        "exampleUz": "Ular daryo ustiga yangi ko'prik qurishdi."
+      },
+      {
+        "en": "decade",
+        "type": "ot",
+        "ipa": "ˈdekeɪd",
+        "uz": "o'n yillik",
+        "example": "Our city has changed a lot in the last decade.",
+        "exampleUz": "So'nggi o'n yillikda shahrimiz juda o'zgardi."
+      },
+      {
+        "en": "diagram",
+        "type": "ot",
+        "ipa": "ˈdaɪəgræm",
+        "uz": "diagramma, chizma",
+        "example": "The diagram shows how the engine works.",
+        "exampleUz": "Chizmada motor qanday ishlashi ko'rsatilgan."
+      },
+      {
+        "en": "ferry",
+        "type": "ot",
+        "ipa": "ˈferi",
+        "uz": "parom",
+        "example": "We crossed the lake by ferry.",
+        "exampleUz": "Biz ko'ldan paromda o'tdik."
+      },
+      {
+        "en": "handy",
+        "type": "sifat",
+        "ipa": "ˈhændi",
+        "uz": "qulay, asqatadigan",
+        "example": "A small flashlight is handy on a trip.",
+        "exampleUz": "Safarda kichkina fonar asqatadi."
+      },
+      {
+        "en": "isolate",
+        "type": "fe'l",
+        "ipa": "ˈaɪsəleɪt",
+        "uz": "ajratib qo'ymoq, yakkalamoq",
+        "example": "The hospital isolated the sick patients.",
+        "exampleUz": "Shifoxona kasallarni alohida ajratib qo'ydi."
+      },
+      {
+        "en": "longing",
+        "type": "ot",
+        "ipa": "ˈlɔːŋɪŋ",
+        "uz": "intilish, qattiq istak",
+        "example": "He felt a deep longing for his home village.",
+        "exampleUz": "U ona qishlog'ini qattiq sog'indi."
+      },
+      {
+        "en": "numerous",
+        "type": "sifat",
+        "ipa": "ˈnuːmərəs",
+        "uz": "ko'p sonli, son-sanoqsiz",
+        "example": "She has read numerous books about space.",
+        "exampleUz": "U kosmos haqida ko'plab kitob o'qigan."
+      },
+      {
+        "en": "particle",
+        "type": "ot",
+        "ipa": "ˈpɑːrtəkəl",
+        "uz": "zarra, zarracha",
+        "example": "Dust particles danced in the sunlight.",
+        "exampleUz": "Quyosh nurida chang zarralari uchib yurardi."
+      },
+      {
+        "en": "plea",
+        "type": "ot",
+        "ipa": "pliː",
+        "uz": "iltijo, yolvorish",
+        "example": "The judge listened to the mother's plea.",
+        "exampleUz": "Sudya onaning iltijosini tingladi."
+      },
+      {
+        "en": "refrain",
+        "type": "fe'l",
+        "ipa": "rɪˈfreɪn",
+        "uz": "o'zini tiymoq",
+        "example": "Please refrain from smoking in the building.",
+        "exampleUz": "Iltimos, bino ichida chekishdan o'zingizni tiying."
+      },
+      {
+        "en": "review",
+        "type": "ot",
+        "ipa": "rɪˈvjuː",
+        "uz": "ko'rib chiqish, tekshiruv",
+        "example": "The company does a safety review every year.",
+        "exampleUz": "Kompaniya har yili xavfsizlik tekshiruvini o'tkazadi."
+      },
+      {
+        "en": "sophisticated",
+        "type": "sifat",
+        "ipa": "səˈfɪstəkeɪtɪd",
+        "uz": "bilimdon, tajribali",
+        "example": "Sophisticated readers will enjoy this novel.",
+        "exampleUz": "Bu roman bilimdon kitobxonlarga yoqadi."
+      },
+      {
+        "en": "surrender",
+        "type": "fe'l",
+        "ipa": "səˈrendər",
+        "uz": "topshirmoq, taslim bo'lmoq",
+        "example": "The soldiers surrendered after a long battle.",
+        "exampleUz": "Uzoq jangdan keyin askarlar taslim bo'lishdi."
+      },
+      {
+        "en": "upright",
+        "type": "sifat",
+        "ipa": "ˈʌpraɪt",
+        "uz": "tik, to'g'ri",
+        "example": "Keep the bottle upright so it doesn't leak.",
+        "exampleUz": "Shisha oqib ketmasligi uchun uni tik tuting."
+      },
+      {
+        "en": "worthwhile",
+        "type": "sifat",
+        "ipa": "wɜːrθˈwaɪl",
+        "uz": "arziydigan, foydali",
+        "example": "Learning a language is hard but worthwhile.",
+        "exampleUz": "Til o'rganish qiyin, lekin bunga arziydi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 11,
+    "words": [
+      {
+        "en": "alliance",
+        "type": "ot",
+        "ipa": "əˈlaɪəns",
+        "uz": "ittifoq, birlashma",
+        "example": "The two countries formed an alliance.",
+        "exampleUz": "Ikki davlat ittifoq tuzdi."
+      },
+      {
+        "en": "applause",
+        "type": "ot",
+        "ipa": "əˈplɔːz",
+        "uz": "qarsak, olqish",
+        "example": "The singer left the stage to loud applause.",
+        "exampleUz": "Qo'shiqchi gulduros qarsaklar ostida sahnadan tushdi."
+      },
+      {
+        "en": "armed",
+        "type": "sifat",
+        "ipa": "ɑːrmd",
+        "uz": "qurollangan",
+        "example": "Two armed guards stood at the door.",
+        "exampleUz": "Eshik oldida ikkita qurollangan qorovul turardi."
+      },
+      {
+        "en": "authoritative",
+        "type": "sifat",
+        "ipa": "əˈθɔːrəteɪtɪv",
+        "uz": "ishonchli, nufuzli",
+        "example": "This is an authoritative book on Uzbek history.",
+        "exampleUz": "Bu O'zbekiston tarixi bo'yicha nufuzli kitob."
+      },
+      {
+        "en": "ceremony",
+        "type": "ot",
+        "ipa": "ˈserəmoʊni",
+        "uz": "marosim",
+        "example": "The opening ceremony began at noon.",
+        "exampleUz": "Ochilish marosimi tushda boshlandi."
+      },
+      {
+        "en": "culture",
+        "type": "ot",
+        "ipa": "ˈkʌltʃər",
+        "uz": "madaniyat",
+        "example": "Tea is an important part of our culture.",
+        "exampleUz": "Choy madaniyatimizning muhim qismi."
+      },
+      {
+        "en": "defense",
+        "type": "ot",
+        "ipa": "dɪˈfens",
+        "uz": "mudofaa, himoya",
+        "example": "The high wall was the city's best defense.",
+        "exampleUz": "Baland devor shaharning eng yaxshi himoyasi edi."
+      },
+      {
+        "en": "detail",
+        "type": "ot",
+        "ipa": "dɪˈteɪl",
+        "uz": "tafsilot",
+        "example": "Tell me every detail of your trip.",
+        "exampleUz": "Safaringizning har bir tafsilotini aytib bering."
+      },
+      {
+        "en": "diverse",
+        "type": "sifat",
+        "ipa": "daɪˈvɜːrs",
+        "uz": "xilma-xil, turli-tuman",
+        "example": "People from diverse countries study here.",
+        "exampleUz": "Bu yerda turli-tuman mamlakatlardan kelganlar o'qiydi."
+      },
+      {
+        "en": "enchant",
+        "type": "fe'l",
+        "ipa": "enˈtʃænt",
+        "uz": "maftun etmoq, sehrlamoq",
+        "example": "Her beautiful voice enchanted the audience.",
+        "exampleUz": "Uning go'zal ovozi tomoshabinlarni maftun etdi."
+      },
+      {
+        "en": "equip",
+        "type": "fe'l",
+        "ipa": "ɪˈkwɪp",
+        "uz": "jihozlamoq, ta'minlamoq",
+        "example": "They equipped the school with new computers.",
+        "exampleUz": "Maktabni yangi kompyuterlar bilan jihozlashdi."
+      },
+      {
+        "en": "exception",
+        "type": "ot",
+        "ipa": "ɪkˈsepʃən",
+        "uz": "istisno",
+        "example": "Every rule has an exception.",
+        "exampleUz": "Har bir qoidaning istisnosi bor."
+      },
+      {
+        "en": "genre",
+        "type": "ot",
+        "ipa": "ˈʒɑːnrə",
+        "uz": "janr",
+        "example": "Comedy is my favorite film genre.",
+        "exampleUz": "Komediya mening sevimli kino janrim."
+      },
+      {
+        "en": "impact",
+        "type": "ot",
+        "ipa": "ɪmˈpækt",
+        "uz": "ta'sir",
+        "example": "Social media has a big impact on young people.",
+        "exampleUz": "Ijtimoiy tarmoqlar yoshlarga katta ta'sir qiladi."
+      },
+      {
+        "en": "lure",
+        "type": "fe'l",
+        "ipa": "lʊr",
+        "uz": "aldab jalb qilmoq, yo'ldan urmoq",
+        "example": "The shop lured customers with low prices.",
+        "exampleUz": "Do'kon arzon narxlar bilan xaridorlarni o'ziga jalb qildi."
+      },
+      {
+        "en": "obstacle",
+        "type": "ot",
+        "ipa": "ˈɑːbstəkəl",
+        "uz": "to'siq, g'ov",
+        "example": "Fear is the biggest obstacle to speaking English.",
+        "exampleUz": "Ingliz tilida gapirishga eng katta to'siq qo'rquv."
+      },
+      {
+        "en": "shelter",
+        "type": "ot",
+        "ipa": "ˈʃeltər",
+        "uz": "boshpana, pana joy",
+        "example": "We found shelter from the rain under a tree.",
+        "exampleUz": "Yomg'irdan daraxt tagida panoh topdik."
+      },
+      {
+        "en": "sort",
+        "type": "fe'l",
+        "ipa": "sɔːrt",
+        "uz": "saralamoq, ajratmoq",
+        "example": "Sort the clothes by color before you wash them.",
+        "exampleUz": "Yuvishdan oldin kiyimlarni rangiga qarab ajrating."
+      },
+      {
+        "en": "supply",
+        "type": "fe'l",
+        "ipa": "səˈplaɪ",
+        "uz": "ta'minlamoq, yetkazib bermoq",
+        "example": "The farm supplies the city with fresh milk.",
+        "exampleUz": "Ferma shaharni yangi sut bilan ta'minlaydi."
+      },
+      {
+        "en": "vain",
+        "type": "sifat",
+        "ipa": "veɪn",
+        "uz": "manman, o'ziga bino qo'ygan",
+        "example": "Our vain neighbor talks only about his own beauty.",
+        "exampleUz": "O'ziga bino qo'ygan qo'shnimiz faqat o'zining chiroyi haqida gapiradi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 12,
+    "words": [
+      {
+        "en": "alternative",
+        "type": "ot",
+        "ipa": "ɔːlˈtɜːrnətɪv",
+        "uz": "muqobil, boshqa yo'l",
+        "example": "The train is full, so the bus is our only alternative.",
+        "exampleUz": "Poyezd to'la, shuning uchun bizga qolgan yagona yo'l avtobus."
+      },
+      {
+        "en": "avenue",
+        "type": "ot",
+        "ipa": "ˈævənuː",
+        "uz": "xiyobon, shoh ko'cha",
+        "example": "Tall trees grow on both sides of the avenue.",
+        "exampleUz": "Xiyobonning ikki tomonida baland daraxtlar o'sadi."
+      },
+      {
+        "en": "belly",
+        "type": "ot",
+        "ipa": "ˈbeli",
+        "uz": "qorin",
+        "example": "The cat likes it when you touch her belly.",
+        "exampleUz": "Mushuk qornini silashingizni yoqtiradi."
+      },
+      {
+        "en": "bid",
+        "type": "ot",
+        "ipa": "bɪd",
+        "uz": "urinish, da'vo",
+        "example": "The team failed in its bid to win the cup.",
+        "exampleUz": "Jamoaning kubokni yutishga urinishi muvaffaqiyatsiz tugadi."
+      },
+      {
+        "en": "blow",
+        "type": "fe'l",
+        "ipa": "bloʊ",
+        "uz": "esmoq, puflamoq",
+        "example": "A cold wind blew from the north.",
+        "exampleUz": "Shimoldan sovuq shamol esdi."
+      },
+      {
+        "en": "conflict",
+        "type": "ot",
+        "ipa": "ˈkɑːnflɪkt",
+        "uz": "nizo, to'qnashuv",
+        "example": "The conflict between the neighbors lasted for years.",
+        "exampleUz": "Qo'shnilar o'rtasidagi nizo yillab davom etdi."
+      },
+      {
+        "en": "continent",
+        "type": "ot",
+        "ipa": "ˈkɑːntənənt",
+        "uz": "qit'a",
+        "example": "It takes many hours to fly to another continent.",
+        "exampleUz": "Boshqa qit'aga uchib borish ko'p soat oladi."
+      },
+      {
+        "en": "current",
+        "type": "ot",
+        "ipa": "ˈkɜːrənt",
+        "uz": "oqim",
+        "example": "The strong current carried the boat away.",
+        "exampleUz": "Kuchli oqim qayiqni olib ketdi."
+      },
+      {
+        "en": "disrespect",
+        "type": "ot",
+        "ipa": "dɪsrɪˈspekt",
+        "uz": "hurmatsizlik",
+        "example": "Interrupting older people is a sign of disrespect.",
+        "exampleUz": "Kattalarning gapini bo'lish hurmatsizlik belgisi."
+      },
+      {
+        "en": "enthusiasm",
+        "type": "ot",
+        "ipa": "ɪnˈθuːzɪæzəm",
+        "uz": "ishtiyoq, g'ayrat",
+        "example": "She started her new job with great enthusiasm.",
+        "exampleUz": "U yangi ishini katta ishtiyoq bilan boshladi."
+      },
+      {
+        "en": "harsh",
+        "type": "sifat",
+        "ipa": "hɑːrʃ",
+        "uz": "og'ir, qattiq",
+        "example": "Winters in the mountains are long and harsh.",
+        "exampleUz": "Tog'larda qish uzoq va qattiq keladi."
+      },
+      {
+        "en": "lean",
+        "type": "fe'l",
+        "ipa": "liːn",
+        "uz": "suyanmoq, egilmoq",
+        "example": "He leaned against the wall and waited.",
+        "exampleUz": "U devorga suyanib kutib turdi."
+      },
+      {
+        "en": "meantime",
+        "type": "ot",
+        "ipa": "ˈmiːntaɪm",
+        "uz": "oraliq vaqt, shu orada",
+        "example": "Dinner is at seven; in the meantime, have some tea.",
+        "exampleUz": "Kechki ovqat yettida, shu orada choy ichib turing."
+      },
+      {
+        "en": "mischief",
+        "type": "ot",
+        "ipa": "ˈmɪstʃəf",
+        "uz": "sho'xlik, shumlik",
+        "example": "The boys are quiet, so they must be up to some mischief.",
+        "exampleUz": "Bolalar jim, demak biror sho'xlik qilishyapti."
+      },
+      {
+        "en": "muscle",
+        "type": "ot",
+        "ipa": "ˈmʌsəl",
+        "uz": "mushak",
+        "example": "Swimming makes every muscle in your body stronger.",
+        "exampleUz": "Suzish tanangizdagi har bir mushakni kuchaytiradi."
+      },
+      {
+        "en": "rescue",
+        "type": "fe'l",
+        "ipa": "ˈreskjuː",
+        "uz": "qutqarmoq",
+        "example": "A fisherman rescued two boys from the river.",
+        "exampleUz": "Baliqchi ikki bolani daryodan qutqarib oldi."
+      },
+      {
+        "en": "succession",
+        "type": "ot",
+        "ipa": "səkˈseʃən",
+        "uz": "ketma-ketlik",
+        "example": "He won three games in succession.",
+        "exampleUz": "U ketma-ket uchta o'yinda yutdi."
+      },
+      {
+        "en": "terrain",
+        "type": "ot",
+        "ipa": "təˈreɪn",
+        "uz": "joy relyefi, yer yuzasi",
+        "example": "It is hard to drive over rocky terrain.",
+        "exampleUz": "Toshloq joylarda mashina haydash qiyin."
+      },
+      {
+        "en": "timid",
+        "type": "sifat",
+        "ipa": "ˈtɪmɪd",
+        "uz": "tortinchoq, qo'rqoq",
+        "example": "Speak louder, don't be so timid!",
+        "exampleUz": "Balandroq gapir, bunchalik tortinchoq bo'lma!"
+      },
+      {
+        "en": "violence",
+        "type": "ot",
+        "ipa": "ˈvaɪələns",
+        "uz": "zo'ravonlik",
+        "example": "Violence never solves a problem.",
+        "exampleUz": "Zo'ravonlik hech qachon muammoni hal qilmaydi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 13,
+    "words": [
+      {
+        "en": "affect",
+        "type": "fe'l",
+        "ipa": "əˈfekt",
+        "uz": "ta'sir qilmoq",
+        "example": "Lack of sleep affects your memory.",
+        "exampleUz": "Uyqusizlik xotirangizga ta'sir qiladi."
+      },
+      {
+        "en": "autograph",
+        "type": "ot",
+        "ipa": "ˈɔːtəgræf",
+        "uz": "dastxat, avtograf",
+        "example": "The football player signed an autograph for me.",
+        "exampleUz": "Futbolchi menga dastxat berdi."
+      },
+      {
+        "en": "bead",
+        "type": "ot",
+        "ipa": "biːd",
+        "uz": "tomchi",
+        "example": "Beads of sweat ran down his face.",
+        "exampleUz": "Yuzidan ter tomchilari oqib tushardi."
+      },
+      {
+        "en": "brew",
+        "type": "fe'l",
+        "ipa": "bruː",
+        "uz": "damlamoq (choy, qahva)",
+        "example": "Let me brew a pot of green tea.",
+        "exampleUz": "Bir choynak ko'k choy damlab beray."
+      },
+      {
+        "en": "charm",
+        "type": "fe'l",
+        "ipa": "tʃɑːrm",
+        "uz": "maftun qilmoq, rom qilmoq",
+        "example": "The old city charmed us with its narrow streets.",
+        "exampleUz": "Eski shahar tor ko'chalari bilan bizni maftun qildi."
+      },
+      {
+        "en": "destiny",
+        "type": "ot",
+        "ipa": "ˈdestəni",
+        "uz": "taqdir, qismat",
+        "example": "We choose our own destiny.",
+        "exampleUz": "Taqdirimizni o'zimiz tanlaymiz."
+      },
+      {
+        "en": "horn",
+        "type": "ot",
+        "ipa": "hɔːrn",
+        "uz": "signal, karnay",
+        "example": "The driver blew his horn at the cow on the road.",
+        "exampleUz": "Haydovchi yo'ldagi sigirga signal chaldi."
+      },
+      {
+        "en": "irritable",
+        "type": "sifat",
+        "ipa": "ˈɪrətəbəl",
+        "uz": "jizzaki, tez achchiqlanadigan",
+        "example": "I get irritable when I am hungry.",
+        "exampleUz": "Qornim ochsa, jizzaki bo'lib qolaman."
+      },
+      {
+        "en": "lag",
+        "type": "fe'l",
+        "ipa": "læg",
+        "uz": "ortda qolmoq",
+        "example": "The youngest boy lagged behind the others.",
+        "exampleUz": "Eng kichik bola boshqalardan ortda qolib ketdi."
+      },
+      {
+        "en": "maximize",
+        "type": "fe'l",
+        "ipa": "ˈmæksəmaɪz",
+        "uz": "eng yuqori darajaga yetkazmoq, maksimallashtirmoq",
+        "example": "Plan your day to maximize your time.",
+        "exampleUz": "Vaqtingizdan eng ko'p foydalanish uchun kuningizni rejalashtiring."
+      },
+      {
+        "en": "nightmare",
+        "type": "ot",
+        "ipa": "ˈnaɪtmer",
+        "uz": "dahshatli tush, qo'rqinchli tush",
+        "example": "I had a nightmare and couldn't sleep again.",
+        "exampleUz": "Qo'rqinchli tush ko'rib, qayta uxlay olmadim."
+      },
+      {
+        "en": "nutritious",
+        "type": "sifat",
+        "ipa": "nuːˈtrɪʃəs",
+        "uz": "to'yimli, foydali",
+        "example": "Nuts are small but very nutritious.",
+        "exampleUz": "Yong'oq kichkina, lekin juda to'yimli."
+      },
+      {
+        "en": "protein",
+        "type": "ot",
+        "ipa": "ˈproʊtɪn",
+        "uz": "oqsil",
+        "example": "Eggs and meat are full of protein.",
+        "exampleUz": "Tuxum va go'sht oqsilga boy."
+      },
+      {
+        "en": "signature",
+        "type": "ot",
+        "ipa": "ˈsɪgnətʃər",
+        "uz": "imzo",
+        "example": "The contract is not valid without a signature.",
+        "exampleUz": "Imzosiz shartnoma haqiqiy emas."
+      },
+      {
+        "en": "stuff",
+        "type": "ot",
+        "ipa": "stʌf",
+        "uz": "narsa-buyum, narsalar",
+        "example": "Whose stuff is this on the table?",
+        "exampleUz": "Stol ustidagi bu narsalar kimniki?"
+      },
+      {
+        "en": "subconscious",
+        "type": "sifat",
+        "ipa": "səbˈkɑːnʃəs",
+        "uz": "ongsiz, ong ostidagi",
+        "example": "Biting your nails is often a subconscious habit.",
+        "exampleUz": "Tirnoq tishlash ko'pincha ongsiz odat bo'ladi."
+      },
+      {
+        "en": "van",
+        "type": "ot",
+        "ipa": "væn",
+        "uz": "furgon",
+        "example": "They moved the furniture in a big van.",
+        "exampleUz": "Mebelni katta furgonda ko'chirishdi."
+      },
+      {
+        "en": "warn",
+        "type": "fe'l",
+        "ipa": "wɔːrn",
+        "uz": "ogohlantirmoq",
+        "example": "The sign warns drivers about the sharp turn.",
+        "exampleUz": "Belgi haydovchilarni keskin burilish haqida ogohlantiradi."
+      },
+      {
+        "en": "workout",
+        "type": "ot",
+        "ipa": "ˈwɜːrkaʊt",
+        "uz": "mashg'ulot, mashq",
+        "example": "I feel strong after a morning workout.",
+        "exampleUz": "Ertalabki mashg'ulotdan keyin o'zimni baquvvat his qilaman."
+      },
+      {
+        "en": "zoom",
+        "type": "fe'l",
+        "ipa": "zuːm",
+        "uz": "zuvillab o'tmoq, shitob bilan harakatlanmoq",
+        "example": "A motorcycle zoomed past us.",
+        "exampleUz": "Yonimizdan mototsikl zuvillab o'tib ketdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 14,
+    "words": [
+      {
+        "en": "brick",
+        "type": "ot",
+        "ipa": "brɪk",
+        "uz": "g'isht",
+        "example": "The old house was built of red brick.",
+        "exampleUz": "Eski uy qizil g'ishtdan qurilgan edi."
+      },
+      {
+        "en": "crumble",
+        "type": "fe'l",
+        "ipa": "ˈkrʌmbəl",
+        "uz": "uvalanmoq, nurab tushmoq",
+        "example": "The dry cake crumbled in my hand.",
+        "exampleUz": "Quruq pirog qo'limda uvalanib ketdi."
+      },
+      {
+        "en": "dough",
+        "type": "ot",
+        "ipa": "doʊ",
+        "uz": "xamir",
+        "example": "Leave the dough in a warm place for an hour.",
+        "exampleUz": "Xamirni bir soat issiq joyda qoldiring."
+      },
+      {
+        "en": "express",
+        "type": "fe'l",
+        "ipa": "ɪkˈspres",
+        "uz": "ifodalamoq, bildirmoq",
+        "example": "It is hard to express my feelings in English.",
+        "exampleUz": "His-tuyg'ularimni ingliz tilida ifodalash qiyin."
+      },
+      {
+        "en": "fist",
+        "type": "ot",
+        "ipa": "fɪst",
+        "uz": "musht",
+        "example": "He hit the table with his fist.",
+        "exampleUz": "U stolga musht tushirdi."
+      },
+      {
+        "en": "flexible",
+        "type": "sifat",
+        "ipa": "ˈfleksəbəl",
+        "uz": "egiluvchan, moslashuvchan",
+        "example": "Gymnasts have very flexible bodies.",
+        "exampleUz": "Gimnastchilarning tanasi juda egiluvchan bo'ladi."
+      },
+      {
+        "en": "flush",
+        "type": "fe'l",
+        "ipa": "flʌʃ",
+        "uz": "qizarmoq",
+        "example": "Her face flushed when the teacher praised her.",
+        "exampleUz": "O'qituvchi maqtaganda uning yuzi qizarib ketdi."
+      },
+      {
+        "en": "injure",
+        "type": "fe'l",
+        "ipa": "ˈɪndʒər",
+        "uz": "jarohatlamoq",
+        "example": "He injured his knee while playing football.",
+        "exampleUz": "U futbol o'ynayotib tizzasini jarohatladi."
+      },
+      {
+        "en": "lump",
+        "type": "ot",
+        "ipa": "lʌmp",
+        "uz": "bo'lak, kesak",
+        "example": "Break the lumps of dirt before you plant the seeds.",
+        "exampleUz": "Urug' ekishdan oldin tuproq kesaklarini maydalang."
+      },
+      {
+        "en": "mixture",
+        "type": "ot",
+        "ipa": "ˈmɪkstʃər",
+        "uz": "aralashma",
+        "example": "Pour the mixture of eggs and milk into the pan.",
+        "exampleUz": "Tuxum va sut aralashmasini tovaga quying."
+      },
+      {
+        "en": "reconcile",
+        "type": "fe'l",
+        "ipa": "ˈrekənsaɪl",
+        "uz": "yarashmoq",
+        "example": "The brothers reconciled after ten years.",
+        "exampleUz": "Aka-uka o'n yildan keyin yarashishdi."
+      },
+      {
+        "en": "ruin",
+        "type": "fe'l",
+        "ipa": "ˈruːən",
+        "uz": "buzmoq, barbod qilmoq",
+        "example": "The rain ruined our picnic.",
+        "exampleUz": "Yomg'ir sayrimizni barbod qildi."
+      },
+      {
+        "en": "shatter",
+        "type": "fe'l",
+        "ipa": "ˈʃætər",
+        "uz": "chil-chil bo'lmoq, parchalanmoq",
+        "example": "The glass fell and shattered on the floor.",
+        "exampleUz": "Stakan yerga tushib, chil-chil bo'ldi."
+      },
+      {
+        "en": "shutter",
+        "type": "ot",
+        "ipa": "ˈʃʌtər",
+        "uz": "darparda, jalyuzi",
+        "example": "Close the shutters to keep out the sun.",
+        "exampleUz": "Quyosh tushmasligi uchun darpardalarni yoping."
+      },
+      {
+        "en": "sift",
+        "type": "fe'l",
+        "ipa": "sɪft",
+        "uz": "elamoq",
+        "example": "Sift the flour before you make the dough.",
+        "exampleUz": "Xamir qorishdan oldin unni elang."
+      },
+      {
+        "en": "slight",
+        "type": "sifat",
+        "ipa": "slaɪt",
+        "uz": "ozgina, arzimas",
+        "example": "I have a slight headache.",
+        "exampleUz": "Boshim ozgina og'riyapti."
+      },
+      {
+        "en": "sparkle",
+        "type": "fe'l",
+        "ipa": "ˈspɑːrkəl",
+        "uz": "charaqlamoq, yaltiramoq",
+        "example": "Her eyes sparkled when she opened the gift.",
+        "exampleUz": "Sovg'ani ochganda uning ko'zlari charaqlab ketdi."
+      },
+      {
+        "en": "sprinkle",
+        "type": "fe'l",
+        "ipa": "ˈsprɪŋkəl",
+        "uz": "sepmoq",
+        "example": "Sprinkle some salt on the salad.",
+        "exampleUz": "Salatga ozgina tuz seping."
+      },
+      {
+        "en": "stale",
+        "type": "sifat",
+        "ipa": "steɪl",
+        "uz": "qotgan, eskirgan (non)",
+        "example": "We feed the stale bread to the chickens.",
+        "exampleUz": "Qotgan nonni tovuqlarga beramiz."
+      },
+      {
+        "en": "utter",
+        "type": "fe'l",
+        "ipa": "ˈʌtər",
+        "uz": "tilga olmoq, aytmoq",
+        "example": "He left without uttering a word.",
+        "exampleUz": "U bir og'iz ham gapirmay chiqib ketdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 15,
+    "words": [
+      {
+        "en": "although",
+        "type": "bog'lovchi",
+        "ipa": "ɔːlˈðoʊ",
+        "uz": "garchi, -sa ham",
+        "example": "Although it was cold, he went out without a coat.",
+        "exampleUz": "Havo sovuq bo'lsa ham, u paltosiz chiqib ketdi."
+      },
+      {
+        "en": "apply",
+        "type": "fe'l",
+        "ipa": "əˈplaɪ",
+        "uz": "surtmoq, qo'llamoq",
+        "example": "Apply the cream to your skin twice a day.",
+        "exampleUz": "Kremni teringizga kuniga ikki marta surting."
+      },
+      {
+        "en": "await",
+        "type": "fe'l",
+        "ipa": "əˈweɪt",
+        "uz": "kutmoq",
+        "example": "The students awaited the results of the exam.",
+        "exampleUz": "Talabalar imtihon natijalarini kutishdi."
+      },
+      {
+        "en": "beloved",
+        "type": "sifat",
+        "ipa": "bɪˈlʌvd",
+        "uz": "aziz, sevimli",
+        "example": "Our beloved grandfather turned ninety today.",
+        "exampleUz": "Aziz bobomiz bugun to'qson yoshga to'ldi."
+      },
+      {
+        "en": "bury",
+        "type": "fe'l",
+        "ipa": "ˈberi",
+        "uz": "ko'mmoq, dafn etmoq",
+        "example": "The dog buried a bone in the yard.",
+        "exampleUz": "It hovliga suyakni ko'mib qo'ydi."
+      },
+      {
+        "en": "climate",
+        "type": "ot",
+        "ipa": "ˈklaɪmət",
+        "uz": "iqlim",
+        "example": "Oranges grow well in a warm climate.",
+        "exampleUz": "Apelsin issiq iqlimda yaxshi o'sadi."
+      },
+      {
+        "en": "complain",
+        "type": "fe'l",
+        "ipa": "kəmˈpleɪn",
+        "uz": "shikoyat qilmoq",
+        "example": "The neighbors complained about the loud music.",
+        "exampleUz": "Qo'shnilar baland musiqadan shikoyat qilishdi."
+      },
+      {
+        "en": "confuse",
+        "type": "fe'l",
+        "ipa": "kənˈfjuːz",
+        "uz": "chalg'itmoq, boshini qotirmoq",
+        "example": "These two words always confuse me.",
+        "exampleUz": "Bu ikki so'z doim meni chalg'itadi."
+      },
+      {
+        "en": "due",
+        "type": "sifat",
+        "ipa": "duː",
+        "uz": "muddati yetgan, kutilayotgan",
+        "example": "The next train is due in five minutes.",
+        "exampleUz": "Keyingi poyezd besh daqiqadan keyin kelishi kerak."
+      },
+      {
+        "en": "entire",
+        "type": "sifat",
+        "ipa": "ɪnˈtaɪər",
+        "uz": "butun, to'liq",
+        "example": "I read the entire book in one day.",
+        "exampleUz": "Butun kitobni bir kunda o'qib chiqdim."
+      },
+      {
+        "en": "establish",
+        "type": "fe'l",
+        "ipa": "ɪˈstæblɪʃ",
+        "uz": "tashkil etmoq, asos solmoq",
+        "example": "They established the school in 1950.",
+        "exampleUz": "Ular maktabga 1950-yilda asos solishgan."
+      },
+      {
+        "en": "furnace",
+        "type": "ot",
+        "ipa": "ˈfɜːrnəs",
+        "uz": "o'choq, isitish qozoni",
+        "example": "The furnace keeps the whole building warm.",
+        "exampleUz": "Isitish qozoni butun binoni issiq saqlaydi."
+      },
+      {
+        "en": "leash",
+        "type": "ot",
+        "ipa": "liːʃ",
+        "uz": "bog'ich, tasma (itning)",
+        "example": "Keep your dog on a leash in the park.",
+        "exampleUz": "Parkda itingizni bog'ichda olib yuring."
+      },
+      {
+        "en": "mature",
+        "type": "fe'l",
+        "ipa": "məˈtʃʊr",
+        "uz": "ulg'aymoq, voyaga yetmoq",
+        "example": "He matured a lot during his year in the army.",
+        "exampleUz": "U armiyadagi bir yilda ancha ulg'aydi."
+      },
+      {
+        "en": "measure",
+        "type": "fe'l",
+        "ipa": "ˈmeʒər",
+        "uz": "o'lchamoq",
+        "example": "Measure the window before you buy curtains.",
+        "exampleUz": "Parda olishdan oldin derazani o'lchang."
+      },
+      {
+        "en": "midst",
+        "type": "ot",
+        "ipa": "mɪdst",
+        "uz": "o'rtasi, qoq o'rtasi",
+        "example": "A small house stood in the midst of the trees.",
+        "exampleUz": "Daraxtlar o'rtasida kichkina uy turardi."
+      },
+      {
+        "en": "misery",
+        "type": "ot",
+        "ipa": "ˈmɪzəri",
+        "uz": "qayg'u-alam, iztirob",
+        "example": "The war brought misery to millions of people.",
+        "exampleUz": "Urush millionlab odamlarga qayg'u-alam keltirdi."
+      },
+      {
+        "en": "prior",
+        "type": "sifat",
+        "ipa": "ˈpraɪər",
+        "uz": "oldingi, ilgari",
+        "example": "No prior experience is needed for this job.",
+        "exampleUz": "Bu ishga oldingi tajriba shart emas."
+      },
+      {
+        "en": "research",
+        "type": "ot",
+        "ipa": "ˈriːsɜːrtʃ",
+        "uz": "tadqiqot",
+        "example": "Her research is about sleep and memory.",
+        "exampleUz": "Uning tadqiqoti uyqu va xotira haqida."
+      },
+      {
+        "en": "variety",
+        "type": "ot",
+        "ipa": "vəˈraɪəti",
+        "uz": "xilma-xillik, turli xil",
+        "example": "The market has a wide variety of fruit.",
+        "exampleUz": "Bozorda turli xil mevalar bor."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 16,
+    "words": [
+      {
+        "en": "altogether",
+        "type": "ravish",
+        "ipa": "ɔːltəˈgeðər",
+        "uz": "butunlay, umuman",
+        "example": "The old road has disappeared altogether.",
+        "exampleUz": "Eski yo'l butunlay yo'q bo'lib ketgan."
+      },
+      {
+        "en": "bind",
+        "type": "fe'l",
+        "ipa": "baɪnd",
+        "uz": "bog'lamoq, birlashtirmoq",
+        "example": "Bind the papers together with a string.",
+        "exampleUz": "Qog'ozlarni ip bilan bog'lab qo'ying."
+      },
+      {
+        "en": "bruise",
+        "type": "ot",
+        "ipa": "bruːz",
+        "uz": "ko'kargan joy, lat",
+        "example": "I have a big bruise on my leg.",
+        "exampleUz": "Oyog'imda katta ko'kargan joy bor."
+      },
+      {
+        "en": "custom",
+        "type": "ot",
+        "ipa": "ˈkʌstəm",
+        "uz": "urf-odat, an'ana",
+        "example": "It is our custom to offer tea to guests.",
+        "exampleUz": "Mehmonga choy tutish bizning urf-odatimiz."
+      },
+      {
+        "en": "disobedient",
+        "type": "sifat",
+        "ipa": "dɪsəˈbiːdiənt",
+        "uz": "itoatsiz, gapga kirmaydigan",
+        "example": "The disobedient child ran into the street.",
+        "exampleUz": "Gapga kirmaydigan bola ko'chaga yugurib chiqdi."
+      },
+      {
+        "en": "foresee",
+        "type": "fe'l",
+        "ipa": "fɔːrˈsiː",
+        "uz": "oldindan ko'rmoq, oldindan bilmoq",
+        "example": "Nobody could foresee such a cold spring.",
+        "exampleUz": "Bunday sovuq bahorni hech kim oldindan bila olmasdi."
+      },
+      {
+        "en": "glimpse",
+        "type": "fe'l",
+        "ipa": "glɪmps",
+        "uz": "ko'zi tushmoq, bir ko'rib qolmoq",
+        "example": "I glimpsed a deer between the trees.",
+        "exampleUz": "Daraxtlar orasida bug'uga ko'zim tushib qoldi."
+      },
+      {
+        "en": "hoop",
+        "type": "ot",
+        "ipa": "huːp",
+        "uz": "halqa, chambar",
+        "example": "The lion jumped through a hoop of fire.",
+        "exampleUz": "Sher olovli halqadan sakrab o'tdi."
+      },
+      {
+        "en": "misfortune",
+        "type": "ot",
+        "ipa": "mɪsˈfɔːrtʃən",
+        "uz": "baxtsizlik, omadsizlik",
+        "example": "He had the misfortune to lose his job in winter.",
+        "exampleUz": "Uning boshiga qishda ishidan ayrilish baxtsizligi tushdi."
+      },
+      {
+        "en": "negative",
+        "type": "sifat",
+        "ipa": "ˈnegətɪv",
+        "uz": "salbiy, yomon",
+        "example": "Negative thoughts can make you tired.",
+        "exampleUz": "Salbiy fikrlar odamni charchatishi mumkin."
+      },
+      {
+        "en": "per",
+        "type": "ko'makchi",
+        "ipa": "pɜːr",
+        "uz": "har bir, boshiga",
+        "example": "The tickets cost ten dollars per person.",
+        "exampleUz": "Chipta har bir kishiga o'n dollar turadi."
+      },
+      {
+        "en": "plead",
+        "type": "fe'l",
+        "ipa": "pliːd",
+        "uz": "yolvormoq, o'tinmoq",
+        "example": "He pleaded with the guard to let him in.",
+        "exampleUz": "U qorovulga ichkariga kiritishini so'rab yolvordi."
+      },
+      {
+        "en": "rip",
+        "type": "fe'l",
+        "ipa": "rɪp",
+        "uz": "yirtmoq",
+        "example": "I ripped my shirt on a nail.",
+        "exampleUz": "Ko'ylagimni mixga ilintirib yirtib oldim."
+      },
+      {
+        "en": "sake",
+        "type": "ot",
+        "ipa": "seɪk",
+        "uz": "xotir, manfaat (uchun)",
+        "example": "They moved to the village for the sake of their health.",
+        "exampleUz": "Ular sog'lig'i uchun qishloqqa ko'chib o'tishdi."
+      },
+      {
+        "en": "scrape",
+        "type": "fe'l",
+        "ipa": "skreɪp",
+        "uz": "qirmoq, tirnamoq",
+        "example": "Scrape the mud off your shoes before you come in.",
+        "exampleUz": "Kirishdan oldin oyoq kiyimingizdagi loyni qirib tashlang."
+      },
+      {
+        "en": "source",
+        "type": "ot",
+        "ipa": "sɔːrs",
+        "uz": "manba",
+        "example": "The sun is the main source of energy on Earth.",
+        "exampleUz": "Quyosh Yerdagi asosiy energiya manbai."
+      },
+      {
+        "en": "stern",
+        "type": "sifat",
+        "ipa": "stɜːrn",
+        "uz": "qattiqqo'l, jiddiy",
+        "example": "Our math teacher is stern but fair.",
+        "exampleUz": "Matematika o'qituvchimiz qattiqqo'l, lekin adolatli."
+      },
+      {
+        "en": "stitch",
+        "type": "fe'l",
+        "ipa": "stɪtʃ",
+        "uz": "tikmoq",
+        "example": "Grandma stitched a button onto my coat.",
+        "exampleUz": "Buvim paltomga tugma tikib qo'ydi."
+      },
+      {
+        "en": "thump",
+        "type": "ot",
+        "ipa": "θʌmp",
+        "uz": "gup etgan ovoz, gursillash",
+        "example": "The book fell on the floor with a thump.",
+        "exampleUz": "Kitob \"gup\" etib yerga tushdi."
+      },
+      {
+        "en": "vehement",
+        "type": "sifat",
+        "ipa": "ˈviːəmənt",
+        "uz": "qizg'in, jo'shqin, g'azabli",
+        "example": "There was a vehement argument at the meeting.",
+        "exampleUz": "Yig'ilishda qizg'in tortishuv bo'ldi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 17,
+    "words": [
+      {
+        "en": "civilization",
+        "type": "ot",
+        "ipa": "sɪvəlɪˈzeɪʃən",
+        "uz": "sivilizatsiya, tamaddun",
+        "example": "Ancient Egypt was a great civilization.",
+        "exampleUz": "Qadimgi Misr buyuk sivilizatsiya edi."
+      },
+      {
+        "en": "convenient",
+        "type": "sifat",
+        "ipa": "kənˈviːnjənt",
+        "uz": "qulay",
+        "example": "Online shopping is quick and convenient.",
+        "exampleUz": "Internetdan xarid qilish tez va qulay."
+      },
+      {
+        "en": "den",
+        "type": "ot",
+        "ipa": "den",
+        "uz": "in, uya",
+        "example": "The bear sleeps in its den all winter.",
+        "exampleUz": "Ayiq qish bo'yi inida uxlaydi."
+      },
+      {
+        "en": "dew",
+        "type": "ot",
+        "ipa": "duː",
+        "uz": "shudring",
+        "example": "In the morning, the grass was wet with dew.",
+        "exampleUz": "Ertalab maysa shudringdan nam edi."
+      },
+      {
+        "en": "drastic",
+        "type": "sifat",
+        "ipa": "ˈdræstɪk",
+        "uz": "keskin, tub",
+        "example": "The doctor told him to make drastic changes to his diet.",
+        "exampleUz": "Shifokor unga ovqatlanishini tubdan o'zgartirishni aytdi."
+      },
+      {
+        "en": "exit",
+        "type": "fe'l",
+        "ipa": "ˈegzɪt",
+        "uz": "chiqmoq, chiqib ketmoq",
+        "example": "Everyone exited the building when the alarm rang.",
+        "exampleUz": "Signal chalinganda hamma binodan chiqib ketdi."
+      },
+      {
+        "en": "flock",
+        "type": "ot",
+        "ipa": "flɑːk",
+        "uz": "suruv, gala, poda",
+        "example": "A flock of sheep blocked the road.",
+        "exampleUz": "Bir suruv qo'y yo'lni to'sib qo'ydi."
+      },
+      {
+        "en": "fold",
+        "type": "fe'l",
+        "ipa": "foʊld",
+        "uz": "buklamoq, taxlamoq",
+        "example": "Fold your clothes and put them in the wardrobe.",
+        "exampleUz": "Kiyimlaringizni taxlab, shkafga qo'ying."
+      },
+      {
+        "en": "lid",
+        "type": "ot",
+        "ipa": "lɪd",
+        "uz": "qopqoq",
+        "example": "Put the lid on the pot so the soup stays hot.",
+        "exampleUz": "Sho'rva sovimasligi uchun qozon qopqog'ini yoping."
+      },
+      {
+        "en": "loom",
+        "type": "fe'l",
+        "ipa": "luːm",
+        "uz": "ko'zga tashlanib turmoq, vahima bilan ko'tarilmoq",
+        "example": "Dark mountains loomed in front of us.",
+        "exampleUz": "Oldimizda qorong'i tog'lar vahimali ko'rinib turardi."
+      },
+      {
+        "en": "mighty",
+        "type": "sifat",
+        "ipa": "ˈmaɪti",
+        "uz": "qudratli, zabardast",
+        "example": "Amir Temur was a mighty ruler.",
+        "exampleUz": "Amir Temur qudratli hukmdor bo'lgan."
+      },
+      {
+        "en": "mushroom",
+        "type": "ot",
+        "ipa": "ˈmʌʃruːm",
+        "uz": "qo'ziqorin",
+        "example": "We found a big white mushroom in the forest.",
+        "exampleUz": "O'rmondan katta oq qo'ziqorin topdik."
+      },
+      {
+        "en": "native",
+        "type": "sifat",
+        "ipa": "ˈneɪtɪv",
+        "uz": "mahalliy, tub",
+        "example": "The native people know every path in the jungle.",
+        "exampleUz": "Mahalliy xalq o'rmondagi har bir so'qmoqni biladi."
+      },
+      {
+        "en": "poison",
+        "type": "ot",
+        "ipa": "ˈpɔɪzən",
+        "uz": "zahar",
+        "example": "Keep the rat poison away from children.",
+        "exampleUz": "Kalamush zaharini bolalardan uzoqda saqlang."
+      },
+      {
+        "en": "reed",
+        "type": "ot",
+        "ipa": "riːd",
+        "uz": "qamish",
+        "example": "Tall reeds grow along the edge of the lake.",
+        "exampleUz": "Ko'l qirg'og'ida baland qamishlar o'sadi."
+      },
+      {
+        "en": "shield",
+        "type": "fe'l",
+        "ipa": "ʃiːld",
+        "uz": "himoya qilmoq, to'smoq",
+        "example": "The big umbrella shielded us from the rain.",
+        "exampleUz": "Katta soyabon bizni yomg'irdan himoya qildi."
+      },
+      {
+        "en": "stormy",
+        "type": "sifat",
+        "ipa": "ˈstɔːrmi",
+        "uz": "bo'ronli",
+        "example": "Fishermen stay at home in stormy weather.",
+        "exampleUz": "Bo'ronli havoda baliqchilar uyda qoladi."
+      },
+      {
+        "en": "sway",
+        "type": "fe'l",
+        "ipa": "sweɪ",
+        "uz": "chayqalmoq, tebranmoq",
+        "example": "The trees swayed gently in the wind.",
+        "exampleUz": "Daraxtlar shamolda ohista chayqalardi."
+      },
+      {
+        "en": "urban",
+        "type": "sifat",
+        "ipa": "ˈɜːrbən",
+        "uz": "shahar, shaharga oid",
+        "example": "Urban life is faster than life in the village.",
+        "exampleUz": "Shahar hayoti qishloq hayotidan shiddatliroq."
+      },
+      {
+        "en": "wade",
+        "type": "fe'l",
+        "ipa": "weɪd",
+        "uz": "kechib o'tmoq, suvda yurmoq",
+        "example": "We took off our shoes and waded across the stream.",
+        "exampleUz": "Oyoq kiyimimizni yechib, soyni kechib o'tdik."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 18,
+    "words": [
+      {
+        "en": "accent",
+        "type": "ot",
+        "ipa": "ˈæksent",
+        "uz": "talaffuz, urg'u, aksent",
+        "example": "She speaks English with a British accent.",
+        "exampleUz": "U ingliz tilida britancha talaffuz bilan gapiradi."
+      },
+      {
+        "en": "barber",
+        "type": "ot",
+        "ipa": "ˈbɑːrbər",
+        "uz": "sartarosh",
+        "example": "The barber cut my hair too short.",
+        "exampleUz": "Sartarosh sochimni juda kalta qilib oldi."
+      },
+      {
+        "en": "basement",
+        "type": "ot",
+        "ipa": "ˈbeɪsmənt",
+        "uz": "yerto'la",
+        "example": "We keep our winter food in the basement.",
+        "exampleUz": "Qishki oziq-ovqatni yerto'lada saqlaymiz."
+      },
+      {
+        "en": "blank",
+        "type": "sifat",
+        "ipa": "blæŋk",
+        "uz": "bo'sh, toza (yozuvsiz)",
+        "example": "Write your name on a blank sheet of paper.",
+        "exampleUz": "Ismingizni bo'sh qog'ozga yozing."
+      },
+      {
+        "en": "blink",
+        "type": "fe'l",
+        "ipa": "blɪŋk",
+        "uz": "ko'z qirpimoq, pirpiratmoq",
+        "example": "He blinked in the bright light.",
+        "exampleUz": "U yorug' chiroqdan ko'zini pirpiratdi."
+      },
+      {
+        "en": "choir",
+        "type": "ot",
+        "ipa": "ˈkwaɪər",
+        "uz": "xor",
+        "example": "My sister sings in the school choir.",
+        "exampleUz": "Singlim maktab xorida kuylaydi."
+      },
+      {
+        "en": "comic",
+        "type": "sifat",
+        "ipa": "ˈkɑːmɪk",
+        "uz": "kulgili, hajviy",
+        "example": "Everyone laughed at the comic ending of the play.",
+        "exampleUz": "Spektaklning kulgili yakunidan hamma kuldi."
+      },
+      {
+        "en": "complicate",
+        "type": "fe'l",
+        "ipa": "ˈkɑːmpləkeɪt",
+        "uz": "murakkablashtirmoq, qiyinlashtirmoq",
+        "example": "Don't complicate a simple problem.",
+        "exampleUz": "Oddiy masalani murakkablashtirmang."
+      },
+      {
+        "en": "decline",
+        "type": "fe'l",
+        "ipa": "dɪˈklaɪn",
+        "uz": "rad etmoq, voz kechmoq",
+        "example": "She politely declined the invitation.",
+        "exampleUz": "U taklifni xushmuomalalik bilan rad etdi."
+      },
+      {
+        "en": "errand",
+        "type": "ot",
+        "ipa": "ˈerənd",
+        "uz": "yumush, topshiriq",
+        "example": "Mom sent me on an errand to the shop.",
+        "exampleUz": "Onam meni bir yumush bilan do'konga jo'natdi."
+      },
+      {
+        "en": "glove",
+        "type": "ot",
+        "ipa": "glʌv",
+        "uz": "qo'lqop",
+        "example": "I lost one glove on the bus.",
+        "exampleUz": "Avtobusda bir poy qo'lqopimni yo'qotdim."
+      },
+      {
+        "en": "hermit",
+        "type": "ot",
+        "ipa": "ˈhɜːrmət",
+        "uz": "tarkidunyo, yolg'iz yashovchi",
+        "example": "The hermit lived alone in a cave.",
+        "exampleUz": "Tarkidunyo g'orda yolg'iz yashardi."
+      },
+      {
+        "en": "justly",
+        "type": "ravish",
+        "ipa": "ˈdʒʌstli",
+        "uz": "adolatli ravishda, haqqoniy",
+        "example": "The judge treated everyone justly.",
+        "exampleUz": "Sudya hammaga adolatli munosabatda bo'ldi."
+      },
+      {
+        "en": "leather",
+        "type": "ot",
+        "ipa": "ˈleðər",
+        "uz": "teri, charm",
+        "example": "These boots are made of real leather.",
+        "exampleUz": "Bu etik haqiqiy charmdan tikilgan."
+      },
+      {
+        "en": "ponder",
+        "type": "fe'l",
+        "ipa": "ˈpɑːndər",
+        "uz": "o'ylanmoq, mulohaza qilmoq",
+        "example": "He pondered the question for a long time.",
+        "exampleUz": "U savol ustida uzoq o'ylandi."
+      },
+      {
+        "en": "reserve",
+        "type": "fe'l",
+        "ipa": "rɪˈzɜːrv",
+        "uz": "band qilmoq, saqlab qo'ymoq",
+        "example": "Dad reserved two hotel rooms for our holiday.",
+        "exampleUz": "Dadam ta'tilimiz uchun mehmonxonadan ikkita xona band qildi."
+      },
+      {
+        "en": "script",
+        "type": "ot",
+        "ipa": "skrɪpt",
+        "uz": "ssenariy, matn",
+        "example": "The actors read the script before filming.",
+        "exampleUz": "Aktyorlar suratga olishdan oldin ssenariyni o'qib chiqishdi."
+      },
+      {
+        "en": "search",
+        "type": "fe'l",
+        "ipa": "sɜːrtʃ",
+        "uz": "qidirmoq",
+        "example": "We searched the whole house for the keys.",
+        "exampleUz": "Kalitlarni topish uchun butun uyni qidirdik."
+      },
+      {
+        "en": "slam",
+        "type": "fe'l",
+        "ipa": "slæm",
+        "uz": "qarsillatib yopmoq",
+        "example": "He was angry and slammed the door.",
+        "exampleUz": "U jahl bilan eshikni qarsillatib yopdi."
+      },
+      {
+        "en": "staircase",
+        "type": "ot",
+        "ipa": "ˈsterkeɪs",
+        "uz": "zinapoya",
+        "example": "We ran up the staircase because the lift was broken.",
+        "exampleUz": "Lift buzilgani uchun zinapoyadan yugurib chiqdik."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 19,
+    "words": [
+      {
+        "en": "afflicted",
+        "type": "sifat",
+        "ipa": "əˈflɪktɪd",
+        "uz": "azob chekayotgan, giriftor",
+        "example": "Doctors brought medicine to the afflicted families.",
+        "exampleUz": "Shifokorlar azob chekayotgan oilalarga dori olib kelishdi."
+      },
+      {
+        "en": "aisle",
+        "type": "ot",
+        "ipa": "aɪl",
+        "uz": "yo'lak, o'tish joyi",
+        "example": "I prefer an aisle seat on a plane.",
+        "exampleUz": "Samolyotda yo'lak tomondagi joyni afzal ko'raman."
+      },
+      {
+        "en": "atmosphere",
+        "type": "ot",
+        "ipa": "ˈætməsfɪr",
+        "uz": "atmosfera",
+        "example": "The Earth's atmosphere protects us from the sun.",
+        "exampleUz": "Yer atmosferasi bizni quyoshdan himoya qiladi."
+      },
+      {
+        "en": "author",
+        "type": "ot",
+        "ipa": "ˈɔːθər",
+        "uz": "muallif",
+        "example": "The author has written more than twenty books.",
+        "exampleUz": "Muallif yigirmadan ortiq kitob yozgan."
+      },
+      {
+        "en": "breakdown",
+        "type": "ot",
+        "ipa": "ˈbreɪkdaʊn",
+        "uz": "buzilish, nosozlik",
+        "example": "We were late because of a breakdown on the road.",
+        "exampleUz": "Yo'lda mashina buzilib qolgani uchun kechikdik."
+      },
+      {
+        "en": "cargo",
+        "type": "ot",
+        "ipa": "ˈkɑːrgoʊ",
+        "uz": "yuk",
+        "example": "The ship carries cargo from China.",
+        "exampleUz": "Kema Xitoydan yuk tashiydi."
+      },
+      {
+        "en": "chapter",
+        "type": "ot",
+        "ipa": "ˈtʃæptər",
+        "uz": "bob",
+        "example": "I read one chapter every night.",
+        "exampleUz": "Har kecha bir bob o'qiyman."
+      },
+      {
+        "en": "connect",
+        "type": "fe'l",
+        "ipa": "kəˈnekt",
+        "uz": "ulamoq, bog'lamoq",
+        "example": "A new bridge connects the two villages.",
+        "exampleUz": "Yangi ko'prik ikki qishloqni bog'laydi."
+      },
+      {
+        "en": "etc.",
+        "type": "qisqartma",
+        "ipa": "etˈsetərə",
+        "uz": "va hokazo",
+        "example": "We bought apples, grapes, melons, etc.",
+        "exampleUz": "Olma, uzum, qovun va hokazolarni sotib oldik."
+      },
+      {
+        "en": "flip",
+        "type": "fe'l",
+        "ipa": "flɪp",
+        "uz": "bosmoq (kalitni), yoqib-o'chirmoq",
+        "example": "She flipped the switch, and the light came on.",
+        "exampleUz": "U kalitni bosgan edi, chiroq yondi."
+      },
+      {
+        "en": "idle",
+        "type": "sifat",
+        "ipa": "ˈaɪdəl",
+        "uz": "bekorchi, bo'sh",
+        "example": "The machines stood idle during the holiday.",
+        "exampleUz": "Bayramda dastgohlar bo'sh turdi."
+      },
+      {
+        "en": "notify",
+        "type": "fe'l",
+        "ipa": "ˈnoʊtəfaɪ",
+        "uz": "xabardor qilmoq, ma'lum qilmoq",
+        "example": "Please notify us if you change your address.",
+        "exampleUz": "Manzilingiz o'zgarsa, bizni xabardor qiling."
+      },
+      {
+        "en": "pea",
+        "type": "ot",
+        "ipa": "piː",
+        "uz": "no'xat",
+        "example": "Add a cup of peas to the soup.",
+        "exampleUz": "Sho'rvaga bir piyola no'xat soling."
+      },
+      {
+        "en": "raisin",
+        "type": "ot",
+        "ipa": "ˈreɪzɪn",
+        "uz": "mayiz",
+        "example": "Uzbek plov often has raisins in it.",
+        "exampleUz": "O'zbek oshiga ko'pincha mayiz solinadi."
+      },
+      {
+        "en": "retain",
+        "type": "fe'l",
+        "ipa": "rɪˈteɪn",
+        "uz": "saqlab qolmoq",
+        "example": "Thick walls retain heat in winter.",
+        "exampleUz": "Qalin devorlar qishda issiqlikni saqlab qoladi."
+      },
+      {
+        "en": "state",
+        "type": "fe'l",
+        "ipa": "steɪt",
+        "uz": "bayon qilmoq, ta'kidlamoq",
+        "example": "The witness stated that he had seen the car.",
+        "exampleUz": "Guvoh mashinani ko'rganini bayon qildi."
+      },
+      {
+        "en": "tray",
+        "type": "ot",
+        "ipa": "treɪ",
+        "uz": "patnis",
+        "example": "The waiter carried six cups on a tray.",
+        "exampleUz": "Ofitsiant patnisda oltita piyola olib kelardi."
+      },
+      {
+        "en": "unfortunate",
+        "type": "sifat",
+        "ipa": "ənˈfɔːrtʃənət",
+        "uz": "baxtsiz, afsuslanarli",
+        "example": "It was unfortunate that it rained on their wedding day.",
+        "exampleUz": "Afsuski, ularning to'yi kuni yomg'ir yog'di."
+      },
+      {
+        "en": "vivid",
+        "type": "sifat",
+        "ipa": "ˈvɪvəd",
+        "uz": "yorqin, jonli",
+        "example": "I have vivid memories of my first day at school.",
+        "exampleUz": "Maktabdagi birinchi kunim yorqin esimda qolgan."
+      },
+      {
+        "en": "vomit",
+        "type": "fe'l",
+        "ipa": "ˈvɑːmət",
+        "uz": "qusmoq",
+        "example": "The child vomited after eating bad fish.",
+        "exampleUz": "Bola aynigan baliq yeb qusdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 20,
+    "words": [
+      {
+        "en": "betray",
+        "type": "fe'l",
+        "ipa": "bɪˈtreɪ",
+        "uz": "xiyonat qilmoq, sotmoq",
+        "example": "He betrayed his friend for money.",
+        "exampleUz": "U pul uchun do'stiga xiyonat qildi."
+      },
+      {
+        "en": "blast",
+        "type": "ot",
+        "ipa": "blæst",
+        "uz": "portlash ovozi, gumburlash",
+        "example": "The blast broke all the windows on the street.",
+        "exampleUz": "Portlash ko'chadagi hamma derazalarni sindirdi."
+      },
+      {
+        "en": "bracelet",
+        "type": "ot",
+        "ipa": "ˈbreɪslət",
+        "uz": "bilaguzuk",
+        "example": "She wears a gold bracelet on her left hand.",
+        "exampleUz": "U chap qo'liga tilla bilaguzuk taqadi."
+      },
+      {
+        "en": "cease",
+        "type": "fe'l",
+        "ipa": "siːs",
+        "uz": "to'xtamoq, barham topmoq",
+        "example": "The rain ceased, and the sun came out.",
+        "exampleUz": "Yomg'ir to'xtab, quyosh chiqdi."
+      },
+      {
+        "en": "choke",
+        "type": "fe'l",
+        "ipa": "tʃoʊk",
+        "uz": "bo'g'ilmoq, tomog'iga tiqilmoq",
+        "example": "Eat slowly, or you will choke on the meat.",
+        "exampleUz": "Sekin yeng, bo'lmasa go'sht tomog'ingizga tiqiladi."
+      },
+      {
+        "en": "civil",
+        "type": "sifat",
+        "ipa": "ˈsɪvəl",
+        "uz": "fuqarolik, ichki",
+        "example": "The civil war divided the country into two parts.",
+        "exampleUz": "Fuqarolar urushi mamlakatni ikkiga bo'lib yubordi."
+      },
+      {
+        "en": "comment",
+        "type": "fe'l",
+        "ipa": "ˈkɑːment",
+        "uz": "izoh bermoq, fikr bildirmoq",
+        "example": "The minister refused to comment on the news.",
+        "exampleUz": "Vazir bu yangilikka izoh berishdan bosh tortdi."
+      },
+      {
+        "en": "cross",
+        "type": "fe'l",
+        "ipa": "krɔːs",
+        "uz": "kesib o'tmoq",
+        "example": "Look both ways before you cross the street.",
+        "exampleUz": "Ko'chani kesib o'tishdan oldin ikki tomonga qarang."
+      },
+      {
+        "en": "dent",
+        "type": "ot",
+        "ipa": "dent",
+        "uz": "pachoq joy, o'yiq",
+        "example": "There is a small dent in the car door.",
+        "exampleUz": "Mashina eshigida kichkina pachoq joy bor."
+      },
+      {
+        "en": "distrust",
+        "type": "fe'l",
+        "ipa": "dɪˈstrʌst",
+        "uz": "ishonmaslik",
+        "example": "Many people distrust news from social media.",
+        "exampleUz": "Ko'p odamlar ijtimoiy tarmoqdagi xabarlarga ishonmaydi."
+      },
+      {
+        "en": "fort",
+        "type": "ot",
+        "ipa": "fɔːrt",
+        "uz": "qal'a, istehkom",
+        "example": "The soldiers defended the fort for a month.",
+        "exampleUz": "Askarlar qal'ani bir oy himoya qilishdi."
+      },
+      {
+        "en": "found",
+        "type": "fe'l",
+        "ipa": "faʊnd",
+        "uz": "asos solmoq, tashkil qilmoq",
+        "example": "He founded the company with his brother.",
+        "exampleUz": "U kompaniyaga ukasi bilan birga asos solgan."
+      },
+      {
+        "en": "lining",
+        "type": "ot",
+        "ipa": "ˈlaɪnɪŋ",
+        "uz": "astar",
+        "example": "My coat has a warm silk lining.",
+        "exampleUz": "Paltomning astari issiq ipakdan."
+      },
+      {
+        "en": "mass",
+        "type": "ot",
+        "ipa": "mæs",
+        "uz": "ko'plab, juda ko'p miqdor",
+        "example": "A mass of people waited outside the stadium.",
+        "exampleUz": "Stadion oldida juda ko'p odam kutib turardi."
+      },
+      {
+        "en": "pray",
+        "type": "fe'l",
+        "ipa": "preɪ",
+        "uz": "ibodat qilmoq, duo qilmoq",
+        "example": "She prays for her children every day.",
+        "exampleUz": "U har kuni farzandlarini duo qiladi."
+      },
+      {
+        "en": "rife",
+        "type": "sifat",
+        "ipa": "raɪf",
+        "uz": "keng tarqalgan, to'la (yomon narsaga)",
+        "example": "The city was rife with disease after the war.",
+        "exampleUz": "Urushdan keyin shaharda kasallik keng tarqalgan edi."
+      },
+      {
+        "en": "sole",
+        "type": "sifat",
+        "ipa": "soʊl",
+        "uz": "yagona",
+        "example": "He was the sole survivor of the accident.",
+        "exampleUz": "U avariyada omon qolgan yagona odam edi."
+      },
+      {
+        "en": "sweep",
+        "type": "fe'l",
+        "ipa": "swiːp",
+        "uz": "supurmoq",
+        "example": "I sweep the yard every morning.",
+        "exampleUz": "Har kuni ertalab hovlini supuraman."
+      },
+      {
+        "en": "treachery",
+        "type": "ot",
+        "ipa": "ˈtretʃəri",
+        "uz": "xoinlik, sotqinlik",
+        "example": "The king punished the general for his treachery.",
+        "exampleUz": "Podshoh sarkardani xoinligi uchun jazoladi."
+      },
+      {
+        "en": "tuck",
+        "type": "fe'l",
+        "ipa": "tʌk",
+        "uz": "tiqmoq, joylamoq",
+        "example": "He tucked the letter into his pocket.",
+        "exampleUz": "U xatni cho'ntagiga tiqib qo'ydi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 21,
+    "words": [
+      {
+        "en": "background",
+        "type": "ot",
+        "ipa": "ˈbækgraʊnd",
+        "uz": "tajriba va ma'lumot, kelib chiqish",
+        "example": "She has a background in medicine.",
+        "exampleUz": "Uning tibbiyot sohasida tajribasi bor."
+      },
+      {
+        "en": "bait",
+        "type": "ot",
+        "ipa": "beɪt",
+        "uz": "xo'rak, qarmoq yemi",
+        "example": "We used worms as bait to catch fish.",
+        "exampleUz": "Baliq tutish uchun qarmoqqa chuvalchangni yem qildik."
+      },
+      {
+        "en": "chronicle",
+        "type": "fe'l",
+        "ipa": "ˈkrɑːnɪkəl",
+        "uz": "qayd etmoq, yilnomaga yozmoq",
+        "example": "The book chronicles the life of a great scientist.",
+        "exampleUz": "Kitobda buyuk olimning hayoti qayd etilgan."
+      },
+      {
+        "en": "copper",
+        "type": "ot",
+        "ipa": "ˈkɑːpər",
+        "uz": "mis",
+        "example": "Electric wires are usually made of copper.",
+        "exampleUz": "Elektr simlari odatda misdan qilinadi."
+      },
+      {
+        "en": "disease",
+        "type": "ot",
+        "ipa": "dɪˈziːz",
+        "uz": "kasallik",
+        "example": "Doctors are looking for a cure for the disease.",
+        "exampleUz": "Shifokorlar bu kasallikka davo izlashyapti."
+      },
+      {
+        "en": "folklore",
+        "type": "ot",
+        "ipa": "ˈfoʊklɔːr",
+        "uz": "folklor, xalq og'zaki ijodi",
+        "example": "Nasreddin is a popular hero of Uzbek folklore.",
+        "exampleUz": "Nasriddin Afandi o'zbek folklorining sevimli qahramoni."
+      },
+      {
+        "en": "infect",
+        "type": "fe'l",
+        "ipa": "ɪnˈfekt",
+        "uz": "yuqtirmoq",
+        "example": "Stay at home so you don't infect other people.",
+        "exampleUz": "Boshqalarga yuqtirmaslik uchun uyda qoling."
+      },
+      {
+        "en": "itch",
+        "type": "fe'l",
+        "ipa": "ɪtʃ",
+        "uz": "qichimoq",
+        "example": "My arm itches where the mosquito bit me.",
+        "exampleUz": "Chivin chaqqan joyda qo'lim qichiyapti."
+      },
+      {
+        "en": "literature",
+        "type": "ot",
+        "ipa": "ˈlɪtərətʃər",
+        "uz": "adabiyot",
+        "example": "We read poems by Navoi in our literature class.",
+        "exampleUz": "Adabiyot darsida Navoiyning she'rlarini o'qiymiz."
+      },
+      {
+        "en": "millennium",
+        "type": "ot",
+        "ipa": "məˈleniəm",
+        "uz": "ming yillik",
+        "example": "People celebrated the start of the new millennium in 2000.",
+        "exampleUz": "2000-yilda odamlar yangi ming yillik boshlanishini nishonlashdi."
+      },
+      {
+        "en": "myth",
+        "type": "ot",
+        "ipa": "mɪθ",
+        "uz": "afsona, mif",
+        "example": "There is a Greek myth about a man who flew too near the sun.",
+        "exampleUz": "Quyoshga juda yaqin uchgan odam haqida yunon afsonasi bor."
+      },
+      {
+        "en": "relate",
+        "type": "fe'l",
+        "ipa": "rɪˈleɪt",
+        "uz": "bog'liq bo'lmoq, aloqador bo'lmoq",
+        "example": "Your answer doesn't relate to my question.",
+        "exampleUz": "Javobingiz savolimga aloqador emas."
+      },
+      {
+        "en": "religion",
+        "type": "ot",
+        "ipa": "rɪˈlɪdʒən",
+        "uz": "din",
+        "example": "Islam is the main religion in Uzbekistan.",
+        "exampleUz": "O'zbekistonda asosiy din islom."
+      },
+      {
+        "en": "sum",
+        "type": "ot",
+        "ipa": "sʌm",
+        "uz": "summa, miqdor",
+        "example": "He paid a large sum of money for the painting.",
+        "exampleUz": "U bu rasmga katta summa to'ladi."
+      },
+      {
+        "en": "teller",
+        "type": "ot",
+        "ipa": "ˈtelər",
+        "uz": "kassir (bankda)",
+        "example": "The bank teller counted the money twice.",
+        "exampleUz": "Bank kassiri pulni ikki marta sanadi."
+      },
+      {
+        "en": "trustworthy",
+        "type": "sifat",
+        "ipa": "ˈtrʌstwɜːrði",
+        "uz": "ishonchli",
+        "example": "You can tell her everything, she is trustworthy.",
+        "exampleUz": "Unga hamma narsani aytishingiz mumkin, u ishonchli."
+      },
+      {
+        "en": "update",
+        "type": "fe'l",
+        "ipa": "əpˈdeɪt",
+        "uz": "yangilamoq",
+        "example": "I update the apps on my phone every week.",
+        "exampleUz": "Telefonimdagi ilovalarni har hafta yangilayman."
+      },
+      {
+        "en": "vein",
+        "type": "ot",
+        "ipa": "veɪn",
+        "uz": "vena, tomir",
+        "example": "Veins carry blood back to the heart.",
+        "exampleUz": "Venalar qonni yurakka qaytaradi."
+      },
+      {
+        "en": "venom",
+        "type": "ot",
+        "ipa": "ˈvenəm",
+        "uz": "zahar (ilon, hasharot)",
+        "example": "The venom of this snake can kill a horse.",
+        "exampleUz": "Bu ilonning zahari otni ham o'ldirishi mumkin."
+      },
+      {
+        "en": "promote",
+        "type": "fe'l",
+        "ipa": "prəˈmoʊt",
+        "uz": "lavozimini oshirmoq, ko'tarmoq",
+        "example": "She was promoted to manager last month.",
+        "exampleUz": "O'tgan oy uning lavozimini oshirib, menejer qilishdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 22,
+    "words": [
+      {
+        "en": "charity",
+        "type": "ot",
+        "ipa": "ˈtʃerɪti",
+        "uz": "xayriya, saxovat",
+        "example": "She gives part of her salary to charity.",
+        "exampleUz": "U maoshining bir qismini xayriyaga beradi."
+      },
+      {
+        "en": "commerce",
+        "type": "ot",
+        "ipa": "ˈkɑːmərs",
+        "uz": "savdo, tijorat",
+        "example": "The Silk Road was a famous route of commerce.",
+        "exampleUz": "Ipak yo'li mashhur savdo yo'li bo'lgan."
+      },
+      {
+        "en": "condemn",
+        "type": "fe'l",
+        "ipa": "kənˈdem",
+        "uz": "hukm qilmoq, mahkum etmoq",
+        "example": "The thieves were condemned to life in prison.",
+        "exampleUz": "O'g'rilar umrbod qamoqqa hukm qilindi."
+      },
+      {
+        "en": "cozy",
+        "type": "sifat",
+        "ipa": "ˈkoʊzi",
+        "uz": "shinam, qulay",
+        "example": "We spent the evening in a cozy cafe.",
+        "exampleUz": "Oqshomni shinam kafeda o'tkazdik."
+      },
+      {
+        "en": "deplete",
+        "type": "fe'l",
+        "ipa": "dɪˈpliːt",
+        "uz": "tugatmoq, sarflab bitirmoq",
+        "example": "The long trip depleted our food and water.",
+        "exampleUz": "Uzoq safar suv va oziq-ovqatimizni tugatdi."
+      },
+      {
+        "en": "economy",
+        "type": "ot",
+        "ipa": "ɪˈkɑːnəmi",
+        "uz": "iqtisodiyot",
+        "example": "Cotton was once the base of the country's economy.",
+        "exampleUz": "Bir paytlar mamlakat iqtisodiyotining asosi paxta bo'lgan."
+      },
+      {
+        "en": "empire",
+        "type": "ot",
+        "ipa": "ˈempaɪər",
+        "uz": "imperiya",
+        "example": "The Roman Empire lasted for hundreds of years.",
+        "exampleUz": "Rim imperiyasi yuzlab yil hukm surgan."
+      },
+      {
+        "en": "goods",
+        "type": "ot",
+        "ipa": "gʊdz",
+        "uz": "mollar, tovarlar",
+        "example": "Trucks bring goods to the market at night.",
+        "exampleUz": "Yuk mashinalari bozorga mollarni kechasi olib keladi."
+      },
+      {
+        "en": "heed",
+        "type": "fe'l",
+        "ipa": "hiːd",
+        "uz": "quloq solmoq, amal qilmoq",
+        "example": "He didn't heed his doctor's advice.",
+        "exampleUz": "U shifokorning maslahatiga quloq solmadi."
+      },
+      {
+        "en": "hitchhike",
+        "type": "fe'l",
+        "ipa": "ˈhɪtʃhaɪk",
+        "uz": "yo'lovchi mashinalarda sayohat qilmoq, avtostop qilmoq",
+        "example": "They hitchhiked from Bukhara to Khiva.",
+        "exampleUz": "Ular Buxorodan Xivagacha yo'lovchi mashinalarda borishdi."
+      },
+      {
+        "en": "mock",
+        "type": "fe'l",
+        "ipa": "mɑːk",
+        "uz": "masxaralamoq, ustidan kulmoq",
+        "example": "It is wrong to mock people for their mistakes.",
+        "exampleUz": "Odamlarni xatosi uchun masxaralash yaxshi emas."
+      },
+      {
+        "en": "neutral",
+        "type": "sifat",
+        "ipa": "ˈnuːtrəl",
+        "uz": "betaraf, neytral",
+        "example": "Switzerland stayed neutral during the war.",
+        "exampleUz": "Urush paytida Shveytsariya betaraf qoldi."
+      },
+      {
+        "en": "persecute",
+        "type": "fe'l",
+        "ipa": "ˈpɜːrsəkjuːt",
+        "uz": "ta'qib qilmoq, quvg'in qilmoq",
+        "example": "The ruler persecuted people who disagreed with him.",
+        "exampleUz": "Hukmdor o'ziga qarshi chiqqanlarni ta'qib qildi."
+      },
+      {
+        "en": "pity",
+        "type": "ot",
+        "ipa": "ˈpɪti",
+        "uz": "achinish, rahm-shafqat",
+        "example": "She felt pity for the hungry dog.",
+        "exampleUz": "Uning och itga rahmi keldi."
+      },
+      {
+        "en": "reduce",
+        "type": "fe'l",
+        "ipa": "rəˈduːs",
+        "uz": "kamaytirmoq, pasaytirmoq",
+        "example": "Reduce the heat and cook the rice for ten minutes.",
+        "exampleUz": "Olovni pasaytirib, guruchni o'n daqiqa pishiring."
+      },
+      {
+        "en": "scribe",
+        "type": "ot",
+        "ipa": "skraɪb",
+        "uz": "kotib, xattot",
+        "example": "The scribe copied the whole book by hand.",
+        "exampleUz": "Kotib butun kitobni qo'lda ko'chirib chiqdi."
+      },
+      {
+        "en": "temper",
+        "type": "ot",
+        "ipa": "ˈtempər",
+        "uz": "fe'l, jahl",
+        "example": "He has a quick temper, but he forgives easily.",
+        "exampleUz": "Uning jahli tez, lekin darrov kechiradi."
+      },
+      {
+        "en": "throne",
+        "type": "ot",
+        "ipa": "θroʊn",
+        "uz": "taxt",
+        "example": "The young prince sat on his father's throne.",
+        "exampleUz": "Yosh shahzoda otasining taxtiga o'tirdi."
+      },
+      {
+        "en": "unity",
+        "type": "ot",
+        "ipa": "ˈjuːnəti",
+        "uz": "birlik, jipslik",
+        "example": "The team won because of its unity.",
+        "exampleUz": "Jamoa birligi tufayli yutdi."
+      },
+      {
+        "en": "victor",
+        "type": "ot",
+        "ipa": "ˈvɪktər",
+        "uz": "g'olib",
+        "example": "The victor held the cup above his head.",
+        "exampleUz": "G'olib kubokni boshi uzra ko'tardi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 23,
+    "words": [
+      {
+        "en": "accurate",
+        "type": "sifat",
+        "ipa": "ˈækjərət",
+        "uz": "aniq, to'g'ri",
+        "example": "My watch is old, but it is still accurate.",
+        "exampleUz": "Soatim eski, lekin haliyam aniq yuradi."
+      },
+      {
+        "en": "analyze",
+        "type": "fe'l",
+        "ipa": "ˈænəlaɪz",
+        "uz": "tahlil qilmoq",
+        "example": "Scientists analyzed the water from the river.",
+        "exampleUz": "Olimlar daryo suvini tahlil qilishdi."
+      },
+      {
+        "en": "asteroid",
+        "type": "ot",
+        "ipa": "ˈæstərɔɪd",
+        "uz": "asteroid",
+        "example": "A large asteroid passed near the Earth.",
+        "exampleUz": "Yer yaqinidan katta asteroid o'tib ketdi."
+      },
+      {
+        "en": "controversy",
+        "type": "ot",
+        "ipa": "ˈkɑːntrəvɜːrsi",
+        "uz": "bahs-munozara, tortishuv",
+        "example": "The new law caused a lot of controversy.",
+        "exampleUz": "Yangi qonun ko'p bahs-munozaraga sabab bo'ldi."
+      },
+      {
+        "en": "evolve",
+        "type": "fe'l",
+        "ipa": "ɪˈvɑːlv",
+        "uz": "rivojlanmoq, evolyutsiyaga uchramoq",
+        "example": "Phones have evolved quickly over the last twenty years.",
+        "exampleUz": "So'nggi yigirma yilda telefonlar tez rivojlandi."
+      },
+      {
+        "en": "factor",
+        "type": "ot",
+        "ipa": "ˈfæktər",
+        "uz": "omil",
+        "example": "Price is an important factor when I buy clothes.",
+        "exampleUz": "Kiyim olayotganimda narx men uchun muhim omil."
+      },
+      {
+        "en": "genetic",
+        "type": "sifat",
+        "ipa": "dʒəˈnetɪk",
+        "uz": "genetik, irsiy",
+        "example": "Eye color is a genetic trait.",
+        "exampleUz": "Ko'z rangi irsiy belgi."
+      },
+      {
+        "en": "genome",
+        "type": "ot",
+        "ipa": "ˈdʒiːnoʊm",
+        "uz": "genom",
+        "example": "Scientists have read the whole human genome.",
+        "exampleUz": "Olimlar inson genomini to'liq o'qib chiqishgan."
+      },
+      {
+        "en": "identical",
+        "type": "sifat",
+        "ipa": "aɪˈdentɪkəl",
+        "uz": "bir xil, aynan o'xshash",
+        "example": "The twins wore identical dresses.",
+        "exampleUz": "Egizaklar bir xil ko'ylak kiyib olishgan edi."
+      },
+      {
+        "en": "intellectual",
+        "type": "ot",
+        "ipa": "ɪntəˈlektʃuːəl",
+        "uz": "ziyoli, intellektual",
+        "example": "Many writers and intellectuals met at his house.",
+        "exampleUz": "Uning uyida ko'plab yozuvchi va ziyolilar yig'ilardi."
+      },
+      {
+        "en": "majority",
+        "type": "ot",
+        "ipa": "məˈdʒɔːrəti",
+        "uz": "ko'pchilik",
+        "example": "The majority of students passed the exam.",
+        "exampleUz": "Talabalarning ko'pchiligi imtihondan o'tdi."
+      },
+      {
+        "en": "mammal",
+        "type": "ot",
+        "ipa": "ˈmæməl",
+        "uz": "sutemizuvchi",
+        "example": "The whale is the largest mammal in the world.",
+        "exampleUz": "Kit dunyodagi eng katta sutemizuvchi."
+      },
+      {
+        "en": "multiply",
+        "type": "fe'l",
+        "ipa": "ˈmʌltəplaɪ",
+        "uz": "ko'paymoq",
+        "example": "Bacteria multiply quickly in warm food.",
+        "exampleUz": "Iliq ovqatda bakteriyalar tez ko'payadi."
+      },
+      {
+        "en": "offspring",
+        "type": "ot",
+        "ipa": "ˈɔːfsprɪŋ",
+        "uz": "nasl, avlod",
+        "example": "A lion protects its offspring from danger.",
+        "exampleUz": "Sher bolalarini xavfdan himoya qiladi."
+      },
+      {
+        "en": "pesticide",
+        "type": "ot",
+        "ipa": "ˈpestəsaɪd",
+        "uz": "pestitsid, zararkunandalarga qarshi dori",
+        "example": "Wash the fruit well to remove any pesticide.",
+        "exampleUz": "Pestitsid qolmasligi uchun mevani yaxshilab yuving."
+      },
+      {
+        "en": "regulate",
+        "type": "fe'l",
+        "ipa": "ˈregjəleɪt",
+        "uz": "tartibga solmoq",
+        "example": "Traffic lights regulate the flow of cars.",
+        "exampleUz": "Svetofor mashinalar harakatini tartibga soladi."
+      },
+      {
+        "en": "reinforce",
+        "type": "fe'l",
+        "ipa": "rɪɪnˈfɔːrs",
+        "uz": "mustahkamlamoq, kuchaytirmoq",
+        "example": "They reinforced the old bridge with steel.",
+        "exampleUz": "Ular eski ko'prikni po'lat bilan mustahkamlashdi."
+      },
+      {
+        "en": "stricken",
+        "type": "sifat",
+        "ipa": "ˈstrɪkən",
+        "uz": "giriftor bo'lgan, duchor bo'lgan",
+        "example": "Food was sent to the drought-stricken villages.",
+        "exampleUz": "Qurg'oqchilikdan aziyat chekkan qishloqlarga oziq-ovqat yuborildi."
+      },
+      {
+        "en": "vast",
+        "type": "sifat",
+        "ipa": "væst",
+        "uz": "ulkan, keng",
+        "example": "Vast fields of cotton lay on both sides of the road.",
+        "exampleUz": "Yo'lning ikki tomonida keng paxta dalalari yastanib yotardi."
+      },
+      {
+        "en": "vegetarian",
+        "type": "ot",
+        "ipa": "vedʒəˈteriən",
+        "uz": "vegetarian",
+        "example": "My friend is a vegetarian and never eats meat.",
+        "exampleUz": "Do'stim vegetarian, u umuman go'sht yemaydi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 24,
+    "words": [
+      {
+        "en": "cherish",
+        "type": "fe'l",
+        "ipa": "ˈtʃerɪʃ",
+        "uz": "qadrlamoq, ardoqlamoq",
+        "example": "I cherish the time I spend with my parents.",
+        "exampleUz": "Ota-onam bilan o'tkazgan vaqtimni qadrlayman."
+      },
+      {
+        "en": "compassion",
+        "type": "ot",
+        "ipa": "kəmˈpæʃən",
+        "uz": "rahm-shafqat, hamdardlik",
+        "example": "The nurse treats her patients with compassion.",
+        "exampleUz": "Hamshira bemorlarga hamdardlik bilan munosabatda bo'ladi."
+      },
+      {
+        "en": "consent",
+        "type": "ot",
+        "ipa": "kənˈsent",
+        "uz": "rozilik, ruxsat",
+        "example": "You cannot use my photo without my consent.",
+        "exampleUz": "Mening roziligimsiz suratimdan foydalana olmaysiz."
+      },
+      {
+        "en": "core",
+        "type": "ot",
+        "ipa": "kɔːr",
+        "uz": "o'zak, markaz",
+        "example": "The core of the Earth is extremely hot.",
+        "exampleUz": "Yerning o'zagi nihoyatda issiq."
+      },
+      {
+        "en": "cunning",
+        "type": "sifat",
+        "ipa": "ˈkʌnɪŋ",
+        "uz": "ayyor, makkor",
+        "example": "The cunning thief dressed like a police officer.",
+        "exampleUz": "Makkor o'g'ri politsiyachidek kiyinib oldi."
+      },
+      {
+        "en": "dizzy",
+        "type": "sifat",
+        "ipa": "ˈdɪzi",
+        "uz": "boshi aylangan",
+        "example": "I feel dizzy when I look down from a high place.",
+        "exampleUz": "Balanddan pastga qarasam, boshim aylanadi."
+      },
+      {
+        "en": "equilibrium",
+        "type": "ot",
+        "ipa": "ɪkwəˈlɪbriəm",
+        "uz": "muvozanat",
+        "example": "He lost his equilibrium and fell off the bike.",
+        "exampleUz": "U muvozanatini yo'qotib, velosipeddan yiqildi."
+      },
+      {
+        "en": "foster",
+        "type": "fe'l",
+        "ipa": "ˈfɑːstər",
+        "uz": "rivojlantirmoq, tarbiyalamoq",
+        "example": "Good teachers foster a love of reading.",
+        "exampleUz": "Yaxshi o'qituvchi kitobga mehr uyg'otib, uni rivojlantiradi."
+      },
+      {
+        "en": "grind",
+        "type": "fe'l",
+        "ipa": "graɪnd",
+        "uz": "maydalamoq, yanchmoq",
+        "example": "Grandpa grinds wheat at the old mill.",
+        "exampleUz": "Bobom eski tegirmonda bug'doy yanchadi."
+      },
+      {
+        "en": "growl",
+        "type": "fe'l",
+        "ipa": "graʊl",
+        "uz": "irillamoq, o'kirmoq",
+        "example": "The dog growled at the stranger.",
+        "exampleUz": "It notanish odamga irilladi."
+      },
+      {
+        "en": "moderation",
+        "type": "ot",
+        "ipa": "mɑːdəˈreɪʃən",
+        "uz": "me'yor, mo'tadillik",
+        "example": "Everything is good in moderation.",
+        "exampleUz": "Hamma narsa me'yorida yaxshi."
+      },
+      {
+        "en": "predator",
+        "type": "ot",
+        "ipa": "ˈpredətər",
+        "uz": "yirtqich",
+        "example": "The wolf is a dangerous predator.",
+        "exampleUz": "Bo'ri xavfli yirtqich."
+      },
+      {
+        "en": "sane",
+        "type": "sifat",
+        "ipa": "seɪn",
+        "uz": "aqli raso, es-hushi joyida",
+        "example": "No sane person would swim in that icy river.",
+        "exampleUz": "Aqli raso odam o'sha muzdek daryoda cho'milmaydi."
+      },
+      {
+        "en": "saucer",
+        "type": "ot",
+        "ipa": "ˈsɔːsər",
+        "uz": "likopcha",
+        "example": "I gave the kitten some milk in a saucer.",
+        "exampleUz": "Mushukchaga likopchada sut berdim."
+      },
+      {
+        "en": "snatch",
+        "type": "fe'l",
+        "ipa": "snætʃ",
+        "uz": "yulib olmoq, tortib olmoq",
+        "example": "A thief snatched the bag from her hand.",
+        "exampleUz": "O'g'ri uning qo'lidan sumkani yulib oldi."
+      },
+      {
+        "en": "stagger",
+        "type": "fe'l",
+        "ipa": "ˈstægər",
+        "uz": "gandiraklamoq, tebranib yurmoq",
+        "example": "The tired runner staggered to the finish line.",
+        "exampleUz": "Charchagan yuguruvchi marraga gandiraklab yetib keldi."
+      },
+      {
+        "en": "stumble",
+        "type": "fe'l",
+        "ipa": "ˈstʌmbəl",
+        "uz": "qoqilmoq, mukkasidan ketmoq",
+        "example": "I stumbled over a stone in the dark.",
+        "exampleUz": "Qorong'ida toshga qoqilib ketdim."
+      },
+      {
+        "en": "tense",
+        "type": "sifat",
+        "ipa": "tens",
+        "uz": "asabiy, tarang",
+        "example": "Everybody was tense before the final exam.",
+        "exampleUz": "Yakuniy imtihon oldidan hamma asabiy edi."
+      },
+      {
+        "en": "tumble",
+        "type": "fe'l",
+        "ipa": "ˈtʌmbəl",
+        "uz": "yumalab tushmoq, ag'anab yiqilmoq",
+        "example": "The boy tumbled down the hill but wasn't hurt.",
+        "exampleUz": "Bola tepalikdan yumalab tushdi, lekin hech qayeri og'rimadi."
+      },
+      {
+        "en": "withhold",
+        "type": "fe'l",
+        "ipa": "wɪθˈhoʊld",
+        "uz": "bermay turmoq, ushlab qolmoq",
+        "example": "The bank withheld the payment for a week.",
+        "exampleUz": "Bank to'lovni bir hafta ushlab turdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 25,
+    "words": [
+      {
+        "en": "aircraft",
+        "type": "ot",
+        "ipa": "ˈerkræft",
+        "uz": "uchish apparati, samolyot",
+        "example": "The aircraft landed safely in thick fog.",
+        "exampleUz": "Samolyot quyuq tumanda eson-omon qo'ndi."
+      },
+      {
+        "en": "celebrity",
+        "type": "ot",
+        "ipa": "səˈlebrɪti",
+        "uz": "mashhur odam",
+        "example": "The celebrity wore dark glasses so nobody would know her.",
+        "exampleUz": "Mashhur yulduz tanib qolishmasin deb qora ko'zoynak taqib oldi."
+      },
+      {
+        "en": "concrete",
+        "type": "ot",
+        "ipa": "ˈkɑːnkriːt",
+        "uz": "beton",
+        "example": "The workers poured concrete for the new road.",
+        "exampleUz": "Ishchilar yangi yo'l uchun beton quyishdi."
+      },
+      {
+        "en": "decisive",
+        "type": "sifat",
+        "ipa": "dɪˈsaɪsɪv",
+        "uz": "qat'iyatli, tez qaror qiladigan",
+        "example": "A captain must be decisive in a storm.",
+        "exampleUz": "Bo'ronda kapitan qat'iyatli bo'lishi kerak."
+      },
+      {
+        "en": "esteemed",
+        "type": "sifat",
+        "ipa": "ɪˈstiːmd",
+        "uz": "hurmatli, e'zozli",
+        "example": "Our esteemed guest will now give a speech.",
+        "exampleUz": "Hozir hurmatli mehmonimiz nutq so'zlaydi."
+      },
+      {
+        "en": "ethical",
+        "type": "sifat",
+        "ipa": "ˈeθɪkəl",
+        "uz": "axloqiy, odobli",
+        "example": "Is it ethical to test medicine on animals?",
+        "exampleUz": "Dorini hayvonlarda sinash axloqiy jihatdan to'g'rimi?"
+      },
+      {
+        "en": "extinct",
+        "type": "sifat",
+        "ipa": "ɪkˈstɪŋkt",
+        "uz": "yo'qolib ketgan (tur)",
+        "example": "Dinosaurs became extinct millions of years ago.",
+        "exampleUz": "Dinozavrlar millionlab yil oldin yo'qolib ketgan."
+      },
+      {
+        "en": "hardy",
+        "type": "sifat",
+        "ipa": "ˈhɑːrdi",
+        "uz": "chidamli, bardoshli",
+        "example": "These hardy sheep can live high in the mountains.",
+        "exampleUz": "Bu chidamli qo'ylar baland tog'larda ham yashay oladi."
+      },
+      {
+        "en": "institute",
+        "type": "ot",
+        "ipa": "ˈɪnstətuːt",
+        "uz": "institut",
+        "example": "He teaches physics at a technical institute.",
+        "exampleUz": "U texnika institutida fizikadan dars beradi."
+      },
+      {
+        "en": "jealousy",
+        "type": "ot",
+        "ipa": "ˈdʒeləsi",
+        "uz": "rashk, hasad",
+        "example": "Jealousy can destroy a good friendship.",
+        "exampleUz": "Hasad yaxshi do'stlikni buzishi mumkin."
+      },
+      {
+        "en": "migrate",
+        "type": "fe'l",
+        "ipa": "ˈmaɪgreɪt",
+        "uz": "ko'chib o'tmoq, migratsiya qilmoq",
+        "example": "Whales migrate thousands of kilometers every year.",
+        "exampleUz": "Kitlar har yili minglab kilometrga ko'chib o'tadi."
+      },
+      {
+        "en": "nurture",
+        "type": "fe'l",
+        "ipa": "ˈnɜːrtʃər",
+        "uz": "parvarishlamoq, voyaga yetkazmoq",
+        "example": "Parents nurture their children with love.",
+        "exampleUz": "Ota-onalar bolalarini mehr bilan voyaga yetkazadi."
+      },
+      {
+        "en": "overhead",
+        "type": "ravish",
+        "ipa": "oʊvərˈhed",
+        "uz": "tepada, bosh ustida",
+        "example": "A helicopter flew overhead.",
+        "exampleUz": "Tepamizdan vertolyot uchib o'tdi."
+      },
+      {
+        "en": "principle",
+        "type": "ot",
+        "ipa": "ˈprɪnsəpəl",
+        "uz": "tamoyil, prinsip",
+        "example": "Honesty is the first principle of my family.",
+        "exampleUz": "Halollik oilamizning birinchi tamoyili."
+      },
+      {
+        "en": "rural",
+        "type": "sifat",
+        "ipa": "ˈrʊrəl",
+        "uz": "qishloq, qishloqqa oid",
+        "example": "Rural schools need more English teachers.",
+        "exampleUz": "Qishloq maktablariga ko'proq ingliz tili o'qituvchilari kerak."
+      },
+      {
+        "en": "secluded",
+        "type": "sifat",
+        "ipa": "sɪˈkluːdɪd",
+        "uz": "xilvat, odamlardan uzoq",
+        "example": "They spent a week at a secluded beach.",
+        "exampleUz": "Ular xilvat plyajda bir hafta dam olishdi."
+      },
+      {
+        "en": "species",
+        "type": "ot",
+        "ipa": "ˈspiːʃɪz",
+        "uz": "tur (biologik)",
+        "example": "There are over ten thousand species of birds.",
+        "exampleUz": "Qushlarning o'n mingdan ortiq turi bor."
+      },
+      {
+        "en": "swamp",
+        "type": "ot",
+        "ipa": "swɑːmp",
+        "uz": "botqoq",
+        "example": "Crocodiles live in the swamp near the river.",
+        "exampleUz": "Daryo yaqinidagi botqoqda timsohlar yashaydi."
+      },
+      {
+        "en": "traverse",
+        "type": "fe'l",
+        "ipa": "ˈtrævərs",
+        "uz": "kesib o'tmoq, bosib o'tmoq",
+        "example": "The caravan traversed the desert in twenty days.",
+        "exampleUz": "Karvon cho'lni yigirma kunda bosib o'tdi."
+      },
+      {
+        "en": "zoology",
+        "type": "ot",
+        "ipa": "zoʊˈɑːlədʒi",
+        "uz": "zoologiya",
+        "example": "In zoology, we learned how animals live and grow.",
+        "exampleUz": "Zoologiyadan hayvonlar qanday yashashi va o'sishini o'rgandik."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 26,
+    "words": [
+      {
+        "en": "assumption",
+        "type": "ot",
+        "ipa": "əˈsʌmpʃən",
+        "uz": "taxmin, faraz",
+        "example": "Your assumption that he is rich is wrong.",
+        "exampleUz": "Uni boy degan taxminingiz noto'g'ri."
+      },
+      {
+        "en": "barley",
+        "type": "ot",
+        "ipa": "ˈbɑːrli",
+        "uz": "arpa",
+        "example": "The farmer grows wheat and barley.",
+        "exampleUz": "Dehqon bug'doy va arpa yetishtiradi."
+      },
+      {
+        "en": "beast",
+        "type": "ot",
+        "ipa": "biːst",
+        "uz": "yirtqich hayvon, vahshiy",
+        "example": "The hunters were afraid of the wild beast.",
+        "exampleUz": "Ovchilar yirtqich hayvondan qo'rqishardi."
+      },
+      {
+        "en": "colonel",
+        "type": "ot",
+        "ipa": "ˈkɜːrnəl",
+        "uz": "polkovnik",
+        "example": "The colonel ordered his men to stop.",
+        "exampleUz": "Polkovnik askarlariga to'xtashni buyurdi."
+      },
+      {
+        "en": "contagious",
+        "type": "sifat",
+        "ipa": "kənˈteɪdʒəs",
+        "uz": "yuqumli",
+        "example": "Flu is a very contagious disease.",
+        "exampleUz": "Gripp juda yuqumli kasallik."
+      },
+      {
+        "en": "corpse",
+        "type": "ot",
+        "ipa": "kɔːrps",
+        "uz": "murda, jasad",
+        "example": "The police found a corpse in the old well.",
+        "exampleUz": "Politsiya eski quduqdan jasad topdi."
+      },
+      {
+        "en": "crisis",
+        "type": "ot",
+        "ipa": "ˈkraɪsəs",
+        "uz": "inqiroz, tanglik",
+        "example": "Many people lost their jobs during the crisis.",
+        "exampleUz": "Inqiroz paytida ko'p odam ishidan ayrildi."
+      },
+      {
+        "en": "cure",
+        "type": "fe'l",
+        "ipa": "kjʊr",
+        "uz": "davolamoq",
+        "example": "This medicine cured my cough in three days.",
+        "exampleUz": "Bu dori yo'talimni uch kunda davoladi."
+      },
+      {
+        "en": "deformed",
+        "type": "sifat",
+        "ipa": "dɪˈfɔːrmd",
+        "uz": "majruh, shakli buzilgan",
+        "example": "The deformed tree had grown around a rock.",
+        "exampleUz": "Shakli buzilgan daraxt qoya atrofida o'sgan edi."
+      },
+      {
+        "en": "discriminate",
+        "type": "fe'l",
+        "ipa": "dɪˈskrɪməneɪt",
+        "uz": "kamsitmoq",
+        "example": "It is illegal to discriminate against women at work.",
+        "exampleUz": "Ishda ayollarni kamsitish qonunga xilof."
+      },
+      {
+        "en": "embassy",
+        "type": "ot",
+        "ipa": "ˈembəsi",
+        "uz": "elchixona",
+        "example": "You can get a visa at the embassy.",
+        "exampleUz": "Vizani elchixonada olishingiz mumkin."
+      },
+      {
+        "en": "extinguish",
+        "type": "fe'l",
+        "ipa": "ɪkˈstɪŋgwɪʃ",
+        "uz": "o'chirmoq (olovni)",
+        "example": "It took two hours to extinguish the fire.",
+        "exampleUz": "Yong'inni o'chirishga ikki soat ketdi."
+      },
+      {
+        "en": "flint",
+        "type": "ot",
+        "ipa": "flɪnt",
+        "uz": "chaqmoqtosh",
+        "example": "Early people used flint to make fire.",
+        "exampleUz": "Qadimgi odamlar olov yoqish uchun chaqmoqtosh ishlatgan."
+      },
+      {
+        "en": "harass",
+        "type": "fe'l",
+        "ipa": "həˈræs",
+        "uz": "bezovta qilmoq, tinchlik bermaslik",
+        "example": "Reporters harassed the singer outside her home.",
+        "exampleUz": "Muxbirlar qo'shiqchini uyi oldida bezovta qilishdi."
+      },
+      {
+        "en": "integrate",
+        "type": "fe'l",
+        "ipa": "ˈɪntəgreɪt",
+        "uz": "integratsiyalashmoq, qo'shilib ketmoq",
+        "example": "The new student quickly integrated into the class.",
+        "exampleUz": "Yangi o'quvchi sinfga tez qo'shilib ketdi."
+      },
+      {
+        "en": "miniature",
+        "type": "sifat",
+        "ipa": "ˈmɪniətʃʊr",
+        "uz": "kichkina, miniatyura",
+        "example": "He collects miniature cars.",
+        "exampleUz": "U kichkina mashinachalar yig'adi."
+      },
+      {
+        "en": "nutrition",
+        "type": "ot",
+        "ipa": "nuːˈtrɪʃən",
+        "uz": "ovqatlanish, oziqlanish",
+        "example": "Good nutrition is important for growing children.",
+        "exampleUz": "O'sayotgan bolalar uchun to'g'ri ovqatlanish muhim."
+      },
+      {
+        "en": "promptly",
+        "type": "ravish",
+        "ipa": "ˈprɑːmptli",
+        "uz": "o'z vaqtida, zudlik bilan",
+        "example": "She answered my letter promptly.",
+        "exampleUz": "U xatimga zudlik bilan javob berdi."
+      },
+      {
+        "en": "technician",
+        "type": "ot",
+        "ipa": "tekˈnɪʃən",
+        "uz": "texnik, mutaxassis",
+        "example": "A technician came to repair the internet.",
+        "exampleUz": "Internetni tuzatish uchun texnik keldi."
+      },
+      {
+        "en": "tropics",
+        "type": "ot",
+        "ipa": "ˈtrɑːpɪks",
+        "uz": "tropiklar",
+        "example": "Bananas and mangoes grow in the tropics.",
+        "exampleUz": "Banan va mango tropiklarda o'sadi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 27,
+    "words": [
+      {
+        "en": "beneficial",
+        "type": "sifat",
+        "ipa": "benəˈfɪʃəl",
+        "uz": "foydali",
+        "example": "Bees are beneficial insects because they help plants grow.",
+        "exampleUz": "Asalarilar foydali hasharot, chunki ular o'simliklar o'sishiga yordam beradi."
+      },
+      {
+        "en": "birthplace",
+        "type": "ot",
+        "ipa": "ˈbɜːrθpleɪs",
+        "uz": "tug'ilgan joy, vatan",
+        "example": "Every year he returns to his birthplace, Andijan.",
+        "exampleUz": "U har yili tug'ilgan joyi Andijonga qaytadi."
+      },
+      {
+        "en": "capacity",
+        "type": "ot",
+        "ipa": "kəˈpæsəti",
+        "uz": "sig'im",
+        "example": "The stadium has a capacity of thirty thousand people.",
+        "exampleUz": "Stadionning sig'imi o'ttiz ming kishi."
+      },
+      {
+        "en": "comparative",
+        "type": "sifat",
+        "ipa": "kəmˈperətɪv",
+        "uz": "qiyosiy, nisbiy",
+        "example": "He wrote a comparative study of Uzbek and Turkish.",
+        "exampleUz": "U o'zbek va turk tillarining qiyosiy tadqiqotini yozdi."
+      },
+      {
+        "en": "comprehensive",
+        "type": "sifat",
+        "ipa": "kɑːmprɪˈhensɪv",
+        "uz": "har tomonlama, to'liq",
+        "example": "This is a comprehensive guide to English grammar.",
+        "exampleUz": "Bu ingliz tili grammatikasi bo'yicha to'liq qo'llanma."
+      },
+      {
+        "en": "conserve",
+        "type": "fe'l",
+        "ipa": "kənˈsɜːrv",
+        "uz": "asramoq, saqlamoq",
+        "example": "Take short showers to conserve water.",
+        "exampleUz": "Suvni asrash uchun qisqa dush qabul qiling."
+      },
+      {
+        "en": "crucial",
+        "type": "sifat",
+        "ipa": "ˈkruːʃəl",
+        "uz": "hal qiluvchi, juda muhim",
+        "example": "Sleep is crucial for a healthy brain.",
+        "exampleUz": "Sog'lom miya uchun uyqu juda muhim."
+      },
+      {
+        "en": "cumulative",
+        "type": "sifat",
+        "ipa": "ˈkjuːmjələtɪv",
+        "uz": "jamlangan, yig'indi",
+        "example": "Small mistakes can have a cumulative effect.",
+        "exampleUz": "Kichik xatolar yig'ilib, katta ta'sir ko'rsatishi mumkin."
+      },
+      {
+        "en": "deposit",
+        "type": "fe'l",
+        "ipa": "dəˈpɑːzɪt",
+        "uz": "qo'ymoq, omonatga qo'ymoq",
+        "example": "She deposits part of her salary every month.",
+        "exampleUz": "U har oy maoshining bir qismini omonatga qo'yadi."
+      },
+      {
+        "en": "distribute",
+        "type": "fe'l",
+        "ipa": "dɪˈstrɪbjuːt",
+        "uz": "tarqatmoq, taqsimlamoq",
+        "example": "Volunteers distributed food to poor families.",
+        "exampleUz": "Ko'ngillilar kambag'al oilalarga oziq-ovqat tarqatishdi."
+      },
+      {
+        "en": "equator",
+        "type": "ot",
+        "ipa": "ɪˈkweɪtər",
+        "uz": "ekvator",
+        "example": "It is hot all year near the equator.",
+        "exampleUz": "Ekvator yaqinida yil bo'yi issiq."
+      },
+      {
+        "en": "exotic",
+        "type": "sifat",
+        "ipa": "ɪgˈzɑːtɪk",
+        "uz": "ekzotik, g'ayrioddiy",
+        "example": "The garden is full of exotic flowers.",
+        "exampleUz": "Bog' ekzotik gullarga to'la."
+      },
+      {
+        "en": "federal",
+        "type": "sifat",
+        "ipa": "ˈfedərəl",
+        "uz": "federal",
+        "example": "Federal laws apply to every state in the country.",
+        "exampleUz": "Federal qonunlar mamlakatning har bir shtatida amal qiladi."
+      },
+      {
+        "en": "formation",
+        "type": "ot",
+        "ipa": "fɔːrˈmeɪʃən",
+        "uz": "hosil bo'lish, shakllanish",
+        "example": "Cold air leads to the formation of ice.",
+        "exampleUz": "Sovuq havo muz hosil bo'lishiga olib keladi."
+      },
+      {
+        "en": "frequency",
+        "type": "ot",
+        "ipa": "ˈfriːkwənsi",
+        "uz": "chastota, takrorlanish",
+        "example": "The frequency of buses is lower at night.",
+        "exampleUz": "Kechasi avtobuslar siyrakroq qatnaydi."
+      },
+      {
+        "en": "objective",
+        "type": "ot",
+        "ipa": "əbˈdʒektɪv",
+        "uz": "maqsad, vazifa",
+        "example": "Our main objective is to finish the work on time.",
+        "exampleUz": "Asosiy maqsadimiz ishni vaqtida tugatish."
+      },
+      {
+        "en": "oxygen",
+        "type": "ot",
+        "ipa": "ˈɑːksədʒən",
+        "uz": "kislorod",
+        "example": "Trees give us the oxygen we breathe.",
+        "exampleUz": "Daraxtlar bizga nafas oladigan kislorodni beradi."
+      },
+      {
+        "en": "rainforest",
+        "type": "ot",
+        "ipa": "ˈraɪnfɔːrəst",
+        "uz": "tropik o'rmon",
+        "example": "The Amazon is the largest rainforest in the world.",
+        "exampleUz": "Amazonka dunyodagi eng katta tropik o'rmon."
+      },
+      {
+        "en": "strategy",
+        "type": "ot",
+        "ipa": "ˈstrætədʒi",
+        "uz": "strategiya, reja",
+        "example": "The coach changed his strategy after the first half.",
+        "exampleUz": "Birinchi bo'limdan keyin murabbiy strategiyasini o'zgartirdi."
+      },
+      {
+        "en": "wooded",
+        "type": "sifat",
+        "ipa": "ˈwudɪd",
+        "uz": "o'rmonli, daraxtzor",
+        "example": "Deer live in the wooded hills behind the village.",
+        "exampleUz": "Qishloq ortidagi o'rmonli tepaliklarda bug'ular yashaydi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 28,
+    "words": [
+      {
+        "en": "avail",
+        "type": "ot",
+        "ipa": "əˈveɪl",
+        "uz": "naf, foyda",
+        "example": "We looked for the lost cat, but to no avail.",
+        "exampleUz": "Yo'qolgan mushukni qidirdik, lekin foydasi bo'lmadi."
+      },
+      {
+        "en": "expand",
+        "type": "fe'l",
+        "ipa": "ɪkˈspænd",
+        "uz": "kengaymoq, kattalashmoq",
+        "example": "Metal expands when it gets hot.",
+        "exampleUz": "Metall qiziganda kengayadi."
+      },
+      {
+        "en": "define",
+        "type": "fe'l",
+        "ipa": "dɪˈfaɪn",
+        "uz": "ta'riflamoq, belgilamoq",
+        "example": "Can you define this word in English?",
+        "exampleUz": "Bu so'zga ingliz tilida ta'rif bera olasizmi?"
+      },
+      {
+        "en": "dread",
+        "type": "fe'l",
+        "ipa": "dred",
+        "uz": "dahshatga tushmoq, qo'rqmoq",
+        "example": "I dread going to the dentist.",
+        "exampleUz": "Tish shifokoriga borishdan qo'rqaman."
+      },
+      {
+        "en": "fundamental",
+        "type": "sifat",
+        "ipa": "fʌndəˈmentəl",
+        "uz": "asosiy, tub",
+        "example": "Reading is a fundamental skill.",
+        "exampleUz": "O'qish asosiy ko'nikma."
+      },
+      {
+        "en": "horrifying",
+        "type": "sifat",
+        "ipa": "ˈhɔːrəfaɪɪŋ",
+        "uz": "dahshatli, qo'rqinchli",
+        "example": "The film shows a horrifying plane crash.",
+        "exampleUz": "Filmda dahshatli samolyot halokati ko'rsatilgan."
+      },
+      {
+        "en": "incredulous",
+        "type": "sifat",
+        "ipa": "ɪnˈkredʒələs",
+        "uz": "ishonmaydigan, shubhali",
+        "example": "He gave me an incredulous look when I told him the price.",
+        "exampleUz": "Narxini aytganimda u menga ishonmagandek qaradi."
+      },
+      {
+        "en": "linger",
+        "type": "fe'l",
+        "ipa": "ˈlɪŋgər",
+        "uz": "uzoq saqlanib qolmoq, cho'zilmoq",
+        "example": "The taste of garlic lingers for hours.",
+        "exampleUz": "Sarimsoqning ta'mi og'izda soatlab saqlanib qoladi."
+      },
+      {
+        "en": "organism",
+        "type": "ot",
+        "ipa": "ˈɔːrgənɪzəm",
+        "uz": "organizm",
+        "example": "Bacteria are tiny living organisms.",
+        "exampleUz": "Bakteriyalar mitti tirik organizmlar."
+      },
+      {
+        "en": "paraphrase",
+        "type": "fe'l",
+        "ipa": "ˈperəfreɪz",
+        "uz": "o'z so'zlari bilan aytmoq, qayta ifodalamoq",
+        "example": "Paraphrase the text instead of copying it.",
+        "exampleUz": "Matnni ko'chirmasdan, o'z so'zlaringiz bilan ayting."
+      },
+      {
+        "en": "plague",
+        "type": "ot",
+        "ipa": "pleɪg",
+        "uz": "o'lat, vabo",
+        "example": "The plague killed half of the city.",
+        "exampleUz": "O'lat shahar aholisining yarmini qirib yubordi."
+      },
+      {
+        "en": "presently",
+        "type": "ravish",
+        "ipa": "ˈprezəntli",
+        "uz": "hozirda, ayni paytda",
+        "example": "She is presently working in Samarkand.",
+        "exampleUz": "U hozirda Samarqandda ishlayapti."
+      },
+      {
+        "en": "random",
+        "type": "sifat",
+        "ipa": "ˈrændəm",
+        "uz": "tasodifiy",
+        "example": "The computer chose ten random numbers.",
+        "exampleUz": "Kompyuter o'nta tasodifiy sonni tanladi."
+      },
+      {
+        "en": "riot",
+        "type": "ot",
+        "ipa": "ˈraɪət",
+        "uz": "g'alayon, tartibsizlik",
+        "example": "A riot broke out after the football match.",
+        "exampleUz": "Futbol o'yinidan keyin tartibsizlik boshlandi."
+      },
+      {
+        "en": "scribble",
+        "type": "fe'l",
+        "ipa": "ˈskrɪbəl",
+        "uz": "shoshib yozmoq, chizib tashlamoq",
+        "example": "I scribbled his phone number on my hand.",
+        "exampleUz": "Uning telefon raqamini shoshib qo'limga yozib oldim."
+      },
+      {
+        "en": "shrine",
+        "type": "ot",
+        "ipa": "ʃraɪn",
+        "uz": "ziyoratgoh, muqaddas joy",
+        "example": "Thousands of people visit the shrine every year.",
+        "exampleUz": "Ziyoratgohga har yili minglab odam keladi."
+      },
+      {
+        "en": "solitude",
+        "type": "ot",
+        "ipa": "ˈsɑːlətuːd",
+        "uz": "yolg'izlik, tanholik",
+        "example": "He enjoys the solitude of the mountains.",
+        "exampleUz": "U tog'lardagi yolg'izlikni yaxshi ko'radi."
+      },
+      {
+        "en": "stark",
+        "type": "sifat",
+        "ipa": "stɑːrk",
+        "uz": "keskin, yaqqol",
+        "example": "The white walls were in stark contrast to the black floor.",
+        "exampleUz": "Oq devorlar qora poldan keskin ajralib turardi."
+      },
+      {
+        "en": "summon",
+        "type": "fe'l",
+        "ipa": "ˈsʌmən",
+        "uz": "chaqirmoq, chorlamoq",
+        "example": "The director summoned me to his office.",
+        "exampleUz": "Direktor meni xonasiga chaqirdi."
+      },
+      {
+        "en": "worsen",
+        "type": "fe'l",
+        "ipa": "ˈwɜːrsən",
+        "uz": "yomonlashmoq",
+        "example": "The weather worsened during the night.",
+        "exampleUz": "Kechasi ob-havo yomonlashdi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 29,
+    "words": [
+      {
+        "en": "automobile",
+        "type": "ot",
+        "ipa": "ˈɔːtəmoʊbɪl",
+        "uz": "avtomobil",
+        "example": "The museum has the first automobile made in the city.",
+        "exampleUz": "Muzeyda shaharda yasalgan birinchi avtomobil bor."
+      },
+      {
+        "en": "candidate",
+        "type": "ot",
+        "ipa": "ˈkændɪdeɪt",
+        "uz": "nomzod",
+        "example": "Three candidates came to the job interview.",
+        "exampleUz": "Ish suhbatiga uchta nomzod keldi."
+      },
+      {
+        "en": "confidential",
+        "type": "sifat",
+        "ipa": "kɑːnfəˈdenʃəl",
+        "uz": "maxfiy",
+        "example": "This information is confidential, so don't share it.",
+        "exampleUz": "Bu ma'lumot maxfiy, uni hech kimga aytmang."
+      },
+      {
+        "en": "corporate",
+        "type": "sifat",
+        "ipa": "ˈkɔːrpərət",
+        "uz": "korporativ",
+        "example": "She works at the bank's corporate office.",
+        "exampleUz": "U bankning korporativ ofisida ishlaydi."
+      },
+      {
+        "en": "enhance",
+        "type": "fe'l",
+        "ipa": "enˈhæns",
+        "uz": "yaxshilamoq, bo'rttirib ko'rsatmoq",
+        "example": "A little salt enhances the taste of the soup.",
+        "exampleUz": "Ozgina tuz sho'rvaning ta'mini yaxshilaydi."
+      },
+      {
+        "en": "era",
+        "type": "ot",
+        "ipa": "ˈerə",
+        "uz": "davr, era",
+        "example": "We live in the era of the internet.",
+        "exampleUz": "Biz internet davrida yashayapmiz."
+      },
+      {
+        "en": "guideline",
+        "type": "ot",
+        "ipa": "ˈgaɪdlaɪn",
+        "uz": "yo'riqnoma, ko'rsatma",
+        "example": "Follow the safety guidelines when you use the machine.",
+        "exampleUz": "Uskunani ishlatayotganda xavfsizlik yo'riqnomasiga amal qiling."
+      },
+      {
+        "en": "incorporate",
+        "type": "fe'l",
+        "ipa": "ɪnˈkɔːrpəreɪt",
+        "uz": "kiritmoq, qo'shmoq",
+        "example": "The architect incorporated old doors into the new house.",
+        "exampleUz": "Me'mor yangi uyga eski eshiklarni ham qo'shdi."
+      },
+      {
+        "en": "interact",
+        "type": "fe'l",
+        "ipa": "ɪntəˈrækt",
+        "uz": "muloqot qilmoq, o'zaro ta'sirlashmoq",
+        "example": "Children learn a lot when they interact with others.",
+        "exampleUz": "Bolalar boshqalar bilan muloqot qilganda ko'p narsa o'rganadi."
+      },
+      {
+        "en": "interval",
+        "type": "ot",
+        "ipa": "ˈɪntərvəl",
+        "uz": "oraliq, tanaffus",
+        "example": "There is a short interval between the two lessons.",
+        "exampleUz": "Ikki dars o'rtasida qisqa tanaffus bor."
+      },
+      {
+        "en": "mobile",
+        "type": "sifat",
+        "ipa": "ˈmoʊbəl",
+        "uz": "ko'chma, harakatchan",
+        "example": "A mobile library visits our village once a week.",
+        "exampleUz": "Qishlog'imizga haftada bir marta ko'chma kutubxona keladi."
+      },
+      {
+        "en": "modify",
+        "type": "fe'l",
+        "ipa": "ˈmɑːdəfaɪ",
+        "uz": "o'zgartirmoq, moslashtirmoq",
+        "example": "He modified his car to use less fuel.",
+        "exampleUz": "Yoqilg'i kam ketishi uchun u mashinasini o'zgartirdi."
+      },
+      {
+        "en": "parallel",
+        "type": "sifat",
+        "ipa": "ˈperəlel",
+        "uz": "parallel",
+        "example": "The road runs parallel to the railway.",
+        "exampleUz": "Yo'l temir yo'lga parallel o'tgan."
+      },
+      {
+        "en": "phenomenon",
+        "type": "ot",
+        "ipa": "fəˈnɑːmənɑːn",
+        "uz": "hodisa, fenomen",
+        "example": "A rainbow is a beautiful natural phenomenon.",
+        "exampleUz": "Kamalak go'zal tabiat hodisasi."
+      },
+      {
+        "en": "pollute",
+        "type": "fe'l",
+        "ipa": "pəˈluːt",
+        "uz": "ifloslantirmoq",
+        "example": "Factories pollute the air and the rivers.",
+        "exampleUz": "Zavodlar havo va daryolarni ifloslantiradi."
+      },
+      {
+        "en": "ridicule",
+        "type": "fe'l",
+        "ipa": "ˈrɪdəkjuːl",
+        "uz": "masxara qilmoq, mazax qilmoq",
+        "example": "They ridiculed his idea, but he was right.",
+        "exampleUz": "Ular uning fikrini masxara qilishdi, lekin u haq edi."
+      },
+      {
+        "en": "solar",
+        "type": "sifat",
+        "ipa": "ˈsoʊlər",
+        "uz": "quyosh, quyoshga oid",
+        "example": "Solar energy is clean and free.",
+        "exampleUz": "Quyosh energiyasi toza va bepul."
+      },
+      {
+        "en": "territory",
+        "type": "ot",
+        "ipa": "ˈterɪtɔːri",
+        "uz": "hudud, mulk (davlatga qarashli)",
+        "example": "The army entered enemy territory at night.",
+        "exampleUz": "Qo'shin kechasi dushman hududiga kirdi."
+      },
+      {
+        "en": "tournament",
+        "type": "ot",
+        "ipa": "ˈtʊrnəmənt",
+        "uz": "turnir, musobaqa",
+        "example": "Our school won the chess tournament.",
+        "exampleUz": "Maktabimiz shaxmat turnirida g'olib chiqdi."
+      },
+      {
+        "en": "transportation",
+        "type": "ot",
+        "ipa": "trænspərˈteɪʃən",
+        "uz": "transport, qatnov",
+        "example": "The metro is the fastest form of transportation in Tashkent.",
+        "exampleUz": "Metro Toshkentdagi eng tez transport turi."
+      }
+    ]
+  },
+  {
+    "book": 4,
+    "unit": 30,
+    "words": [
+      {
+        "en": "bill",
+        "type": "ot",
+        "ipa": "bɪl",
+        "uz": "hisob, to'lov varaqasi",
+        "example": "The waiter brought us the bill after dinner.",
+        "exampleUz": "Kechki ovqatdan keyin ofitsiant hisobni olib keldi."
+      },
+      {
+        "en": "boundary",
+        "type": "ot",
+        "ipa": "ˈbaʊndəri",
+        "uz": "chegara",
+        "example": "The river forms the boundary between the two farms.",
+        "exampleUz": "Daryo ikki ferma o'rtasidagi chegara hisoblanadi."
+      },
+      {
+        "en": "chaos",
+        "type": "ot",
+        "ipa": "ˈkeɪɑːs",
+        "uz": "tartibsizlik, betartiblik",
+        "example": "There was chaos at the airport because of the snow.",
+        "exampleUz": "Qor tufayli aeroportda tartibsizlik bo'ldi."
+      },
+      {
+        "en": "consistent",
+        "type": "sifat",
+        "ipa": "kənˈsɪstənt",
+        "uz": "izchil, barqaror",
+        "example": "Consistent practice is better than one long lesson.",
+        "exampleUz": "Izchil mashq bitta uzun darsdan yaxshiroq."
+      },
+      {
+        "en": "cyclone",
+        "type": "ot",
+        "ipa": "sɪˈkloʊn",
+        "uz": "siklon, to'fon",
+        "example": "The cyclone destroyed many homes on the coast.",
+        "exampleUz": "To'fon qirg'oqdagi ko'plab uylarni vayron qildi."
+      },
+      {
+        "en": "doomed",
+        "type": "sifat",
+        "ipa": "duːmd",
+        "uz": "mahkum, barbod bo'lishi aniq",
+        "example": "Without money, the plan was doomed from the start.",
+        "exampleUz": "Pulsiz bu reja boshidanoq barbod bo'lishi aniq edi."
+      },
+      {
+        "en": "heir",
+        "type": "ot",
+        "ipa": "er",
+        "uz": "merosxo'r, voris",
+        "example": "The king had no heir to take his place.",
+        "exampleUz": "Podshohning o'rniga o'tadigan merosxo'ri yo'q edi."
+      },
+      {
+        "en": "martial",
+        "type": "sifat",
+        "ipa": "ˈmɑːrʃəl",
+        "uz": "jangovar, harbiy",
+        "example": "The soldiers marched to the sound of martial music.",
+        "exampleUz": "Askarlar harbiy musiqa sadolari ostida saf tortib yurishdi."
+      },
+      {
+        "en": "organic",
+        "type": "sifat",
+        "ipa": "ɔːrˈgænɪk",
+        "uz": "organik, tabiiy",
+        "example": "She buys organic vegetables from a local farmer.",
+        "exampleUz": "U mahalliy dehqondan organik sabzavot sotib oladi."
+      },
+      {
+        "en": "poultry",
+        "type": "ot",
+        "ipa": "ˈpoʊltri",
+        "uz": "parranda",
+        "example": "My uncle keeps poultry and sells the eggs.",
+        "exampleUz": "Amakim parranda boqib, tuxumini sotadi."
+      },
+      {
+        "en": "scramble",
+        "type": "fe'l",
+        "ipa": "ˈskræmbəl",
+        "uz": "shoshib-pishib harakatlanmoq, tirmashmoq",
+        "example": "The goats scrambled up the rocky hill.",
+        "exampleUz": "Echkilar toshloq tepalikka tirmashib chiqishdi."
+      },
+      {
+        "en": "sergeant",
+        "type": "ot",
+        "ipa": "ˈsɑːrdʒənt",
+        "uz": "serjant",
+        "example": "The sergeant woke the soldiers at five.",
+        "exampleUz": "Serjant askarlarni soat beshda uyg'otdi."
+      },
+      {
+        "en": "sheer",
+        "type": "sifat",
+        "ipa": "ʃɪr",
+        "uz": "sof, mutlaq",
+        "example": "It was sheer luck that we caught the train.",
+        "exampleUz": "Poyezdga ulgurganimiz sof omad edi."
+      },
+      {
+        "en": "stance",
+        "type": "ot",
+        "ipa": "stæns",
+        "uz": "pozitsiya, nuqtai nazar",
+        "example": "What is your stance on homework?",
+        "exampleUz": "Uyga vazifa haqida nuqtai nazaringiz qanday?"
+      },
+      {
+        "en": "telegraph",
+        "type": "ot",
+        "ipa": "ˈteləgræf",
+        "uz": "telegraf",
+        "example": "Before the phone, people sent messages by telegraph.",
+        "exampleUz": "Telefon bo'lmagan paytda odamlar xabarni telegraf orqali yuborishgan."
+      },
+      {
+        "en": "textile",
+        "type": "ot",
+        "ipa": "ˈtekstaɪl",
+        "uz": "to'qimachilik mahsuloti, mato",
+        "example": "Uzbekistan sells textiles to many countries.",
+        "exampleUz": "O'zbekiston ko'p mamlakatlarga to'qimachilik mahsulotlari sotadi."
+      },
+      {
+        "en": "tornado",
+        "type": "ot",
+        "ipa": "tɔːrˈneɪdoʊ",
+        "uz": "tornado, quyun",
+        "example": "The tornado lifted the roof off the barn.",
+        "exampleUz": "Quyun omborning tomini uchirib ketdi."
+      },
+      {
+        "en": "typhoon",
+        "type": "ot",
+        "ipa": "taɪˈfuːn",
+        "uz": "tayfun",
+        "example": "The typhoon hit Japan last night.",
+        "exampleUz": "Kecha tunda Yaponiyaga tayfun yetib keldi."
+      },
+      {
+        "en": "wail",
+        "type": "fe'l",
+        "ipa": "weɪl",
+        "uz": "faryod chekmoq, uvvos tortib yig'lamoq",
+        "example": "The baby wailed until his mother came back.",
+        "exampleUz": "Onasi qaytguncha chaqaloq faryod qilib yig'ladi."
+      },
+      {
+        "en": "wardrobe",
+        "type": "ot",
+        "ipa": "ˈwɔːrdroʊb",
+        "uz": "kiyim-kechak to'plami, garderob",
+        "example": "She bought a new wardrobe for the summer.",
+        "exampleUz": "U yoz uchun yangi kiyimlar to'plamini sotib oldi."
+      }
+    ]
+  }
+]
