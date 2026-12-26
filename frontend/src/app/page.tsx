@@ -6,6 +6,7 @@ import {
   MessageSquareQuote,
   Volume2,
 } from "lucide-react";
+import Link from "next/link";
 
 import { AppRedirect } from "@/components/AppRedirect";
 import { AppStats } from "@/components/AppStats";
@@ -125,7 +126,10 @@ export default function HomePage() {
           color: "var(--app-text-soft)",
         }}
       >
-        {SITE.name} · {APP.developer}
+        {SITE.name} · {APP.developer} ·{" "}
+        <Link href="/privacy/" className="underline underline-offset-2">
+          Maxfiylik siyosati
+        </Link>
       </footer>
     </main>
   );
